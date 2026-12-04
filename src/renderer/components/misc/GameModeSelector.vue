@@ -56,7 +56,7 @@ async function selectGameMode(gameMode: GameModeID) {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    color: white;
+    color: var(--text-primary);
     font-size: 2rem;
     text-align: center;
     transition: all 0.3s ease;
@@ -101,11 +101,11 @@ async function selectGameMode(gameMode: GameModeID) {
     width: 100%;
     align-self: center;
     text-transform: uppercase;
-    font-family: Rajdhani;
+    font-family: var(--font-display);
     font-weight: bold;
     font-size: 2rem;
     padding: 20px calc(50% - 122px);
-    color: #fff;
+    color: var(--text-primary);
     background: linear-gradient(90deg, #22c55e, #16a34a);
     border: none;
     border-radius: 2px;

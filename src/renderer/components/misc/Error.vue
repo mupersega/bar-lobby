@@ -95,7 +95,7 @@ async function uploadLogsCommand() {
 .error {
     font-size: 16px;
     white-space: pre-line;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--line-strong);
     padding: 10px;
     user-select: all;
 }

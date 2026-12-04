@@ -63,11 +63,11 @@ function onCancel() {
 
 .quick-download-button {
     align-self: center;
-    font-family: Rajdhani;
+    font-family: var(--font-display);
     font-weight: bold;
     font-size: 1.4rem;
     padding: 10px 40px;
-    color: #fff;
+    color: var(--text-primary);
     border: none;
     border-radius: 2px;
     text-align: center;
@@ -81,11 +81,11 @@ function onCancel() {
 
 .quick-play-button {
     align-self: center;
-    font-family: Rajdhani;
+    font-family: var(--font-display);
     font-weight: bold;
     font-size: 1.4rem;
     padding: 10px 40px;
-    color: #fff;
+    color: var(--text-primary);
     background: linear-gradient(90deg, #22c55e, #16a34a);
     border: none;
     border-radius: 2px;
@@ -109,7 +109,7 @@ function onCancel() {
     left: 50%;
     width: 200%;
     height: 200%;
-    background: rgba(255, 255, 255, 0.2);
+    background: var(--surface-4);
     transform: translate(-50%, -50%) scale(0);
     border-radius: 50%;
     transition: transform 0.4s ease;

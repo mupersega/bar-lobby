@@ -52,7 +52,7 @@ const openNews = () => {
 
     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6));
     backdrop-filter: blur(10px) brightness(1) saturate(2); //doesn't support opacity transition
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--line-strong);
     border-top: 1px solid rgba(255, 255, 255, 0.3);
     border-bottom: 1px solid rgba(124, 124, 124, 0.3);
     box-shadow:
@@ -124,7 +124,7 @@ const openNews = () => {
         align-items: center;
         padding: 20px;
         background: rgba(0, 0, 0, 0.9);
-        color: white;
+        color: var(--text-primary);
         opacity: 0;
         transition: 0.2s opacity;
         .cta {

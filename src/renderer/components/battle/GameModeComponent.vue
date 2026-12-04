@@ -102,7 +102,7 @@ function onOptionsChanged(options: Record<string, boolean | string | number>) {
     padding: 10px;
     display: flex;
     flex-direction: column;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--line-subtle);
     background-color: rgba(0, 0, 0, 0.3);
     gap: 2px;
     font-size: smaller;

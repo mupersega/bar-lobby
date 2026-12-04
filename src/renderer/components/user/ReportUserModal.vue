@@ -586,10 +586,10 @@ async function submit() {
     min-height: 160px;
     padding: 20px 15px;
     text-align: center;
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: var(--surface-2);
+    border: 1px solid var(--line-subtle);
     &:hover {
-        background: rgba(255, 255, 255, 0.2);
+        background: var(--surface-4);
     }
 }
 .match-list {
@@ -607,7 +607,7 @@ async function submit() {
     padding: 5px 10px;
 }
 .match-list-header {
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--surface-2);
     border-bottom: 1px solid rgba(255, 255, 255, 0.15);
     font-weight: 600;
 }
@@ -623,13 +623,13 @@ async function submit() {
 }
 .match {
     &:hover {
-        background: rgba(255, 255, 255, 0.15);
+        background: var(--surface-3);
     }
 }
 .match-details {
     padding: 10px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: var(--surface-1);
+    border: 1px solid var(--line-subtle);
 }
 .match-title {
     font-weight: 600;
@@ -740,7 +740,7 @@ ul {
     cursor: pointer;
     user-select: none;
     &:hover {
-        background: rgba(255, 255, 255, 0.15);
+        background: var(--surface-3);
     }
     :deep(.check-wrapper) {
         min-height: 20px;

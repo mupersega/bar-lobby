@@ -332,7 +332,7 @@ function resetResize() {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white;
+    color: var(--text-primary);
     font-size: 1.5rem;
     position: relative;
 

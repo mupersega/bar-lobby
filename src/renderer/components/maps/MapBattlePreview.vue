@@ -167,7 +167,7 @@ const rgbColors = [
     display: grid;
     align-items: center;
     justify-content: center;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--line-subtle);
     background-color: rgba(0, 0, 0, 0.3);
 }
 
@@ -212,7 +212,7 @@ const rgbColors = [
     border: 2px dashed rgba(255, 255, 255, 0.8);
     background-color: rgba(255, 255, 255, 0.12);
     pointer-events: none;
-    color: white;
+    color: var(--text-primary);
     font-size: 1.5rem;
 }
 
@@ -235,7 +235,7 @@ const rgbColors = [
     span {
         position: absolute;
         transform: translate(-50%, -50%);
-        color: white;
+        color: var(--text-primary);
         font-size: 1.5rem;
     }
 }
@@ -264,7 +264,7 @@ const rgbColors = [
         bottom: 13px;
         font-size: 12px;
         width: max-content;
-        color: white;
+        color: var(--text-primary);
         box-shadow:
             0 0 15px rgba(200, 200, 200, 0.5),
             0 0 25px rgba(200, 200, 200, 0.4);

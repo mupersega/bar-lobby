@@ -124,20 +124,20 @@ onMounted(() => {
 
 .cmd {
     background-color: rgba(0, 0, 0, 0.3);
-    color: white;
+    color: var(--text-primary);
     font-size: 13px;
     font-weight: bold;
     padding: 10px;
     border-radius: 3px;
     margin-right: 10px;
     min-width: 162px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--line-subtle);
 }
 
 .cmdDescription {
     flex-grow: 1;
     margin-left: 5px;
     font-size: 13px;
-    color: white;
+    color: var(--text-primary);
 }
 </style>

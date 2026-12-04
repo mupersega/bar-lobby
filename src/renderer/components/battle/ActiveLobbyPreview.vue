@@ -188,7 +188,7 @@ function openLobby() {
     display: flex;
     flex-direction: column;
     cursor: pointer;
-    font-family: Rajdhani, sans-serif;
+    font-family: var(--font-display);
     box-shadow: 0 -3px 8px rgba(0, 0, 0, 0.5);
     &:hover {
         .details-panel {

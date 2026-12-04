@@ -77,7 +77,7 @@ onKeyDown(
     padding: 20px;
     background: linear-gradient(rgb(61 61 61), rgb(28 24 30), rgb(0 0 0));
     border: none;
-    border-right: 2px solid rgba(255, 255, 255, 0.1);
+    border-right: 2px solid var(--line-subtle);
     box-shadow: none;
 }
 </style>

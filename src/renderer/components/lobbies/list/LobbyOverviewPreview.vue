@@ -167,10 +167,10 @@ const position = computed(() => {
     z-index: 10;
     width: 440px;
     pointer-events: none;
-    font-family: Rajdhani, sans-serif;
+    font-family: var(--font-display);
     background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9));
     backdrop-filter: blur(5px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--line-strong);
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.6);
     &:before {
         position: absolute;
@@ -254,7 +254,7 @@ const position = computed(() => {
 .tag {
     padding: 0 6px;
     border-radius: 3px;
-    background: rgba(255, 255, 255, 0.15);
+    background: var(--surface-3);
 }
 .versions {
     font-size: 14px;

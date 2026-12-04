@@ -166,8 +166,8 @@ const openTournaments = () => {
             font-size: 1.8rem;
             font-weight: 600;
             margin: 0 0 0 0;
-            color: white;
-            font-family: Rajdhani, sans-serif;
+            color: var(--text-primary);
+            font-family: var(--font-display);
             text-transform: uppercase;
             letter-spacing: 1px;
             margin: 15px 30px;
@@ -187,7 +187,7 @@ const openTournaments = () => {
         top: 15px;
         right: 15px;
         background: linear-gradient(45deg, #ff6b35, #ff9500);
-        color: white;
+        color: var(--text-primary);
         padding: 5px 12px;
         border-radius: 15px;
         font-size: 0.75rem;

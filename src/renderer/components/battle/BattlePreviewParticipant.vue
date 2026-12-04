@@ -75,7 +75,7 @@ const color = computed(() => {
     border-radius: 3px;
     background: rgba(0, 0, 0, 0.3);
     font-size: 14px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--line-subtle);
     overflow: hidden;
     // &.color { // disabled for now because colors need to be parsed from packet stream (because of colour gadget), and we want to skip packet parsing to speed things up
     //     padding-left: 10px;

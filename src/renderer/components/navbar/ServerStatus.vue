@@ -173,7 +173,7 @@ async function runAction(action: ServerAction | undefined) {
     min-width: 100%;
     white-space: nowrap;
     background: #111;
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--line-strong);
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
 
     // Button's own active prop applies a class that nothing styles, so the

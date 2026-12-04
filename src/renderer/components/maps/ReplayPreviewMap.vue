@@ -89,7 +89,7 @@ const noPreview = computed(() => !map.value?.imagesBlob?.preview);
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--line-subtle);
     background-color: rgba(0, 0, 0, 0.3);
 }
 
@@ -117,7 +117,7 @@ const noPreview = computed(() => !map.value?.imagesBlob?.preview);
 .box {
     position: absolute;
     background: rgba(194, 10, 10, 0.3);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--line-strong);
     box-sizing: border-box;
     &:nth-child(1) {
         background: rgba(23, 202, 32, 0.3);

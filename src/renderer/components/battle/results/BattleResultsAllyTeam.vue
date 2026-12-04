@@ -75,13 +75,13 @@ function toggle() {
     gap: 8px;
     padding: 5px 8px;
     font-weight: 600;
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--surface-1);
     border: 1px solid transparent;
-    border-bottom-color: rgba(255, 255, 255, 0.1);
+    border-bottom-color: var(--line-subtle);
     &.collapsible {
         cursor: pointer;
         &:hover {
-            background: rgba(255, 255, 255, 0.1);
+            background: var(--surface-2);
         }
     }
 }

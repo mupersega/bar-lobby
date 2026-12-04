@@ -26,7 +26,7 @@ function onMouseEnter() {
     padding: 3px 8px;
     border-radius: 3px;
     background: rgba(0, 0, 0, 0.2);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--line-subtle);
     font-size: 20px;
     backdrop-filter: blur(5px);
     filter: drop-shadow(2px 2px 2px rgba(0, 0, 0, 0.8));
@@ -34,7 +34,7 @@ function onMouseEnter() {
         pointer-events: auto;
     }
     &:hover {
-        background: rgba(255, 255, 255, 0.1);
+        background: var(--surface-2);
     }
 }
 </style>

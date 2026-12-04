@@ -219,7 +219,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 <style lang="scss" scoped>
 // Box matches LobbyTeamComponent/SpectatorsComponent so the vote panel reads as part of the same set.
 .group {
-    border: 1px inset rgba(255, 255, 255, 0.1);
+    border: 1px inset var(--line-subtle);
     background: rgba(0, 0, 0, 0.5);
     padding: 10px;
     position: relative;
@@ -301,7 +301,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     width: 100%;
     height: 10px;
     margin-top: 4px;
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--surface-2);
     border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 .fill {
@@ -343,7 +343,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     max-height: 200px;
     overflow-y: auto;
     background: rgba(0, 0, 0, 0.9);
-    border: 1px inset rgba(255, 255, 255, 0.1);
+    border: 1px inset var(--line-subtle);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
     z-index: 10;
     padding: 15px;
@@ -369,7 +369,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     &.separated {
         margin-top: 8px;
         padding-top: 6px;
-        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        border-top: 1px solid var(--line-subtle);
     }
     &:hover {
         cursor: pointer;

@@ -203,13 +203,13 @@ function onLogoClick() {
     box-shadow:
         0 1px 0 rgba(0, 0, 0, 0.4),
         0 3px 5px rgba(0, 0, 0, 0.5);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid var(--line-subtle);
     gap: 1px;
     transition:
         transform 0.3s,
         opacity 0.3s;
     z-index: 2;
-    font-family: Rajdhani, sans-serif;
+    font-family: var(--font-display);
     &.hidden {
         opacity: 0;
         transform: translateY(-100%);
@@ -275,7 +275,7 @@ function onLogoClick() {
         &:hover,
         &.active {
             background: radial-gradient(rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.15));
-            color: #fff;
+            color: var(--text-primary);
             text-shadow: 0 0 7px #fff;
             box-shadow:
                 1px 0 0 rgba(255, 255, 255, 0.2),
@@ -339,8 +339,8 @@ function onLogoClick() {
         }
         &:hover,
         &.active {
-            color: #fff;
-            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-primary);
+            background: var(--surface-1);
             box-shadow:
                 inset 0 2px 10px rgba(0, 0, 0, 0.5),
                 0 1px 0 rgba(255, 255, 255, 0.2);

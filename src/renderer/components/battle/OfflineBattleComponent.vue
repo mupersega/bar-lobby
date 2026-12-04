@@ -214,7 +214,7 @@ function onMapSelected(map: MapData) {
     padding: 5px;
     color: rgba(255, 255, 255, 0.5);
     &:hover {
-        color: #fff;
+        color: var(--text-primary);
     }
 }
 

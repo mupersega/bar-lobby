@@ -232,7 +232,7 @@ async function removeFriend() {
     background: rgba(0, 0, 0, 0.3);
     padding: 5px 8px;
     border-radius: 3px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--line-subtle);
 }
 
 .square {

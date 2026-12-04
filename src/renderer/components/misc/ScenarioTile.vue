@@ -33,7 +33,7 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
     justify-content: flex-start;
     position: relative;
     border: 4px solid rgba(0, 0, 0, 0.2);
-    outline: 1px solid rgba(255, 255, 255, 0.1);
+    outline: 1px solid var(--line-subtle);
     outline-offset: -1px;
     overflow: hidden;
     transition: 0.1s all;

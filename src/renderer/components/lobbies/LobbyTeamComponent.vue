@@ -180,7 +180,7 @@ function isBoss(member: Member): boolean {
 
 <style lang="scss" scoped>
 .group {
-    border: 1px inset rgba(255, 255, 255, 0.1);
+    border: 1px inset var(--line-subtle);
     background: rgba(0, 0, 0, 0.5);
     // min-height: 100px;
     padding: 10px;
@@ -191,7 +191,7 @@ function isBoss(member: Member): boolean {
         &:before {
             width: 100%;
             height: 100%;
-            background: rgba(255, 255, 255, 0.1);
+            background: var(--surface-2);
         }
     }
     &.highlight-error {
@@ -262,7 +262,7 @@ function isBoss(member: Member): boolean {
     box-shadow: inset 0 0 10px rgba(0, 0, 0, 1);
     &:hover {
         color: rgba(255, 255, 255, 0.9);
-        background-color: rgba(255, 255, 255, 0.05);
+        background-color: var(--surface-1);
     }
 }
 
@@ -287,8 +287,8 @@ function isBoss(member: Member): boolean {
 
     &:hover {
         color: rgba(255, 255, 255, 0.9);
-        background-color: rgba(255, 255, 255, 0.05);
-        border-color: rgba(255, 255, 255, 0.2);
+        background-color: var(--surface-1);
+        border-color: var(--line-strong);
     }
 }
 .collapse-team {

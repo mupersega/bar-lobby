@@ -72,7 +72,7 @@ if (props.event.timeoutMs) {
     color: rgba(255, 255, 255, 0.3);
     margin-left: auto;
     &:hover {
-        color: #fff;
+        color: var(--text-primary);
     }
 }
 </style>

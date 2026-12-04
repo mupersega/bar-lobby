@@ -73,7 +73,7 @@ function remove(tag: string) {
     background: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.15);
     &:hover {
-        background: rgba(255, 255, 255, 0.2);
+        background: var(--surface-4);
     }
 }
 .unknown {

@@ -146,11 +146,11 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
     gap: 10px;
     padding: 5px 8px;
     background: rgba(0, 0, 0, 0.3);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--line-subtle);
     border-radius: 3px;
     cursor: pointer;
     &:hover {
-        background: rgba(255, 255, 255, 0.1);
+        background: var(--surface-2);
         border-color: rgba(255, 255, 255, 0.3);
     }
     .summary {

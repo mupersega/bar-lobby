@@ -150,7 +150,7 @@ function reset() {
     flex-direction: row;
     padding: 10px;
     gap: 10px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid var(--line-subtle);
 }
 
 .gridform {

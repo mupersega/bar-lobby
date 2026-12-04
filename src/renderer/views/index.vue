@@ -140,11 +140,11 @@ function playOffline() {
     align-self: center;
     width: 500px;
     text-transform: uppercase;
-    font-family: Rajdhani;
+    font-family: var(--font-display);
     font-weight: bold;
     font-size: 2rem;
     padding: 20px 40px;
-    color: #fff;
+    color: var(--text-primary);
     background: linear-gradient(90deg, #22c55e, #16a34a);
     border: none;
     border-radius: 2px;
@@ -168,7 +168,7 @@ function playOffline() {
     left: 50%;
     width: 200%;
     height: 200%;
-    background: rgba(255, 255, 255, 0.2);
+    background: var(--surface-4);
     transform: translate(-50%, -50%) scale(0);
     border-radius: 50%;
     transition: transform 0.4s ease;

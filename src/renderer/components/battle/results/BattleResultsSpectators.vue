@@ -59,16 +59,16 @@ const collapsed = ref(true);
     font-weight: 600;
     cursor: pointer;
     opacity: 0.8;
-    background: rgba(255, 255, 255, 0.05);
+    background: var(--surface-1);
     border: 1px solid transparent;
-    border-bottom-color: rgba(255, 255, 255, 0.1);
+    border-bottom-color: var(--line-subtle);
     &.mine {
         opacity: 1;
         border-color: rgba(255, 255, 255, 0.35);
         background: rgba(255, 255, 255, 0.08);
     }
     &:hover {
-        background: rgba(255, 255, 255, 0.1);
+        background: var(--surface-2);
     }
 }
 .count {

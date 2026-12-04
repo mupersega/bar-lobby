@@ -98,7 +98,7 @@ if (props.alert.timeoutMs) {
     align-items: center;
     justify-content: center;
     &:hover {
-        color: #fff;
+        color: var(--text-primary);
     }
 }
 </style>
