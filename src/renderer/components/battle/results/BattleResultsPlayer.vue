@@ -151,7 +151,7 @@ async function acceptFriendRequest() {
     white-space: nowrap;
 }
 .me {
-    border-color: var(--line-strong);
+    border-color: var(--line-emphasis);
     background: var(--surface-2);
     &.winner {
         border-color: color-mix(in srgb, var(--accent-primary) 50%, transparent);

@@ -90,13 +90,13 @@ import BattleLobbyDrawer from "@renderer/components/battle/BattleLobbyDrawer.vue
         left: 0;
         top: 0;
         z-index: -1;
-        background: linear-gradient(90deg, var(--scrim-2) 60%, transparent 100%);
+        background: linear-gradient(90deg, var(--scrim-3) 60%, transparent 100%);
         backdrop-filter: blur(8px) brightness(150%);
         transform: skewX(30deg);
         border-top: 1px solid var(--line-strong);
-        border-right: 1px solid var(--line-strong);
+        border-right: 1px solid var(--line-emphasis);
         border-bottom: 1px solid var(--line-subtle);
-        box-shadow: 3px 2px 10px var(--shadow-1);
+        box-shadow: 3px 2px 10px var(--shadow-2);
     }
     &:hover {
         left: 0;
@@ -129,7 +129,7 @@ import BattleLobbyDrawer from "@renderer/components/battle/BattleLobbyDrawer.vue
         color-mix(in srgb, var(--accent-danger) 90%, transparent),
         color-mix(in srgb, color-mix(in srgb, var(--accent-danger) 75%, var(--bg)) 90%, transparent)
     );
-    border-top: 1px solid var(--line-strong);
+    border-top: 1px solid var(--line-emphasis);
     border-bottom: 1px solid transparent;
     border-right: 1px solid var(--line-strong);
     display: flex;

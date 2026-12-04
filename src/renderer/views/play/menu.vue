@@ -186,7 +186,7 @@ const openTournaments = () => {
         position: absolute;
         top: 15px;
         right: 15px;
-        background: linear-gradient(45deg, var(--state-limited), var(--state-limited));
+        background: var(--state-limited);
         color: var(--text-primary);
         padding: 5px 12px;
         border-radius: 15px;
@@ -199,17 +199,17 @@ const openTournaments = () => {
     &:hover {
         transform: translateY(-3px);
         transition: background-color 0.1s linear 0s;
-        background-color: var(--surface-5);
+        background-color: var(--surface-6);
         :deep(.panel) {
             border-color: var(--line-bright);
             box-shadow:
-                -1px 0 0 var(--shadow-1),
-                1px 0 0 var(--shadow-1),
-                0 1px 0 var(--shadow-1),
-                0 -1px 0 var(--shadow-1),
+                -1px 0 0 var(--shadow-2),
+                1px 0 0 var(--shadow-2),
+                0 1px 0 var(--shadow-2),
+                0 -1px 0 var(--shadow-2),
                 inset 0 0 50px var(--highlight-2),
                 inset 0 3px 8px var(--highlight-2),
-                5px 10px 20px var(--shadow-3);
+                5px 10px 20px var(--shadow-4);
         }
 
         .card-content h2 {
@@ -223,7 +223,7 @@ const openTournaments = () => {
         }
 
         :deep(.panel) {
-            background: linear-gradient(var(--scrim-2), var(--scrim-2), var(--scrim-3));
+            background: linear-gradient(var(--scrim-3), var(--scrim-2), var(--scrim-3));
         }
 
         &:hover {

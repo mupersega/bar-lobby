@@ -168,10 +168,10 @@ const position = computed(() => {
     width: 440px;
     pointer-events: none;
     font-family: var(--font-display);
-    background: linear-gradient(var(--scrim-4), var(--scrim-4));
+    background: linear-gradient(var(--scrim-5), var(--scrim-6));
     backdrop-filter: blur(5px);
     border: 1px solid var(--line-strong);
-    box-shadow: 0 3px 12px var(--shadow-2);
+    box-shadow: 0 3px 12px var(--shadow-3);
     &:before {
         position: absolute;
         inset: 0;
@@ -183,7 +183,7 @@ const position = computed(() => {
     &.active {
         border-color: var(--accent-primary);
         box-shadow:
-            0 3px 12px var(--shadow-2),
+            0 3px 12px var(--shadow-3),
             0 0 8px color-mix(in srgb, var(--accent-primary) 35%, transparent);
     }
 }

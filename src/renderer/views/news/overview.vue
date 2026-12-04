@@ -59,13 +59,13 @@ const { t } = useTypedI18n();
 
 .logo {
     margin-top: 30px;
-    filter: drop-shadow(3px 3px 5px var(--shadow-3));
+    filter: drop-shadow(3px 3px 5px var(--shadow-4));
     align-self: center;
     width: 500px;
 }
 
 .new-lobby-alpha {
-    filter: drop-shadow(3px 3px 5px var(--shadow-3));
+    filter: drop-shadow(3px 3px 5px var(--shadow-4));
     font-size: 32px;
     margin-top: 30px;
     align-self: center;
@@ -76,7 +76,7 @@ const { t } = useTypedI18n();
 
 .new-lobby-subtext {
     color: var(--text-secondary);
-    filter: drop-shadow(3px 3px 5px var(--shadow-3));
+    filter: drop-shadow(3px 3px 5px var(--shadow-4));
     max-width: 800px;
     text-align: center;
     font-size: 20px;

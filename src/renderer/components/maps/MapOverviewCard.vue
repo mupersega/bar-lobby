@@ -67,10 +67,10 @@ const imageUrl = computed(() =>
         width: 100%;
         height: 100%;
         box-shadow:
-            inset 0 1px 0 var(--shadow-1),
-            inset 0 -1px 0 var(--shadow-1),
-            inset 1px 0 0 var(--shadow-1),
-            inset -1px 0 0 var(--shadow-1);
+            inset 0 1px 0 var(--shadow-2),
+            inset 0 -1px 0 var(--shadow-2),
+            inset 1px 0 0 var(--shadow-2),
+            inset -1px 0 0 var(--shadow-2);
         border: 3px solid var(--shadow-1);
         z-index: 5;
     }
@@ -109,7 +109,7 @@ const imageUrl = computed(() =>
     &:after {
         @include fullsize;
         z-index: 1;
-        background: linear-gradient(transparent, var(--scrim-2), transparent);
+        background: linear-gradient(transparent, var(--scrim-3), transparent);
         transition: 0.2s opacity ease-in-out;
     }
     transition: 0.2s ease-in-out;
@@ -152,7 +152,7 @@ const imageUrl = computed(() =>
     padding: 10px;
     font-size: 38px;
     font-weight: 600;
-    text-shadow: 2px 2px 0px var(--shadow-2);
+    text-shadow: 2px 2px 0px var(--shadow-3);
     transition: 0.2s opacity;
 }
 .attributes {

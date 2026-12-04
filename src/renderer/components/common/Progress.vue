@@ -64,7 +64,7 @@ watch(
     &__current {
         width: var(--progress);
         height: 100%;
-        background: var(--surface-4);
+        background: var(--surface-5);
     }
     &.themed .progress__current {
         background: linear-gradient(
@@ -72,7 +72,7 @@ watch(
             color-mix(in srgb, var(--data-positive) 50%, transparent) 50%,
             color-mix(in srgb, color-mix(in srgb, var(--data-positive) 75%, var(--bg)) 50%, transparent) 51%
         );
-        border-top: 1px solid var(--line-strong);
+        border-top: 1px solid var(--line-emphasis);
         transition: width 300ms cubic-bezier(0.23, 0.29, 0.04, 1);
     }
     &.pulse .progress__current {

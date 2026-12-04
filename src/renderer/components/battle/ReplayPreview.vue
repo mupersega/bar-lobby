@@ -178,6 +178,6 @@ function getStripeResult(index: number) {
     height: auto;
 }
 .divider {
-    background: var(--surface-4);
+    background: var(--surface-5);
 }
 </style>

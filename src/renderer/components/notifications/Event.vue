@@ -49,9 +49,9 @@ if (props.event.timeoutMs) {
     pointer-events: auto;
     border: 1px solid var(--line-subtle);
     box-shadow:
-        1px 1px 3px var(--shadow-2),
+        1px 1px 3px var(--shadow-3),
         inset 0 0 0 1px var(--highlight-2);
-    background: linear-gradient(to bottom, var(--scrim-2), var(--scrim-3));
+    background: linear-gradient(to bottom, var(--scrim-2), var(--scrim-4));
     backdrop-filter: blur(4px);
     &:hover {
         background: linear-gradient(to bottom, var(--surface-2), var(--scrim-3));

@@ -24,7 +24,7 @@ function onClick() {
 .control {
     flex-grow: 1;
     &.selected {
-        background-color: var(--surface-5);
+        background-color: var(--surface-6);
         &:hover {
             background-color: var(--surface-5);
         }

@@ -252,8 +252,8 @@ const rgbColors = [
     width: 14px;
     height: 14px;
     border-radius: 14px;
-    border: 1px solid var(--shadow-2);
-    box-shadow: 1px 1px var(--shadow-2);
+    border: 1px solid var(--shadow-3);
+    box-shadow: 1px 1px var(--shadow-3);
     transform: translateX(-6px) translateY(-6px);
     &-tooltip {
         display: flex;

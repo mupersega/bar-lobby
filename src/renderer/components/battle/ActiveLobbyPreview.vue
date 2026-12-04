@@ -189,14 +189,14 @@ function openLobby() {
     flex-direction: column;
     cursor: pointer;
     font-family: var(--font-display);
-    box-shadow: 0 -3px 8px var(--shadow-2);
+    box-shadow: 0 -3px 8px var(--shadow-3);
     &:hover {
         .details-panel {
             transform: translateY(0);
-            border-color: var(--line-strong);
+            border-color: var(--line-emphasis);
         }
         .summary {
-            border-color: var(--line-strong);
+            border-color: var(--line-emphasis);
             border-top-color: transparent;
             box-shadow: inset 0 0 0 999px var(--highlight-1);
         }
@@ -233,7 +233,7 @@ function openLobby() {
 }
 .details-panel {
     @extend %preview-surface;
-    background: linear-gradient(var(--scrim-4), var(--scrim-4));
+    background: var(--scrim-5);
     transform: translateY(100%);
     transition:
         transform 0.25s ease-out,
@@ -330,7 +330,7 @@ function openLobby() {
     padding: 0 12px;
     font-size: 18px;
     font-weight: 600;
-    background: linear-gradient(var(--scrim-4), var(--scrim-4));
+    background: linear-gradient(var(--scrim-5), var(--scrim-6));
     transition:
         box-shadow 0.2s,
         border-color 0.25s;

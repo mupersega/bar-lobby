@@ -67,11 +67,11 @@ if (props.alert.timeoutMs) {
     align-items: center;
     justify-content: space-between;
     font-size: 16px;
-    box-shadow: 1px 1px 5px var(--shadow-2);
+    box-shadow: 1px 1px 5px var(--shadow-3);
     height: 30px;
     overflow: hidden;
     margin-bottom: 5px;
-    border-top: 1px solid var(--line-strong);
+    border-top: 1px solid var(--line-emphasis);
     background: linear-gradient(
         to bottom,
         color-mix(in srgb, var(--accent-info) 30%, var(--bg-3)),
@@ -84,7 +84,11 @@ if (props.alert.timeoutMs) {
     }
     &.warning {
         border-top: 1px solid var(--line-bright);
-        background: linear-gradient(to bottom, var(--accent-primary), color-mix(in srgb, var(--accent-primary) 75%, var(--bg)));
+        background: linear-gradient(
+            to bottom,
+            color-mix(in srgb, var(--accent-primary) 80%, var(--bg)),
+            color-mix(in srgb, var(--accent-primary) 60%, var(--bg))
+        );
     }
 }
 .icon {

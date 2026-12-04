@@ -52,7 +52,7 @@ import Control from "@renderer/components/controls/Control.vue";
     .p-button:hover {
         background: var(--surface-1);
         color: var(--text-primary);
-        text-shadow: 1px 1px 0 var(--shadow-2);
+        text-shadow: 1px 1px 0 var(--shadow-3);
     }
 }
 </style>

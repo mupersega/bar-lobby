@@ -28,7 +28,7 @@ const devlogRssFeed = await miscApi.getDevlogRssFeed(20);
     margin-top: 30px;
     margin-bottom: 15px;
     align-self: center;
-    filter: drop-shadow(3px 3px 5px var(--shadow-3));
+    filter: drop-shadow(3px 3px 5px var(--shadow-4));
     text-transform: uppercase;
 }
 

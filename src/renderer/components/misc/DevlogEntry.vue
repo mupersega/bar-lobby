@@ -45,14 +45,14 @@ function openEntry() {
 .dev-entry {
     padding: 10px 12px;
     margin-bottom: 10px;
-    background: var(--scrim-3);
+    background: var(--scrim-4);
     border: 1px solid var(--line-strong);
     transition: 0.1s all;
 
     &.clickable {
         cursor: pointer;
         &:hover {
-            background: var(--scrim-4);
+            background: var(--scrim-5);
             border-color: var(--line-bright);
         }
     }

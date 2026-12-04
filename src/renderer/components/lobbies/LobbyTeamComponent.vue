@@ -227,11 +227,11 @@ function isBoss(member: Member): boolean {
 
 .title {
     font-size: 20px;
-    filter: drop-shadow(2px 2px 2px var(--shadow-3));
+    filter: drop-shadow(2px 2px 2px var(--shadow-4));
 }
 
 .member-count {
-    filter: drop-shadow(2px 2px 2px var(--shadow-3));
+    filter: drop-shadow(2px 2px 2px var(--shadow-4));
     display: inline-block;
     vertical-align: middle;
 }
@@ -254,12 +254,12 @@ function isBoss(member: Member): boolean {
     width: 100%;
     text-align: center;
     text-transform: uppercase;
-    text-shadow: inset 0 0 10px var(--shadow-3);
+    text-shadow: inset 0 0 10px var(--shadow-4);
     font-size: 1.2em;
     color: var(--text-disabled);
     cursor: pointer;
     transition: all 0.3s;
-    box-shadow: inset 0 0 10px var(--shadow-3);
+    box-shadow: inset 0 0 10px var(--shadow-4);
     &:hover {
         color: var(--text-primary);
         background-color: var(--surface-1);
@@ -277,13 +277,13 @@ function isBoss(member: Member): boolean {
 
     text-align: center;
     text-transform: uppercase;
-    text-shadow: inset 0 0 10px var(--shadow-3);
+    text-shadow: inset 0 0 10px var(--shadow-4);
     font-size: 1.2em;
 
     color: color-mix(in srgb, var(--accent-danger-text) 70%, transparent);
     cursor: pointer;
     transition: all 0.3s;
-    box-shadow: inset 0 0 10px var(--shadow-3);
+    box-shadow: inset 0 0 10px var(--shadow-4);
 
     &:hover {
         color: var(--text-primary);

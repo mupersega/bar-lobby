@@ -34,19 +34,19 @@ defineProps<{
     max-height: 100%;
     display: flex;
     flex-direction: column;
-    background: linear-gradient(var(--scrim-3), var(--scrim-2), var(--scrim-3));
+    background: linear-gradient(var(--scrim-3), var(--scrim-2), var(--scrim-4));
     backdrop-filter: blur(10px) brightness(1) saturate(2); //doesn't support opacity transition
     border: 1px solid var(--line-strong);
-    border-top: 1px solid var(--line-strong);
+    border-top: 1px solid var(--line-emphasis);
     border-bottom: 1px solid var(--line-strong);
     box-shadow:
-        -1px 0 0 var(--shadow-1),
-        1px 0 0 var(--shadow-1),
-        0 1px 0 var(--shadow-1),
-        0 -1px 0 var(--shadow-1),
+        -1px 0 0 var(--shadow-2),
+        1px 0 0 var(--shadow-2),
+        0 1px 0 var(--shadow-2),
+        0 -1px 0 var(--shadow-2),
         inset 0 0 50px var(--highlight-2),
         inset 0 3px 8px var(--highlight-2),
-        3px 3px 10px var(--shadow-3);
+        3px 3px 10px var(--shadow-4);
     &.empty {
         background: transparent;
         backdrop-filter: none;

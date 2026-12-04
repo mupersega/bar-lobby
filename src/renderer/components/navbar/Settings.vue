@@ -550,7 +550,7 @@ async function uploadLogsCommand(event) {
     transition: border-color 0.15s;
 
     &:hover {
-        border-color: var(--line-strong);
+        border-color: var(--line-emphasis);
     }
 
     &.selected {

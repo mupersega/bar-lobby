@@ -29,7 +29,7 @@ function onMouseEnter() {
     border: 1px solid var(--line-subtle);
     font-size: 20px;
     backdrop-filter: blur(5px);
-    filter: drop-shadow(2px 2px 2px var(--shadow-3));
+    filter: drop-shadow(2px 2px 2px var(--shadow-4));
     &.dragging {
         pointer-events: auto;
     }

@@ -46,7 +46,7 @@ async function playOffline() {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--scrim-3);
+    background: var(--scrim-4);
     backdrop-filter: blur(2px);
 }
 
@@ -57,9 +57,9 @@ async function playOffline() {
     gap: 16px;
     padding: 30px 40px;
     border-radius: 4px;
-    background: var(--scrim-4);
+    background: var(--scrim-6);
     border: 1px solid var(--line-strong);
-    box-shadow: 0 4px 16px var(--shadow-2);
+    box-shadow: 0 4px 16px var(--shadow-3);
 }
 
 .status {

@@ -28,7 +28,7 @@ defineProps<{
     max-width: 475px;
     min-height: 400px;
     max-height: 400px;
-    background: var(--scrim-4);
+    background: var(--scrim-6);
     font-family: var(--font-body);
     :deep(.content) {
         padding: 0;

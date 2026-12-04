@@ -93,7 +93,7 @@ function onPicked(names: string[]) {
     background-position: center;
     border: 1px solid var(--line-strong);
     &:hover {
-        border-color: var(--shadow-3);
+        border-color: var(--shadow-4);
         .remove {
             opacity: 1;
         }
@@ -108,6 +108,6 @@ function onPicked(names: string[]) {
     justify-content: center;
     cursor: pointer;
     opacity: 0;
-    background: var(--scrim-3);
+    background: var(--scrim-4);
 }
 </style>

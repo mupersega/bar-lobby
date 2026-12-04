@@ -66,7 +66,7 @@ onBeforeUnmount(onHide);
 .p-contextmenu,
 .p-submenu-list {
     border: 1px solid var(--line-strong);
-    box-shadow: 3px 3px 10px var(--shadow-2);
+    box-shadow: 3px 3px 10px var(--shadow-3);
     font-weight: 500;
 }
 .p-submenu-list {

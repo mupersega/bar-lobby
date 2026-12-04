@@ -174,12 +174,12 @@ async function runAction(action: ServerAction | undefined) {
     white-space: nowrap;
     background: var(--bg);
     border: 1px solid var(--line-strong);
-    box-shadow: 0 5px 10px var(--shadow-2);
+    box-shadow: 0 5px 10px var(--shadow-3);
 
     // Button's own active prop applies a class that nothing styles, so the
     // current entry is marked here instead.
     .current {
-        background-color: var(--surface-4);
+        background-color: var(--surface-5);
         font-weight: bold;
     }
 }

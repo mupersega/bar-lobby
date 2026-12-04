@@ -14,16 +14,20 @@
     --surface-2: rgba(255, 255, 255, 0.1);
     --surface-3: rgba(255, 255, 255, 0.15);
     --surface-4: rgba(255, 255, 255, 0.2);
-    --surface-5: rgba(255, 255, 255, 0.5);
+    --surface-5: rgba(255, 255, 255, 0.3);
+    --surface-6: rgba(255, 255, 255, 0.5);
     --surface-inverse: #eee;
     --scrim-1: rgba(0, 0, 0, 0.2);
     --scrim-2: rgba(0, 0, 0, 0.3);
     --scrim-3: rgba(0, 0, 0, 0.5);
-    --scrim-4: rgba(0, 0, 0, 0.8);
+    --scrim-4: rgba(0, 0, 0, 0.65);
+    --scrim-5: rgba(0, 0, 0, 0.8);
+    --scrim-6: rgba(0, 0, 0, 0.95);
 
     // Lines
     --line-subtle: rgba(255, 255, 255, 0.1);
     --line-strong: rgba(255, 255, 255, 0.2);
+    --line-emphasis: rgba(255, 255, 255, 0.3);
     --line-bright: rgba(255, 255, 255, 0.5);
 
     // Text
@@ -34,9 +38,10 @@
     --text-inverse: #111;
 
     // Shadows and highlights
-    --shadow-1: rgba(0, 0, 0, 0.3);
-    --shadow-2: rgba(0, 0, 0, 0.5);
-    --shadow-3: rgba(0, 0, 0, 0.8);
+    --shadow-1: rgba(0, 0, 0, 0.1);
+    --shadow-2: rgba(0, 0, 0, 0.3);
+    --shadow-3: rgba(0, 0, 0, 0.5);
+    --shadow-4: rgba(0, 0, 0, 0.8);
     --highlight-1: rgba(255, 255, 255, 0.05);
     --highlight-2: rgba(255, 255, 255, 0.15);
     --highlight-3: rgba(255, 255, 255, 0.6);

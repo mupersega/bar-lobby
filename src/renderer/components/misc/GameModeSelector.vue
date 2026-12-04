@@ -67,7 +67,7 @@ async function selectGameMode(gameMode: GameModeID) {
         font-size: 2rem;
         text-transform: uppercase;
         font-weight: bold;
-        filter: drop-shadow(3px 3px 5px var(--shadow-3));
+        filter: drop-shadow(3px 3px 5px var(--shadow-4));
     }
     &.classic {
         background-image: url("/src/renderer/assets/images/backgrounds/5.jpg");
@@ -93,7 +93,7 @@ async function selectGameMode(gameMode: GameModeID) {
     z-index: 1;
     filter: brightness(1);
     transform: scale(1.05) skewX(0deg);
-    box-shadow: 0 0 10px 5px var(--shadow-2);
+    box-shadow: 0 0 10px 5px var(--shadow-3);
 }
 
 .quick-play-button {

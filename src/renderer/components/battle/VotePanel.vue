@@ -245,7 +245,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     left: 0;
     width: 100%;
     height: 3px;
-    background: var(--surface-5);
+    background: var(--surface-6);
     visibility: hidden;
     &.visible {
         visibility: visible;
@@ -261,7 +261,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 }
 .title {
     font-size: 20px;
-    filter: drop-shadow(2px 2px 2px var(--shadow-3));
+    filter: drop-shadow(2px 2px 2px var(--shadow-4));
 }
 .action {
     font-size: 16px;
@@ -325,7 +325,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     width: 2px;
     transform: translateX(-50%);
     background: var(--surface-inverse);
-    box-shadow: 0 0 2px var(--shadow-3);
+    box-shadow: 0 0 2px var(--shadow-4);
 }
 .quorum-text {
     text-align: center;
@@ -342,9 +342,9 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     width: 100%;
     max-height: 200px;
     overflow-y: auto;
-    background: var(--scrim-4);
+    background: var(--scrim-6);
     border: 1px inset var(--line-subtle);
-    box-shadow: 0 4px 8px var(--shadow-2);
+    box-shadow: 0 4px 8px var(--shadow-3);
     z-index: 10;
     padding: 15px;
 }

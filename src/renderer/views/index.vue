@@ -110,7 +110,7 @@ function playOffline() {
 }
 
 .logo {
-    filter: drop-shadow(3px 3px 5px var(--shadow-3));
+    filter: drop-shadow(3px 3px 5px var(--shadow-4));
     margin-bottom: 80px;
 }
 

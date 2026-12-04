@@ -52,7 +52,7 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
     &:after {
         @include fullsize;
         z-index: 1;
-        background: linear-gradient(transparent 70%, var(--scrim-4));
+        background: linear-gradient(transparent 70%, var(--scrim-6));
         outline: 1px solid var(--line-strong);
         outline-offset: -1px;
         transition: 0.1s all;

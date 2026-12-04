@@ -199,10 +199,10 @@ function onLogoClick() {
     flex-direction: row;
     justify-content: flex-start;
     backdrop-filter: blur(5px);
-    background: linear-gradient(var(--scrim-4), var(--scrim-4));
+    background: linear-gradient(var(--scrim-5), var(--scrim-6));
     box-shadow:
-        0 1px 0 var(--shadow-2),
-        0 3px 5px var(--shadow-2);
+        0 1px 0 var(--shadow-3),
+        0 3px 5px var(--shadow-3);
     border-bottom: 1px solid var(--line-subtle);
     gap: 1px;
     transition:
@@ -281,8 +281,8 @@ function onLogoClick() {
                 1px 0 0 var(--highlight-2),
                 -1px 0 0 var(--highlight-2),
                 0 1px 0 var(--highlight-2),
-                7px -3px 10px var(--shadow-2),
-                -7px -3px 10px var(--shadow-2) !important;
+                7px -3px 10px var(--shadow-3),
+                -7px -3px 10px var(--shadow-3) !important;
         }
         &.active {
             z-index: 2;
@@ -299,7 +299,7 @@ function onLogoClick() {
     gap: 1px;
 }
 .primary-left {
-    box-shadow: 5px 0 20px var(--shadow-2);
+    box-shadow: 5px 0 20px var(--shadow-3);
     &:first-child {
         box-shadow: 1px 0 0 var(--highlight-1);
     }
@@ -310,7 +310,7 @@ function onLogoClick() {
     }
 }
 .primary-right {
-    box-shadow: -5px 0 20px var(--shadow-2);
+    box-shadow: -5px 0 20px var(--shadow-3);
     &:first-child {
         box-shadow:
             1px 0 0 var(--highlight-1),
@@ -324,7 +324,7 @@ function onLogoClick() {
     flex-direction: row;
     background: linear-gradient(var(--scrim-1), var(--scrim-2));
     width: 100%;
-    box-shadow: inset 2px 2px 10px var(--shadow-2);
+    box-shadow: inset 2px 2px 10px var(--shadow-3);
     border-top: 1px solid var(--line-strong);
     display: flex;
     height: 36px;
@@ -342,7 +342,7 @@ function onLogoClick() {
             color: var(--text-primary);
             background: var(--surface-1);
             box-shadow:
-                inset 0 2px 10px var(--shadow-2),
+                inset 0 2px 10px var(--shadow-3),
                 0 1px 0 var(--highlight-2);
         }
     }
@@ -358,8 +358,8 @@ function onLogoClick() {
         1px 0 0 color-mix(in srgb, var(--accent-danger) 41.8%, transparent),
         -1px 0 0 color-mix(in srgb, var(--accent-danger) 41.8%, transparent),
         0 1px 0 color-mix(in srgb, var(--accent-danger) 41.8%, transparent),
-        7px -3px 10px var(--shadow-2),
-        -7px -3px 10px var(--shadow-2) !important;
+        7px -3px 10px var(--shadow-3),
+        -7px -3px 10px var(--shadow-3) !important;
 }
 .user {
     text-transform: unset;

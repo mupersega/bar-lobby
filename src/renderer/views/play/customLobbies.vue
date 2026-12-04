@@ -397,7 +397,7 @@ onActivated(() => {
     padding: 0 6px;
     border-radius: 8px;
     font-size: 13px;
-    background: var(--surface-4);
+    background: var(--surface-5);
 }
 .join-lobby {
     display: flex;

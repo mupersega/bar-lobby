@@ -57,7 +57,7 @@ onKeyDown(
     &.is-open {
         transform: translateX(0);
     }
-    box-shadow: 0 0 8px 1px var(--shadow-3);
+    box-shadow: 0 0 8px 1px var(--shadow-4);
 }
 
 .backdrop {

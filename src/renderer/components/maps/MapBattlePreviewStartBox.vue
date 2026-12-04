@@ -360,7 +360,7 @@ function resetResize() {
     box-shadow:
         0 0 8px var(--highlight-3),
         0 0 15px var(--highlight-3);
-    background-color: var(--surface-5);
+    background-color: var(--surface-6);
 }
 
 .box.disabled .box-tooltip-side:hover,
@@ -464,7 +464,7 @@ $sideLength: calc(100% - $sideWidth);
         box-shadow:
             0 0 8px var(--highlight-3),
             0 0 15px var(--highlight-2);
-        background-color: var(--surface-2);
+        background-color: var(--surface-1);
     }
     50% {
         box-shadow:

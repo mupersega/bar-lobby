@@ -81,12 +81,12 @@ function toggle() {
     &.collapsible {
         cursor: pointer;
         &:hover {
-            background: var(--surface-2);
+            background: var(--surface-3);
         }
     }
 }
 .mine .header {
-    border-color: var(--line-strong);
+    border-color: var(--line-emphasis);
     background: var(--surface-2);
 }
 .winner .header {

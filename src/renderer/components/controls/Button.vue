@@ -92,7 +92,7 @@ $btnColors: (
         &:hover {
             background-color: color-mix(in srgb, #{$color} 80%, transparent);
             box-shadow:
-                1px 1px 3px var(--shadow-1),
+                1px 1px 3px var(--shadow-2),
                 inset 0 -17px 0 var(--shadow-1);
         }
     }

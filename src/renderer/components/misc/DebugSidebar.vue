@@ -157,7 +157,7 @@ function causeError() {
     gap: 10px;
     &.active {
         transform: translateX(0);
-        box-shadow: -5px 0 5px var(--shadow-2);
+        box-shadow: -5px 0 5px var(--shadow-3);
     }
     .toggle {
         position: absolute;
@@ -169,7 +169,7 @@ function causeError() {
             border: 1px solid var(--line-strong);
             border-right: none;
             border-bottom: none;
-            box-shadow: -5px 2px 5px var(--shadow-2);
+            box-shadow: -5px 2px 5px var(--shadow-3);
             &:hover {
                 background: var(--bg-2);
             }

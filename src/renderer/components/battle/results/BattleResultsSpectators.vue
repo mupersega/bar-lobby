@@ -64,11 +64,11 @@ const collapsed = ref(true);
     border-bottom-color: var(--line-subtle);
     &.mine {
         opacity: 1;
-        border-color: var(--line-strong);
+        border-color: var(--line-emphasis);
         background: var(--surface-2);
     }
     &:hover {
-        background: var(--surface-2);
+        background: var(--surface-3);
     }
 }
 .count {

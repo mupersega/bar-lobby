@@ -114,7 +114,7 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
     height: 184px;
     border-radius: 1%;
     margin-right: 20px;
-    border: 1px solid var(--line-strong);
+    border: 1px solid var(--line-emphasis);
     backdrop-filter: blur(2px);
 }
 
@@ -151,7 +151,7 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
     cursor: pointer;
     &:hover {
         background: var(--surface-2);
-        border-color: var(--line-strong);
+        border-color: var(--line-emphasis);
     }
     .summary {
         flex-grow: 1;
