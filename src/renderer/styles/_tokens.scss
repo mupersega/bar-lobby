@@ -1,0 +1,18 @@
+/*
+ * SPDX-FileCopyrightText: 2026 The BAR Lobby Authors
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+// Design tokens. Names follow the UI 3.0 style guide's variables (surface/1 is --surface-1).
+:root {
+    --surface-1: rgba(255, 255, 255, 0.05);
+    --surface-2: rgba(255, 255, 255, 0.1);
+    --surface-3: rgba(255, 255, 255, 0.15);
+    --surface-4: rgba(255, 255, 255, 0.2);
+    --line-subtle: rgba(255, 255, 255, 0.1);
+    --line-strong: rgba(255, 255, 255, 0.2);
+    --text-primary: #fff;
+    --font-body: Poppins, sans-serif;
+    --font-display: Rajdhani, sans-serif;
+}
