@@ -255,7 +255,7 @@ function onGameSelected(gameVersion: string) {
     height: auto;
 }
 .datagridstripe {
-    background-color: #00000033;
+    background-color: var(--scrim-1);
 }
 .start-game {
     display: flex;

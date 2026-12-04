@@ -52,7 +52,7 @@ function onBack() {
 }
 .item {
     padding: 5px 10px;
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--text-muted);
     display: flex;
     align-items: center;
     font-size: 16px;
@@ -65,6 +65,6 @@ function onBack() {
     padding: 5px 5px;
 }
 .separator {
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--text-muted);
 }
 </style>

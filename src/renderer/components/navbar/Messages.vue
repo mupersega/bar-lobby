@@ -195,6 +195,6 @@ function hasUnseenMessage(messages: Message[]) {
     align-items: center;
 }
 .icon-alert {
-    color: red;
+    color: var(--accent-danger-text);
 }
 </style>

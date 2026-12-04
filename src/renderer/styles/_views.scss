@@ -21,9 +21,9 @@
 .view-title {
     margin-bottom: 24px;
     h1 {
-        filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.8));
+        filter: drop-shadow(3px 3px 5px var(--shadow-3));
     }
     p {
-        filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.8));
+        filter: drop-shadow(3px 3px 5px var(--shadow-3));
     }
 }

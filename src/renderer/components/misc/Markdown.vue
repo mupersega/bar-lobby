@@ -45,15 +45,15 @@ const processedText = computedAsync(async () => {
     padding: 4px 8px;
     user-select: text;
     .system & {
-        color: rgb(82, 215, 255);
+        color: var(--accent-info);
         font-weight: 600;
     }
 
     :deep(code) {
         border-radius: 5px;
-        border: 1px solid #bcbec0;
+        border: 1px solid var(--text-primary);
         padding: 1px;
-        background-color: #272822;
+        background-color: var(--bg-2);
         font-family: monospace;
     }
 }

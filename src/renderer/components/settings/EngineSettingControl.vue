@@ -171,15 +171,15 @@ async function commit(committed: Value) {
 }
 
 .overridden {
-    color: #ffcc00;
+    color: var(--accent-primary);
     :deep(.p-slider-handle),
     :deep(.p-slider-range) {
-        background-color: #ffcc00;
+        background-color: var(--accent-primary);
     }
 }
 
 .error {
-    color: #ff6b6b;
+    color: var(--accent-danger-text);
     font-size: 11px;
 }
 </style>

@@ -40,19 +40,19 @@ import Control from "@renderer/components/controls/Control.vue";
         position: relative;
         flex-grow: 1;
         &:not(:last-child) {
-            box-shadow: 1px 0 0 0 rgba(255, 255, 255, 0.1);
+            box-shadow: 1px 0 0 0 var(--highlight-2);
             z-index: 2;
         }
         &:not(.p-highlight) {
-            background: rgba(0, 0, 0, 0.2);
-            color: rgba(255, 255, 255, 0.6);
+            background: var(--scrim-1);
+            color: var(--text-secondary);
         }
     }
     .p-highlight,
     .p-button:hover {
         background: var(--surface-1);
         color: var(--text-primary);
-        text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.6);
+        text-shadow: 1px 1px 0 var(--shadow-2);
     }
 }
 </style>

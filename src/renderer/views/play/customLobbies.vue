@@ -397,7 +397,7 @@ onActivated(() => {
     padding: 0 6px;
     border-radius: 8px;
     font-size: 13px;
-    background: rgba(255, 255, 255, 0.25);
+    background: var(--surface-4);
 }
 .join-lobby {
     display: flex;
@@ -425,14 +425,14 @@ onActivated(() => {
 }
 // Specific enough to win over the shared table row styles in _primevue.scss.
 :deep(.p-datatable-tbody > tr.active-lobby) {
-    background: rgba(255, 215, 0, 0.12);
-    outline: 1px solid gold;
+    background: color-mix(in srgb, var(--accent-primary) 12%, transparent);
+    outline: 1px solid var(--accent-primary);
     outline-offset: -1px;
     &:hover:not(.p-highlight) {
-        background: rgba(255, 215, 0, 0.2);
+        background: color-mix(in srgb, var(--accent-primary) 20%, transparent);
     }
     &.p-highlight {
-        background: rgba(255, 215, 0, 0.28);
+        background: color-mix(in srgb, var(--accent-primary) 28%, transparent);
     }
 }
 :deep(tr.stale) {

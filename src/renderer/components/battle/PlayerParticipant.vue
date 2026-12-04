@@ -140,10 +140,10 @@ async function addFriend() {
 }
 .ready {
     font-size: 12px;
-    color: rgb(226, 0, 0);
+    color: var(--accent-danger-text);
     text-shadow: none;
     &.isReady {
-        color: rgb(121, 226, 0);
+        color: var(--data-positive);
     }
 }
 </style>

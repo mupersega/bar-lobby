@@ -57,7 +57,7 @@ onKeyDown(
     &.is-open {
         transform: translateX(0);
     }
-    box-shadow: 0 0 8px 1px rgba(0, 0, 0, 0.7);
+    box-shadow: 0 0 8px 1px var(--shadow-3);
 }
 
 .backdrop {
@@ -75,7 +75,7 @@ onKeyDown(
 .panel {
     height: 100%;
     padding: 20px;
-    background: linear-gradient(rgb(61 61 61), rgb(28 24 30), rgb(0 0 0));
+    background: linear-gradient(var(--bg-3), var(--bg-2), var(--bg));
     border: none;
     border-right: 2px solid var(--line-subtle);
     box-shadow: none;

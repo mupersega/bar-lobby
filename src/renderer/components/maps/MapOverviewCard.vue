@@ -67,11 +67,11 @@ const imageUrl = computed(() =>
         width: 100%;
         height: 100%;
         box-shadow:
-            inset 0 1px 0 rgba(0, 0, 0, 0.3),
-            inset 0 -1px 0 rgba(0, 0, 0, 0.3),
-            inset 1px 0 0 rgba(0, 0, 0, 0.3),
-            inset -1px 0 0 rgba(0, 0, 0, 0.3);
-        border: 3px solid rgba(0, 0, 0, 0.2);
+            inset 0 1px 0 var(--shadow-1),
+            inset 0 -1px 0 var(--shadow-1),
+            inset 1px 0 0 var(--shadow-1),
+            inset -1px 0 0 var(--shadow-1);
+        border: 3px solid var(--shadow-1);
         z-index: 5;
     }
     &:hover {
@@ -109,7 +109,7 @@ const imageUrl = computed(() =>
     &:after {
         @include fullsize;
         z-index: 1;
-        background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0));
+        background: linear-gradient(transparent, var(--scrim-2), transparent);
         transition: 0.2s opacity ease-in-out;
     }
     transition: 0.2s ease-in-out;
@@ -121,10 +121,10 @@ const imageUrl = computed(() =>
     z-index: 6;
     font-size: 22px;
     padding: 2px;
-    background: rgba(0, 0, 0, 0.5);
+    background: var(--scrim-3);
 }
 .map.selected:after {
-    border-color: rgba(255, 255, 255, 0.85);
+    border-color: var(--text-primary);
 }
 .map.compact .name {
     font-size: 16px;
@@ -135,8 +135,8 @@ const imageUrl = computed(() =>
     top: 10px;
     right: 10px;
     transition: 0.2s opacity;
-    background: rgba(0, 0, 0, 0.2);
-    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: var(--scrim-1);
+    border: 1px solid var(--shadow-1);
     font-size: 25px;
     padding: 3px;
 }
@@ -152,13 +152,13 @@ const imageUrl = computed(() =>
     padding: 10px;
     font-size: 38px;
     font-weight: 600;
-    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.5);
+    text-shadow: 2px 2px 0px var(--shadow-2);
     transition: 0.2s opacity;
 }
 .attributes {
     position: absolute;
-    border: 1px solid rgba(0, 0, 0, 0.1);
-    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--shadow-1);
+    background: var(--scrim-1);
     font-size: 16px;
     font-weight: 600;
     padding: 2px 5px;

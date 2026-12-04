@@ -70,8 +70,8 @@ function remove(tag: string) {
 .suggestion {
     padding: 2px 8px;
     cursor: pointer;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: var(--surface-2);
+    border: 1px solid var(--line-strong);
     &:hover {
         background: var(--surface-4);
     }

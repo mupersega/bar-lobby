@@ -161,7 +161,7 @@ function sendMessage(messageText: string) {
     align-self: flex-start;
     &.fromMe {
         align-self: flex-end;
-        background: rgba(240, 240, 240, 0.247);
+        background: var(--surface-4);
     }
 }
 .user-name {

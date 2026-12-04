@@ -162,8 +162,8 @@ function isBoss(member: Member): boolean {
 @use "@renderer/styles/_mixins.scss" as *;
 .group {
     border: 1px inset var(--line-subtle);
-    background: radial-gradient(circle, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8));
-    box-shadow: inset 0 0 10px rgba(0, 0, 0, 1);
+    background: radial-gradient(circle, var(--scrim-3), var(--scrim-4));
+    box-shadow: inset 0 0 10px var(--shadow-3);
     // min-height: 100px;
     padding: 10px;
     position: relative;
@@ -184,7 +184,7 @@ function isBoss(member: Member): boolean {
             height: calc(100%);
             left: -5px;
             top: -5px;
-            background: rgba(255, 100, 100, 0.1);
+            background: color-mix(in srgb, var(--accent-danger) 10%, transparent);
         }
     }
 }

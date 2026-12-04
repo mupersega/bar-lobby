@@ -167,7 +167,7 @@ function sound() {
     display: flex;
     padding: 5px 10px;
     &:hover {
-        background: rgb(131, 12, 12);
+        background: var(--accent-danger);
     }
 }
 

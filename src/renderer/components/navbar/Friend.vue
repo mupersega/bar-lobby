@@ -229,7 +229,7 @@ async function removeFriend() {
     justify-content: space-between;
     align-items: center;
     gap: 10px;
-    background: rgba(0, 0, 0, 0.3);
+    background: var(--scrim-2);
     padding: 5px 8px;
     border-radius: 3px;
     border: 1px solid var(--line-subtle);
@@ -244,9 +244,9 @@ async function removeFriend() {
 
 .online-dot {
     font-size: 12px;
-    color: rgb(121, 226, 0);
+    color: var(--data-positive);
     &.offline {
-        color: rgb(216, 46, 46);
+        color: var(--accent-danger-text);
     }
 }
 </style>

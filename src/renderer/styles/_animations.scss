@@ -9,7 +9,7 @@
         background-color: var(--surface-2);
     }
     50% {
-        background-color: rgba(255, 255, 255, 0.3);
+        background-color: var(--surface-4);
     }
     100% {
         background-color: var(--surface-2);
@@ -21,8 +21,8 @@
     0%,
     100% {
         opacity: 1;
-        color: rgb(255, 215, 80);
-        filter: drop-shadow(0 0 6px rgba(255, 215, 80, 0.9));
+        color: var(--accent-primary);
+        filter: drop-shadow(0 0 6px color-mix(in srgb, var(--accent-primary) 90%, transparent));
     }
     50% {
         opacity: 0.35;

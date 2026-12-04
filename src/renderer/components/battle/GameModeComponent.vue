@@ -103,13 +103,13 @@ function onOptionsChanged(options: Record<string, boolean | string | number>) {
     display: flex;
     flex-direction: column;
     border: 1px solid var(--line-subtle);
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: var(--scrim-2);
     gap: 2px;
     font-size: smaller;
-    color: #ffcc00;
+    color: var(--accent-primary);
 }
 .overriden-section {
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--text-muted);
     font-weight: bold;
     padding: 5px;
 }

@@ -123,7 +123,7 @@ onMounted(() => {
 }
 
 .cmd {
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: var(--scrim-2);
     color: var(--text-primary);
     font-size: 13px;
     font-weight: bold;

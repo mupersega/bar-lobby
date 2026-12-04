@@ -186,7 +186,7 @@ const openTournaments = () => {
         position: absolute;
         top: 15px;
         right: 15px;
-        background: linear-gradient(45deg, #ff6b35, #ff9500);
+        background: linear-gradient(45deg, var(--state-limited), var(--state-limited));
         color: var(--text-primary);
         padding: 5px 12px;
         border-radius: 15px;
@@ -199,21 +199,21 @@ const openTournaments = () => {
     &:hover {
         transform: translateY(-3px);
         transition: background-color 0.1s linear 0s;
-        background-color: rgba(255, 255, 255, 0.4);
+        background-color: var(--surface-5);
         :deep(.panel) {
-            border-color: rgba(255, 255, 255, 0.4);
+            border-color: var(--line-bright);
             box-shadow:
-                -1px 0 0 rgba(0, 0, 0, 0.3),
-                1px 0 0 rgba(0, 0, 0, 0.3),
-                0 1px 0 rgba(0, 0, 0, 0.3),
-                0 -1px 0 rgba(0, 0, 0, 0.3),
-                inset 0 0 50px rgba(255, 255, 255, 0.2),
-                inset 0 3px 8px rgba(255, 255, 255, 0.15),
-                5px 10px 20px rgba(0, 0, 0, 0.9);
+                -1px 0 0 var(--shadow-1),
+                1px 0 0 var(--shadow-1),
+                0 1px 0 var(--shadow-1),
+                0 -1px 0 var(--shadow-1),
+                inset 0 0 50px var(--highlight-2),
+                inset 0 3px 8px var(--highlight-2),
+                5px 10px 20px var(--shadow-3);
         }
 
         .card-content h2 {
-            text-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+            text-shadow: 0 0 10px color-mix(in srgb, var(--accent-confirm) 50%, transparent);
         }
     }
 
@@ -223,13 +223,13 @@ const openTournaments = () => {
         }
 
         :deep(.panel) {
-            background: linear-gradient(rgba(50, 30, 30, 0.5), rgba(40, 20, 20, 0.3), rgba(50, 30, 30, 0.6));
+            background: linear-gradient(var(--scrim-2), var(--scrim-2), var(--scrim-3));
         }
 
         &:hover {
             .card-content h2 {
-                color: #ff9500;
-                text-shadow: 0 0 10px rgba(255, 149, 0, 0.5);
+                color: var(--state-limited);
+                text-shadow: 0 0 10px color-mix(in srgb, var(--state-limited) 50%, transparent);
             }
         }
     }

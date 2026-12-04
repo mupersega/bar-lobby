@@ -119,7 +119,7 @@ function onInput(input: number | number[]) {
         @include fullsize;
         left: 0;
         top: 0;
-        background: #111;
+        background: var(--bg);
         border-radius: 5px;
         overflow: hidden;
     }
@@ -127,14 +127,14 @@ function onInput(input: number | number[]) {
         height: 0.286rem;
     }
     .p-slider-range {
-        background: #ddd;
+        background: var(--surface-inverse);
         border-radius: 5px;
     }
     .p-slider-handle {
         top: 50%;
         height: 15px;
         width: 15px;
-        background: #eee;
+        background: var(--surface-inverse);
         border-radius: 50%;
         transform: translateX(-50%) translateY(-50%);
         transition:
@@ -145,7 +145,7 @@ function onInput(input: number | number[]) {
     }
     .p-slider-sliding .p-slider-handle,
     .p-slider-handle:hover {
-        background-color: #fff;
+        background-color: var(--surface-inverse);
     }
 }
 .min :deep(.p-inputtext),

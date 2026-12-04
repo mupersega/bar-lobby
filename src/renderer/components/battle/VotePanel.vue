@@ -220,7 +220,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 // Box matches LobbyTeamComponent/SpectatorsComponent so the vote panel reads as part of the same set.
 .group {
     border: 1px inset var(--line-subtle);
-    background: rgba(0, 0, 0, 0.5);
+    background: var(--scrim-3);
     padding: 10px;
     position: relative;
     display: flex;
@@ -245,7 +245,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     left: 0;
     width: 100%;
     height: 3px;
-    background: rgba(255, 255, 255, 0.521);
+    background: var(--surface-5);
     visibility: hidden;
     &.visible {
         visibility: visible;
@@ -261,7 +261,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 }
 .title {
     font-size: 20px;
-    filter: drop-shadow(2px 2px 2px rgba(0, 0, 0, 0.8));
+    filter: drop-shadow(2px 2px 2px var(--shadow-3));
 }
 .action {
     font-size: 16px;
@@ -278,9 +278,9 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     font-weight: 600;
     flex-grow: 1;
     &.selected {
-        outline: 2px solid rgba(255, 255, 255, 0.9);
+        outline: 2px solid var(--text-primary);
         outline-offset: -2px;
-        box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 8px var(--highlight-3);
     }
 }
 // Once I've voted, fade the other ballots so my vote stands out; they stay clickable to change it. Cancel isn't a ballot,
@@ -302,7 +302,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     height: 10px;
     margin-top: 4px;
     background: var(--surface-2);
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    border-top: 1px solid var(--line-strong);
 }
 .fill {
     position: absolute;
@@ -311,11 +311,11 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     transition: width 0.2s ease-out;
     &.yes {
         left: 0;
-        background: rgba(96, 216, 26, 0.6);
+        background: color-mix(in srgb, var(--data-positive) 60%, transparent);
     }
     &.no {
         right: 0;
-        background: rgba(165, 30, 30, 0.6);
+        background: color-mix(in srgb, var(--accent-danger) 60%, transparent);
     }
 }
 .finish-line {
@@ -324,8 +324,8 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     bottom: -4px;
     width: 2px;
     transform: translateX(-50%);
-    background: rgba(255, 255, 255, 0.9);
-    box-shadow: 0 0 2px rgba(0, 0, 0, 0.8);
+    background: var(--surface-inverse);
+    box-shadow: 0 0 2px var(--shadow-3);
 }
 .quorum-text {
     text-align: center;
@@ -342,21 +342,21 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     width: 100%;
     max-height: 200px;
     overflow-y: auto;
-    background: rgba(0, 0, 0, 0.9);
+    background: var(--scrim-4);
     border: 1px inset var(--line-subtle);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 4px 8px var(--shadow-2);
     z-index: 10;
     padding: 15px;
 }
 .history-icon-passed {
-    color: rgb(96, 216, 26);
+    color: var(--data-positive);
 }
 .history-icon-failed {
-    color: rgb(206, 73, 73);
+    color: var(--accent-danger-text);
 }
 .history-icon-cancelled,
 .history-icon-timeout {
-    color: rgb(128, 128, 128);
+    color: var(--text-muted);
 }
 .history-title {
     font-weight: bold;
@@ -373,7 +373,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     }
     &:hover {
         cursor: pointer;
-        background: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+        background: linear-gradient(to right, transparent, var(--surface-3), transparent);
     }
 }
 .collapse-history {

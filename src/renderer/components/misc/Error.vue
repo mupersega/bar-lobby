@@ -90,7 +90,7 @@ async function uploadLogsCommand() {
 <style lang="scss" scoped>
 @use "@renderer/styles/_mixins.scss" as *;
 .error-modal {
-    background: rgba(224, 17, 17, 0.7) !important;
+    background: color-mix(in srgb, var(--accent-danger) 70%, transparent) !important;
 }
 .error {
     font-size: 16px;
@@ -104,7 +104,7 @@ async function uploadLogsCommand() {
     z-index: 2147483645; // max available value, 2147483646 is used by vue inspector.
     justify-content: center;
     align-items: center;
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: var(--scrim-2);
     backdrop-filter: blur(5px);
 }
 .title {

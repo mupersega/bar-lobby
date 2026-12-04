@@ -67,20 +67,24 @@ if (props.alert.timeoutMs) {
     align-items: center;
     justify-content: space-between;
     font-size: 16px;
-    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    box-shadow: 1px 1px 5px var(--shadow-2);
     height: 30px;
     overflow: hidden;
     margin-bottom: 5px;
-    border-top: 1px solid rgba(255, 255, 255, 0.3);
-    background: linear-gradient(to bottom, rgb(84, 94, 110), rgb(63, 69, 99));
+    border-top: 1px solid var(--line-strong);
+    background: linear-gradient(
+        to bottom,
+        color-mix(in srgb, var(--accent-info) 30%, var(--bg-3)),
+        color-mix(in srgb, var(--accent-info) 30%, var(--bg-2))
+    );
     max-width: fit-content;
     &.error {
-        border-top: 1px solid rgba(255, 255, 255, 0.5);
-        background: linear-gradient(to bottom, rgb(204, 22, 22), rgb(155, 0, 0));
+        border-top: 1px solid var(--line-bright);
+        background: linear-gradient(to bottom, var(--accent-danger), color-mix(in srgb, var(--accent-danger) 75%, var(--bg)));
     }
     &.warning {
-        border-top: 1px solid rgba(255, 255, 255, 0.7);
-        background: linear-gradient(to bottom, rgb(216, 168, 11), rgb(167, 124, 6));
+        border-top: 1px solid var(--line-bright);
+        background: linear-gradient(to bottom, var(--accent-primary), color-mix(in srgb, var(--accent-primary) 75%, var(--bg)));
     }
 }
 .icon {
@@ -91,7 +95,7 @@ if (props.alert.timeoutMs) {
     white-space: nowrap;
 }
 .close {
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--text-secondary);
     padding-right: 10px;
     height: 100%;
     display: flex;

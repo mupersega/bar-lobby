@@ -168,10 +168,10 @@ const position = computed(() => {
     width: 440px;
     pointer-events: none;
     font-family: var(--font-display);
-    background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9));
+    background: linear-gradient(var(--scrim-4), var(--scrim-4));
     backdrop-filter: blur(5px);
     border: 1px solid var(--line-strong);
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 3px 12px var(--shadow-2);
     &:before {
         position: absolute;
         inset: 0;
@@ -181,10 +181,10 @@ const position = computed(() => {
         background-image: url("/src/renderer/assets/images/squares.png");
     }
     &.active {
-        border-color: gold;
+        border-color: var(--accent-primary);
         box-shadow:
-            0 3px 12px rgba(0, 0, 0, 0.6),
-            0 0 8px rgba(255, 215, 0, 0.35);
+            0 3px 12px var(--shadow-2),
+            0 0 8px color-mix(in srgb, var(--accent-primary) 35%, transparent);
     }
 }
 .content {
@@ -237,7 +237,7 @@ const position = computed(() => {
     opacity: 0.9;
 }
 .membership {
-    color: gold;
+    color: var(--accent-primary);
     font-weight: 600;
     opacity: 1;
 }

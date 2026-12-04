@@ -135,13 +135,13 @@ function updateKeyboardSelectionIndex(newSelectionIndex: null | number) {
 .optionsContainer div {
     padding: 10px;
     cursor: pointer;
-    background-color: black;
-    border-bottom: 1px solid #d4d4d4;
+    background-color: var(--bg);
+    border-bottom: 1px solid var(--text-primary);
 }
 .optionsContainer div:hover,
 .optionsContainer .selected {
-    color: #000;
-    background-color: #eee;
+    color: var(--text-inverse);
+    background-color: var(--surface-inverse);
 }
 .container {
     position: relative;

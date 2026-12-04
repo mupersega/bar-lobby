@@ -45,15 +45,15 @@ function openEntry() {
 .dev-entry {
     padding: 10px 12px;
     margin-bottom: 10px;
-    background: rgba(0, 0, 0, 0.6);
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: var(--scrim-3);
+    border: 1px solid var(--line-strong);
     transition: 0.1s all;
 
     &.clickable {
         cursor: pointer;
         &:hover {
-            background: rgba(0, 0, 0, 0.75);
-            border-color: rgba(255, 255, 255, 0.5);
+            background: var(--scrim-4);
+            border-color: var(--line-bright);
         }
     }
 }
@@ -66,11 +66,11 @@ function openEntry() {
 .dev-date {
     font-size: 0.8em;
     margin-bottom: 5px;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--text-secondary);
 }
 
 .dev-desc {
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--text-secondary);
     font-size: 1em;
     display: -webkit-box;
     -webkit-box-orient: vertical;
@@ -81,7 +81,7 @@ function openEntry() {
 
 .read-more {
     margin-top: 5px;
-    color: #ffcc00;
+    color: var(--accent-primary);
     font-weight: 600;
 }
 </style>

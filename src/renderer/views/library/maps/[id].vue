@@ -173,9 +173,9 @@ function routerBack() {
 }
 
 .item-title {
-    color: #686868;
+    color: var(--text-muted);
 }
 .item {
-    color: #929292;
+    color: var(--text-secondary);
 }
 </style>

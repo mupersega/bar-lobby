@@ -59,13 +59,13 @@ const { t } = useTypedI18n();
 
 .logo {
     margin-top: 30px;
-    filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.8));
+    filter: drop-shadow(3px 3px 5px var(--shadow-3));
     align-self: center;
     width: 500px;
 }
 
 .new-lobby-alpha {
-    filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.8));
+    filter: drop-shadow(3px 3px 5px var(--shadow-3));
     font-size: 32px;
     margin-top: 30px;
     align-self: center;
@@ -75,8 +75,8 @@ const { t } = useTypedI18n();
 }
 
 .new-lobby-subtext {
-    color: rgba(255, 255, 255, 0.8);
-    filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.8));
+    color: var(--text-secondary);
+    filter: drop-shadow(3px 3px 5px var(--shadow-3));
     max-width: 800px;
     text-align: center;
     font-size: 20px;
@@ -99,10 +99,10 @@ const { t } = useTypedI18n();
     font-size: 2rem;
     padding: 20px 40px;
     color: var(--text-primary);
-    background: linear-gradient(90deg, #22c55e, #16a34a);
+    background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
     border-radius: 2px;
-    box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+    box-shadow: 0 0 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
     text-align: center;
     cursor: pointer;
     position: relative;
@@ -113,7 +113,7 @@ const { t } = useTypedI18n();
 }
 
 .quick-play-button:hover {
-    box-shadow: 0 0 25px rgba(34, 197, 94, 0.6);
+    box-shadow: 0 0 25px color-mix(in srgb, var(--accent-confirm) 60%, transparent);
 }
 
 .quick-play-button::before {
@@ -129,7 +129,7 @@ const { t } = useTypedI18n();
 }
 
 .quick-play-button:hover::before {
-    box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+    box-shadow: 0 0 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
 }
 
 .columns {

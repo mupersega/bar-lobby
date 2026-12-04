@@ -140,13 +140,13 @@ function sound() {
     justify-content: center;
     align-items: center;
     &.scrim {
-        background-color: rgba(0, 0, 0, 0.3);
+        background-color: var(--scrim-2);
         backdrop-filter: blur(2px);
     }
 }
 .modal-panel {
     flex-grow: 0;
-    background: rgba(0, 0, 0, 0.5);
+    background: var(--scrim-3);
 }
 .title {
     padding: 5px 10px;
@@ -159,7 +159,7 @@ function sound() {
     margin-left: auto;
     padding: 5px 10px;
     &:hover {
-        background: rgba(219, 20, 20, 0.6);
+        background: color-mix(in srgb, var(--accent-danger) 60%, transparent);
     }
 }
 .modal-enter-active,

@@ -563,14 +563,14 @@ async function loadFont(url: string) {
 .initial-setup {
     flex-direction: column;
     gap: 8px;
-    text-shadow: 0 0 6px rgba(255, 255, 255, 0.4);
+    text-shadow: 0 0 6px var(--highlight-3);
 
     &__detail {
         display: flex;
         align-items: center;
         gap: 8px;
         font-size: 15px;
-        color: rgba(255, 255, 255, 0.7);
+        color: var(--text-secondary);
         margin-top: 4px;
 
         &--text {
@@ -597,11 +597,11 @@ async function loadFont(url: string) {
 }
 
 .status-error {
-    color: rgb(239, 83, 80);
+    color: var(--accent-danger-text);
 }
 
 .status-warning {
-    color: rgb(255, 183, 77);
+    color: var(--state-limited);
 }
 
 .action-slot {

@@ -597,8 +597,8 @@ async function submit() {
     flex: 1;
     flex-direction: column;
     overflow-y: auto;
-    background: rgba(0, 0, 0, 0.3);
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: var(--scrim-2);
+    border: 1px solid var(--line-strong);
 }
 .match-row {
     display: grid;
@@ -608,7 +608,7 @@ async function submit() {
 }
 .match-list-header {
     background: var(--surface-2);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    border-bottom: 1px solid var(--line-strong);
     font-weight: 600;
 }
 .match-list-message {
@@ -648,7 +648,7 @@ async function submit() {
     flex-direction: column;
     font-size: 14px;
     .reported {
-        color: rgb(243, 213, 79);
+        color: var(--accent-primary);
         font-weight: 600;
     }
 }
@@ -658,7 +658,7 @@ ul {
 }
 .note {
     font-size: 14px;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--text-secondary);
 }
 .evidence {
     display: flex;
@@ -686,8 +686,8 @@ ul {
     flex: 1;
     flex-direction: column;
     overflow-y: auto;
-    background: rgba(0, 0, 0, 0.3);
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: var(--scrim-2);
+    border: 1px solid var(--line-strong);
 }
 .chat-list-message {
     display: flex;
@@ -714,8 +714,8 @@ ul {
     user-select: none;
     gap: 8px;
     padding: 5px 10px;
-    background: rgb(38, 38, 38);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    background: var(--bg-2);
+    border-bottom: 1px solid var(--line-strong);
     text-transform: uppercase;
     font-weight: 600;
     font-size: 13px;
@@ -724,7 +724,7 @@ ul {
     margin-left: auto;
 }
 .conversation.origin .conversation-label {
-    color: rgb(243, 213, 79);
+    color: var(--accent-primary);
 }
 .chat-time {
     justify-self: end;
@@ -765,7 +765,7 @@ ul {
     bottom: 0;
     margin-top: auto;
     padding-top: 10px;
-    background: rgb(23, 23, 23);
+    background: var(--bg);
 }
 .success {
     display: flex;

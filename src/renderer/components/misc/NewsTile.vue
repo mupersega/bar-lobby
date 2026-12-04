@@ -50,19 +50,19 @@ const openNews = () => {
     transition: 0.1s all;
     will-change: outline;
 
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6));
+    background: linear-gradient(var(--scrim-3), var(--scrim-2), var(--scrim-3));
     backdrop-filter: blur(10px) brightness(1) saturate(2); //doesn't support opacity transition
     border: 1px solid var(--line-strong);
-    border-top: 1px solid rgba(255, 255, 255, 0.3);
-    border-bottom: 1px solid rgba(124, 124, 124, 0.3);
+    border-top: 1px solid var(--line-strong);
+    border-bottom: 1px solid var(--line-strong);
     box-shadow:
-        -1px 0 0 rgba(0, 0, 0, 0.3),
-        1px 0 0 rgba(0, 0, 0, 0.3),
-        0 1px 0 rgba(0, 0, 0, 0.3),
-        0 -1px 0 rgba(0, 0, 0, 0.3),
-        inset 0 0 50px rgba(255, 255, 255, 0.15),
-        inset 0 3px 8px rgba(255, 255, 255, 0.1),
-        3px 3px 10px rgba(0, 0, 0, 0.8);
+        -1px 0 0 var(--shadow-1),
+        1px 0 0 var(--shadow-1),
+        0 1px 0 var(--shadow-1),
+        0 -1px 0 var(--shadow-1),
+        inset 0 0 50px var(--highlight-2),
+        inset 0 3px 8px var(--highlight-2),
+        3px 3px 10px var(--shadow-3);
 
     &:before {
         @include fullsize;
@@ -78,8 +78,8 @@ const openNews = () => {
     &:after {
         @include fullsize;
         z-index: 1;
-        background: linear-gradient(rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.9));
-        outline: 1px solid rgba(255, 255, 255, 0.15);
+        background: linear-gradient(transparent 70%, var(--scrim-4));
+        outline: 1px solid var(--line-strong);
         outline-offset: -1px;
         transition: 0.1s all;
     }
@@ -89,7 +89,7 @@ const openNews = () => {
             transform: scale(1);
             filter: saturate(1) brightness(1.1) contrast(1.1);
         }
-        outline: 1px solid rgba(255, 255, 255, 0.5);
+        outline: 1px solid var(--line-bright);
     }
 
     &.featured {
@@ -109,7 +109,7 @@ const openNews = () => {
         padding-bottom: 6px;
         width: 100%;
         transition: 0.1s all;
-        background: rgba(0, 0, 0, 0.8);
+        background: var(--scrim-4);
     }
 
     .description {
@@ -123,13 +123,13 @@ const openNews = () => {
         justify-content: center;
         align-items: center;
         padding: 20px;
-        background: rgba(0, 0, 0, 0.9);
+        background: var(--scrim-4);
         color: var(--text-primary);
         opacity: 0;
         transition: 0.2s opacity;
         .cta {
             margin-top: 20px;
-            color: #ffcc00;
+            color: var(--accent-primary);
             font-weight: 600;
             cursor: pointer;
         }

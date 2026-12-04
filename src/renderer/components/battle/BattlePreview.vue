@@ -89,15 +89,15 @@ const isFFA = computed(() => {
     margin-top: 2px;
 }
 .trophy {
-    color: #ffbc00;
+    color: var(--accent-primary);
     display: flex;
     align-self: center;
     margin-bottom: 1px;
 }
 .check {
-    color: rgb(94, 230, 16);
+    color: var(--data-positive);
 }
 .cross {
-    color: rgb(223, 35, 35);
+    color: var(--accent-danger-text);
 }
 </style>

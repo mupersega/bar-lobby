@@ -51,7 +51,7 @@ function handleEnter() {
     font-size: 36px;
     font-weight: bold;
     text-transform: uppercase;
-    filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.9));
+    filter: drop-shadow(0 0 5px var(--shadow-3));
     max-height: unset;
 }
 </style>

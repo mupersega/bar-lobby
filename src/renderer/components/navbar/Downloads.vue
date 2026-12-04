@@ -153,7 +153,7 @@ toggleDownloads.value = async (open?: boolean) => {
         font-size: 12px;
         font-weight: 700;
         text-transform: uppercase;
-        color: rgba(255, 255, 255, 0.7);
+        color: var(--text-secondary);
     }
     &__collapse {
         display: flex;
@@ -168,19 +168,19 @@ toggleDownloads.value = async (open?: boolean) => {
         display: flex;
         flex-direction: column;
         padding: 12px 15px;
-        border: 1px solid rgba(255, 255, 255, 0.07);
-        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid var(--line-subtle);
+        background: var(--surface-1);
         gap: 5px;
     }
     &__type {
         text-transform: uppercase;
         font-size: 12px;
         font-weight: 700;
-        color: rgba(255, 255, 255, 0.7);
+        color: var(--text-secondary);
     }
     &__detail {
         font-size: 11px;
-        color: rgba(255, 255, 255, 0.6);
+        color: var(--text-secondary);
         // Empty until the first figures arrive, and a row that grows a line the moment they do drags
         // every row under it down with it.
         min-height: 1.2em;
@@ -193,21 +193,21 @@ toggleDownloads.value = async (open?: boolean) => {
         font-size: 13px;
     }
     &__complete {
-        color: rgba(255, 255, 255, 0.45);
+        color: var(--text-muted);
     }
     &__failed {
-        color: rgb(239, 83, 80);
+        color: var(--accent-danger-text);
     }
     &__waiting {
         font-size: 13px;
-        color: rgba(255, 255, 255, 0.45);
+        color: var(--text-muted);
     }
     &__extracting {
         display: flex;
         align-items: center;
         gap: 6px;
         font-size: 13px;
-        color: rgba(255, 255, 255, 0.7);
+        color: var(--text-secondary);
         flex: 1;
     }
 }

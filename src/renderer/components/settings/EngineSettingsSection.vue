@@ -108,7 +108,7 @@ onMounted(() => engineSettingsLogic.load());
     text-transform: uppercase;
     letter-spacing: 0.08em;
     opacity: 0.5;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    border-bottom: 1px solid var(--line-strong);
     padding-bottom: 4px;
 }
 
@@ -118,7 +118,7 @@ onMounted(() => engineSettingsLogic.load());
 }
 
 .error {
-    color: #ff6b6b;
+    color: var(--accent-danger-text);
     font-size: 11px;
 }
 </style>

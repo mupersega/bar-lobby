@@ -443,7 +443,7 @@ function openMapList() {
 }
 
 .host-options {
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-top: 1px solid var(--line-subtle);
 }
 
 .options {
@@ -457,7 +457,7 @@ function openMapList() {
     min-height: 0;
     overflow: hidden;
     padding-left: 16px;
-    border-left: 1px solid rgba(255, 255, 255, 0.12);
+    border-left: 1px solid var(--line-subtle);
 }
 
 .options :deep(.map-container) {
@@ -501,8 +501,8 @@ function openMapList() {
     flex-direction: column;
     gap: 8px;
     padding: 10px;
-    border: 1px solid rgba(255, 180, 80, 0.7);
-    background-color: rgba(255, 180, 80, 0.12);
+    border: 1px solid color-mix(in srgb, var(--state-limited) 70%, transparent);
+    background-color: color-mix(in srgb, var(--state-limited) 12%, transparent);
 }
 
 .conflict-warning {
@@ -529,7 +529,7 @@ function openMapList() {
         grid-row: 1;
         padding-left: 0;
         border-left: 0;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        border-bottom: 1px solid var(--line-subtle);
     }
 
     .host-form {

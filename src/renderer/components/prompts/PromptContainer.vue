@@ -71,13 +71,13 @@ export default {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background: rgba(200, 215, 255, 0);
+    background: transparent;
     backdrop-filter: blur(3px);
     z-index: 99;
 }
 .modal-panel {
     flex-grow: 0;
-    background: rgba(0, 0, 0, 0.5);
+    background: var(--scrim-3);
 }
 .title {
     padding: 5px 10px;
@@ -90,7 +90,7 @@ export default {
     margin-left: auto;
     padding: 5px 10px;
     &:hover {
-        background: rgba(219, 20, 20, 0.6);
+        background: color-mix(in srgb, var(--accent-danger) 60%, transparent);
     }
 }
 .modal-enter-active,

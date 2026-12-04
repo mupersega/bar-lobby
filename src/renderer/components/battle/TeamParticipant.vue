@@ -25,11 +25,11 @@ function onMouseEnter() {
     gap: 5px;
     padding: 3px 8px;
     border-radius: 3px;
-    background: rgba(0, 0, 0, 0.2);
+    background: var(--scrim-1);
     border: 1px solid var(--line-subtle);
     font-size: 20px;
     backdrop-filter: blur(5px);
-    filter: drop-shadow(2px 2px 2px rgba(0, 0, 0, 0.8));
+    filter: drop-shadow(2px 2px 2px var(--shadow-3));
     &.dragging {
         pointer-events: auto;
     }

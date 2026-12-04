@@ -93,7 +93,7 @@ withDefaults(
     }
 }
 .la-ball-clip-rotate-multiple.la-dark {
-    color: #333;
+    color: var(--text-inverse);
 }
 .la-ball-clip-rotate-multiple.la-sm {
     width: 16px;

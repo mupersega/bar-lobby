@@ -334,7 +334,7 @@ function showReplayFile(replay: Replay) {
 }
 
 :deep(.p-datatable-tbody tr.highlighted-replay td) {
-    background-color: rgba(255, 200, 0, 0.3) !important;
+    background-color: color-mix(in srgb, var(--accent-primary) 30%, transparent) !important;
 }
 
 :deep(.p-datatable-tbody tr.unavailable-replay td) {

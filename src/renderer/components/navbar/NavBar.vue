@@ -199,10 +199,10 @@ function onLogoClick() {
     flex-direction: row;
     justify-content: flex-start;
     backdrop-filter: blur(5px);
-    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.9));
+    background: linear-gradient(var(--scrim-4), var(--scrim-4));
     box-shadow:
-        0 1px 0 rgba(0, 0, 0, 0.4),
-        0 3px 5px rgba(0, 0, 0, 0.5);
+        0 1px 0 var(--shadow-2),
+        0 3px 5px var(--shadow-2);
     border-bottom: 1px solid var(--line-subtle);
     gap: 1px;
     transition:
@@ -232,7 +232,7 @@ function onLogoClick() {
     align-items: center;
     flex-shrink: 0;
     height: 100%;
-    box-shadow: 1px 0 0 rgba(255, 255, 255, 0.1);
+    box-shadow: 1px 0 0 var(--highlight-2);
     img {
         height: 40px;
         opacity: 0.9;
@@ -253,11 +253,11 @@ function onLogoClick() {
     .button {
         font-size: 25px;
         font-weight: 600;
-        background: radial-gradient(rgba(73, 49, 49, 0), rgba(255, 255, 255, 0.05));
-        color: rgba(255, 255, 255, 0.8);
+        background: radial-gradient(transparent, var(--surface-1));
+        color: var(--text-secondary);
         box-shadow:
-            1px 0 0 rgba(255, 255, 255, 0.05),
-            -1px 0 0 rgba(255, 255, 255, 0.05);
+            1px 0 0 var(--highlight-1),
+            -1px 0 0 var(--highlight-1);
         border: none;
         flex-grow: 0;
         height: 100%;
@@ -274,15 +274,15 @@ function onLogoClick() {
         }
         &:hover,
         &.active {
-            background: radial-gradient(rgba(0, 0, 0, 0), rgba(255, 255, 255, 0.15));
+            background: radial-gradient(transparent, var(--surface-3));
             color: var(--text-primary);
-            text-shadow: 0 0 7px #fff;
+            text-shadow: 0 0 7px var(--highlight-3);
             box-shadow:
-                1px 0 0 rgba(255, 255, 255, 0.2),
-                -1px 0 0 rgba(255, 255, 255, 0.2),
-                0 1px 0 rgba(255, 255, 255, 0.2),
-                7px -3px 10px rgba(0, 0, 0, 0.5),
-                -7px -3px 10px rgba(0, 0, 0, 0.5) !important;
+                1px 0 0 var(--highlight-2),
+                -1px 0 0 var(--highlight-2),
+                0 1px 0 var(--highlight-2),
+                7px -3px 10px var(--shadow-2),
+                -7px -3px 10px var(--shadow-2) !important;
         }
         &.active {
             z-index: 2;
@@ -299,40 +299,40 @@ function onLogoClick() {
     gap: 1px;
 }
 .primary-left {
-    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.4);
+    box-shadow: 5px 0 20px var(--shadow-2);
     &:first-child {
-        box-shadow: 1px 0 0 rgba(255, 255, 255, 0.05);
+        box-shadow: 1px 0 0 var(--highlight-1);
     }
     &:last-child {
         box-shadow:
-            -1px 0 0 rgba(255, 255, 255, 0.05),
-            1px 0 0 rgba(255, 255, 255, 0.15);
+            -1px 0 0 var(--highlight-1),
+            1px 0 0 var(--highlight-2);
     }
 }
 .primary-right {
-    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.4);
+    box-shadow: -5px 0 20px var(--shadow-2);
     &:first-child {
         box-shadow:
-            1px 0 0 rgba(255, 255, 255, 0.05),
-            -1px 0 0 rgba(255, 255, 255, 0.15);
+            1px 0 0 var(--highlight-1),
+            -1px 0 0 var(--highlight-2);
     }
     &:last-child {
-        box-shadow: -1px 0 0 rgba(255, 255, 255, 0.05);
+        box-shadow: -1px 0 0 var(--highlight-1);
     }
 }
 .secondary {
     flex-direction: row;
-    background: linear-gradient(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.3));
+    background: linear-gradient(var(--scrim-1), var(--scrim-2));
     width: 100%;
-    box-shadow: inset 2px 2px 10px rgba(0, 0, 0, 0.5);
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: inset 2px 2px 10px var(--shadow-2);
+    border-top: 1px solid var(--line-strong);
     display: flex;
     height: 36px;
     font-size: 18px;
     .button {
         background: none;
         border: none;
-        color: rgba(255, 255, 255, 0.5);
+        color: var(--text-muted);
         flex-grow: 0;
         :deep(> button) {
             padding: 0 20px;
@@ -342,8 +342,8 @@ function onLogoClick() {
             color: var(--text-primary);
             background: var(--surface-1);
             box-shadow:
-                inset 0 2px 10px rgba(0, 0, 0, 0.5),
-                0 1px 0 rgba(255, 255, 255, 0.2);
+                inset 0 2px 10px var(--shadow-2),
+                0 1px 0 var(--highlight-2);
         }
     }
     &-right {
@@ -353,13 +353,13 @@ function onLogoClick() {
     }
 }
 .button.close:hover {
-    background: rgba(255, 0, 0, 0.2);
+    background: color-mix(in srgb, var(--accent-danger) 20%, transparent);
     box-shadow:
-        1px 0 0 rgba(255, 47, 47, 0.418),
-        -1px 0 0 rgba(255, 47, 47, 0.418),
-        0 1px 0 rgba(255, 47, 47, 0.418),
-        7px -3px 10px rgba(0, 0, 0, 0.5),
-        -7px -3px 10px rgba(0, 0, 0, 0.5) !important;
+        1px 0 0 color-mix(in srgb, var(--accent-danger) 41.8%, transparent),
+        -1px 0 0 color-mix(in srgb, var(--accent-danger) 41.8%, transparent),
+        0 1px 0 color-mix(in srgb, var(--accent-danger) 41.8%, transparent),
+        7px -3px 10px var(--shadow-2),
+        -7px -3px 10px var(--shadow-2) !important;
 }
 .user {
     text-transform: unset;
@@ -371,7 +371,7 @@ function onLogoClick() {
     border-radius: 100%;
     right: 17px;
     bottom: 17px;
-    background: red;
+    background: var(--accent-danger);
 }
 
 .drag-window-area {

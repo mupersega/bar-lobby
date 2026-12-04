@@ -212,7 +212,7 @@ function onMapSelected(map: MapData) {
 
 .edit-title {
     padding: 5px;
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--text-muted);
     &:hover {
         color: var(--text-primary);
     }

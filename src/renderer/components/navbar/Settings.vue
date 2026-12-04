@@ -492,7 +492,7 @@ async function uploadLogsCommand(event) {
 }
 
 .container {
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: var(--scrim-2);
     backdrop-filter: blur(5px);
 }
 
@@ -503,7 +503,7 @@ async function uploadLogsCommand(event) {
     text-transform: uppercase;
     letter-spacing: 0.08em;
     opacity: 0.5;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    border-bottom: 1px solid var(--line-strong);
     padding-bottom: 4px;
 }
 
@@ -535,7 +535,7 @@ async function uploadLogsCommand(event) {
 }
 
 .path-error {
-    color: #ff6b6b;
+    color: var(--accent-danger-text);
     font-size: 11px;
 }
 
@@ -550,16 +550,16 @@ async function uploadLogsCommand(event) {
     transition: border-color 0.15s;
 
     &:hover {
-        border-color: rgba(255, 255, 255, 0.25);
+        border-color: var(--line-strong);
     }
 
     &.selected {
-        border-color: rgba(100, 200, 100, 0.6);
+        border-color: color-mix(in srgb, var(--accent-confirm) 60%, transparent);
     }
 
     input[type="radio"] {
         margin-top: 3px;
-        accent-color: rgba(100, 200, 100, 0.8);
+        accent-color: color-mix(in srgb, var(--accent-confirm) 80%, transparent);
     }
 
     div {
@@ -598,7 +598,7 @@ async function uploadLogsCommand(event) {
 
 .progress-fill {
     height: 100%;
-    background: rgba(100, 200, 100, 0.8);
+    background: color-mix(in srgb, var(--accent-confirm) 80%, transparent);
     border-radius: 3px;
     transition: width 0.2s ease;
 }

@@ -34,19 +34,19 @@ defineProps<{
     max-height: 100%;
     display: flex;
     flex-direction: column;
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6));
+    background: linear-gradient(var(--scrim-3), var(--scrim-2), var(--scrim-3));
     backdrop-filter: blur(10px) brightness(1) saturate(2); //doesn't support opacity transition
     border: 1px solid var(--line-strong);
-    border-top: 1px solid rgba(255, 255, 255, 0.3);
-    border-bottom: 1px solid rgba(124, 124, 124, 0.3);
+    border-top: 1px solid var(--line-strong);
+    border-bottom: 1px solid var(--line-strong);
     box-shadow:
-        -1px 0 0 rgba(0, 0, 0, 0.3),
-        1px 0 0 rgba(0, 0, 0, 0.3),
-        0 1px 0 rgba(0, 0, 0, 0.3),
-        0 -1px 0 rgba(0, 0, 0, 0.3),
-        inset 0 0 50px rgba(255, 255, 255, 0.15),
-        inset 0 3px 8px rgba(255, 255, 255, 0.1),
-        3px 3px 10px rgba(0, 0, 0, 0.8);
+        -1px 0 0 var(--shadow-1),
+        1px 0 0 var(--shadow-1),
+        0 1px 0 var(--shadow-1),
+        0 -1px 0 var(--shadow-1),
+        inset 0 0 50px var(--highlight-2),
+        inset 0 3px 8px var(--highlight-2),
+        3px 3px 10px var(--shadow-3);
     &.empty {
         background: transparent;
         backdrop-filter: none;
@@ -82,7 +82,7 @@ defineProps<{
             &:hover,
             &.active {
                 background: var(--surface-2);
-                box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.3);
+                box-shadow: 0 -1px 0 var(--highlight-2);
             }
         }
     }

@@ -32,7 +32,7 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
     align-items: flex-end;
     justify-content: flex-start;
     position: relative;
-    border: 4px solid rgba(0, 0, 0, 0.2);
+    border: 4px solid var(--shadow-1);
     outline: 1px solid var(--line-subtle);
     outline-offset: -1px;
     overflow: hidden;
@@ -52,8 +52,8 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
     &:after {
         @include fullsize;
         z-index: 1;
-        background: linear-gradient(rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.9));
-        outline: 1px solid rgba(255, 255, 255, 0.15);
+        background: linear-gradient(transparent 70%, var(--scrim-4));
+        outline: 1px solid var(--line-strong);
         outline-offset: -1px;
         transition: 0.1s all;
     }
@@ -63,8 +63,8 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
             transform: scale(1);
             filter: saturate(1) brightness(1.1) contrast(1.1);
         }
-        outline: 1px solid #22c55e;
-        box-shadow: 0 8px 15px rgba(34, 197, 94, 0.4);
+        outline: 1px solid var(--accent-confirm);
+        box-shadow: 0 8px 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
     }
 }
 .title {

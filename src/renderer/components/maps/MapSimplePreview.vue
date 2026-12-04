@@ -45,7 +45,7 @@ const mapTextureUrl = computed(() =>
     align-items: center;
     justify-content: center;
     border: 1px solid var(--line-subtle);
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: var(--scrim-2);
 }
 
 .map {

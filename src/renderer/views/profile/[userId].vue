@@ -114,7 +114,7 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
     height: 184px;
     border-radius: 1%;
     margin-right: 20px;
-    border: 1px solid #5e5757;
+    border: 1px solid var(--line-strong);
     backdrop-filter: blur(2px);
 }
 
@@ -145,13 +145,13 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
     align-items: center;
     gap: 10px;
     padding: 5px 8px;
-    background: rgba(0, 0, 0, 0.3);
+    background: var(--scrim-2);
     border: 1px solid var(--line-subtle);
     border-radius: 3px;
     cursor: pointer;
     &:hover {
         background: var(--surface-2);
-        border-color: rgba(255, 255, 255, 0.3);
+        border-color: var(--line-strong);
     }
     .summary {
         flex-grow: 1;
@@ -163,7 +163,7 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
 }
 
 .crown {
-    color: gold;
+    color: var(--accent-primary);
     &.hidden {
         visibility: hidden;
     }

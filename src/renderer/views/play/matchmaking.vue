@@ -188,13 +188,13 @@ function getTeamSize(queue: string) {
     justify-content: center;
     width: 100%;
     height: 200px;
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--text-secondary);
     font-size: 1.2rem;
     text-align: center;
 }
 
 .queue-error {
-    color: #ff6b6b;
+    color: var(--accent-danger-text);
 }
 
 .mode-column {
@@ -216,7 +216,7 @@ function getTeamSize(queue: string) {
         font-size: 2rem;
         text-transform: uppercase;
         font-weight: bold;
-        filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.8));
+        filter: drop-shadow(3px 3px 5px var(--shadow-3));
     }
     &.classic {
         background-image: url("/src/renderer/assets/images/backgrounds/5.jpg");
@@ -240,7 +240,7 @@ function getTeamSize(queue: string) {
 .mode-column:hover {
     z-index: 1;
     filter: brightness(1);
-    box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 10px 5px var(--shadow-2);
 }
 
 .mode-column.selected {
@@ -248,7 +248,7 @@ function getTeamSize(queue: string) {
     z-index: 1;
     filter: brightness(1);
     transform: scale(1.05);
-    box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 10px 5px var(--shadow-2);
 }
 
 .button-container {
@@ -269,10 +269,10 @@ function getTeamSize(queue: string) {
     font-size: 2rem;
     padding: 20px 40px;
     color: var(--text-primary);
-    background: linear-gradient(90deg, #22c55e, #16a34a);
+    background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
     border-radius: 2px;
-    box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+    box-shadow: 0 0 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
     text-align: center;
     cursor: pointer;
     position: relative;
@@ -283,7 +283,7 @@ function getTeamSize(queue: string) {
 }
 
 .quick-play-button.invalid {
-    background: linear-gradient(0deg, #1e2c23, #304135);
+    background: linear-gradient(0deg, var(--bg-2), var(--bg-3));
 }
 
 .searching {
@@ -291,7 +291,7 @@ function getTeamSize(queue: string) {
 }
 
 .quick-play-button:hover {
-    box-shadow: 0 0 25px rgba(34, 197, 94, 0.6);
+    box-shadow: 0 0 25px color-mix(in srgb, var(--accent-confirm) 60%, transparent);
 }
 
 .quick-play-button::before {
@@ -307,7 +307,7 @@ function getTeamSize(queue: string) {
 }
 
 .quick-play-button:hover::before {
-    box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+    box-shadow: 0 0 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
 }
 
 .cancel-button {
@@ -332,9 +332,9 @@ function getTeamSize(queue: string) {
 
 .cancel-button:hover {
     // box-shadow: 0 0 25px rgba(197, 34, 34, 0.6);
-    color: #eee;
+    color: var(--text-primary);
     // transform: scale(0.99);
-    text-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+    text-shadow: 0 0 25px var(--highlight-3);
 }
 
 .cancel-button::before {
@@ -343,7 +343,7 @@ function getTeamSize(queue: string) {
     left: 50%;
     width: 200%;
     height: 200%;
-    background: rgba(105, 105, 105, 0.2);
+    background: var(--surface-2);
     transform: translate(-50%, -50%) scale(0);
     border-radius: 50%;
     transition: transform 0.4s ease;

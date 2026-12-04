@@ -126,11 +126,10 @@ export default defineComponent({
 </script>
 
 <style lang="scss" scoped>
-@use "sass:color";
-$input-color: #ccc;
-$input-background: #ffffff11;
+$input-color: var(--text-secondary);
+$input-background: var(--surface-1);
 $icon-color: $input-color;
-$active-color: #ccc;
+$active-color: var(--text-primary);
 .search-input-wrapper {
     position: relative;
     flex-shrink: 0;
@@ -147,7 +146,7 @@ $active-color: #ccc;
         transition-duration: 0.25s;
         transition-timing-function: ease-in-out;
         &:focus {
-            background-color: color.adjust($input-background, $lightness: 25%);
+            background-color: var(--surface-1);
             border-color: $active-color;
             box-shadow: none;
         }
@@ -169,7 +168,7 @@ $active-color: #ccc;
             margin-top: -4px;
         }
         &.search::after {
-            color: color.adjust($icon-color, $lightness: -30%);
+            color: var(--text-muted);
             content: "";
             display: block;
             box-sizing: border-box;
@@ -197,7 +196,7 @@ $active-color: #ccc;
             padding: 0px;
             outline: none;
             &:focus {
-                background: color.adjust($input-background, $lightness: -4%);
+                background: var(--surface-1);
             }
         }
         &.clear::after,

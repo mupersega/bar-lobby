@@ -155,16 +155,16 @@ function getStripeResult(index: number) {
     margin-top: 2px;
 }
 .trophy {
-    color: #ffbc00;
+    color: var(--accent-primary);
     display: flex;
     align-self: center;
     margin-bottom: 1px;
 }
 .check {
-    color: rgb(94, 230, 16);
+    color: var(--data-positive);
 }
 .cross {
-    color: rgb(223, 35, 35);
+    color: var(--accent-danger-text);
 }
 .datagrid {
     display: grid;
@@ -172,12 +172,12 @@ function getStripeResult(index: number) {
     height: auto;
 }
 .datagridstripe {
-    background-color: #00000033;
+    background-color: var(--scrim-1);
 }
 .autoheight {
     height: auto;
 }
 .divider {
-    background: rgba(255, 255, 255, 0.3);
+    background: var(--surface-4);
 }
 </style>

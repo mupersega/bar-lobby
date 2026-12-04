@@ -73,7 +73,7 @@ const color = computed(() => {
     gap: 5px;
     padding: 2px 6px;
     border-radius: 3px;
-    background: rgba(0, 0, 0, 0.3);
+    background: var(--scrim-2);
     font-size: 14px;
     border: 1px solid var(--line-subtle);
     overflow: hidden;

@@ -158,12 +158,12 @@ function reset() {
 }
 
 .overridden {
-    color: #ffcc00;
+    color: var(--accent-primary);
     :deep(.p-slider-handle) {
-        background-color: #ffcc00;
+        background-color: var(--accent-primary);
     }
     :deep(.p-slider-range) {
-        background-color: #ffcc00;
+        background-color: var(--accent-primary);
     }
 }
 </style>

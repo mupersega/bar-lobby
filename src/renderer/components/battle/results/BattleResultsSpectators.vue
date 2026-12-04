@@ -64,8 +64,8 @@ const collapsed = ref(true);
     border-bottom-color: var(--line-subtle);
     &.mine {
         opacity: 1;
-        border-color: rgba(255, 255, 255, 0.35);
-        background: rgba(255, 255, 255, 0.08);
+        border-color: var(--line-strong);
+        background: var(--surface-2);
     }
     &:hover {
         background: var(--surface-2);

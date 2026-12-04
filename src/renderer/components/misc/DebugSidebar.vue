@@ -146,8 +146,8 @@ function causeError() {
     width: 300px;
     height: 100%;
     z-index: 15;
-    background: #111;
-    border-left: 1px solid #222;
+    background: var(--bg);
+    border-left: 1px solid var(--line-strong);
     transform: translateX(100%);
     transition: transform 0.1s;
     padding: 10px;
@@ -157,7 +157,7 @@ function causeError() {
     gap: 10px;
     &.active {
         transform: translateX(0);
-        box-shadow: -5px 0 5px rgba(0, 0, 0, 0.5);
+        box-shadow: -5px 0 5px var(--shadow-2);
     }
     .toggle {
         position: absolute;
@@ -165,13 +165,13 @@ function causeError() {
         left: 0;
         :deep(.button) {
             transform: translateX(-100%);
-            background: #111;
-            border: 1px solid #222;
+            background: var(--bg);
+            border: 1px solid var(--line-strong);
             border-right: none;
             border-bottom: none;
-            box-shadow: -5px 2px 5px rgba(0, 0, 0, 0.5);
+            box-shadow: -5px 2px 5px var(--shadow-2);
             &:hover {
-                background: #222;
+                background: var(--bg-2);
             }
         }
     }

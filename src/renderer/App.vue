@@ -245,7 +245,7 @@ const showPartyPopout = computed(() => {
     left: 3px;
     bottom: 1px;
     font-size: 12px;
-    color: rgba(255, 255, 255, 0.3);
+    color: var(--text-disabled);
 }
 
 .splash-options {
@@ -274,6 +274,6 @@ const showPartyPopout = computed(() => {
     right: 0;
     display: flex;
     flex-direction: row;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 8px var(--shadow-1);
 }
 </style>

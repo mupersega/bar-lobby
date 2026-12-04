@@ -64,10 +64,10 @@ function onMouseEnter() {
         pointer-events: none;
     }
     &.dark {
-        background-color: rgba(0, 0, 0, 0.1);
+        background-color: var(--scrim-1);
         border: 1px solid var(--line-subtle);
         &:hover {
-            background-color: rgba(0, 0, 0, 0.3);
+            background-color: var(--scrim-2);
             border-color: var(--line-subtle);
         }
     }

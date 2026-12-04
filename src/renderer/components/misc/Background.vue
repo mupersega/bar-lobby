@@ -28,14 +28,14 @@ defineProps<{
     z-index: -1;
     transition: 1s ease-in-out;
     &__overlay {
-        background-color: rgba(0, 0, 0, 0.65);
+        background-color: var(--scrim-3);
         backdrop-filter: blur(0px);
         z-index: -1;
         transition:
             background-color,
             backdrop-filter 0.4s ease-in-out;
         &.active {
-            background-color: rgba(0, 0, 0, 0.45);
+            background-color: var(--scrim-2);
             backdrop-filter: blur(7px) saturate(90%);
         }
     }

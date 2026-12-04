@@ -52,7 +52,7 @@ function end() {
 
 <style lang="scss" scoped>
 .intro {
-    background: #000;
+    background: var(--bg);
     z-index: 1000;
 }
 video {

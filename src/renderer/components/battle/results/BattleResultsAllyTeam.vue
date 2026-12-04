@@ -86,15 +86,15 @@ function toggle() {
     }
 }
 .mine .header {
-    border-color: rgba(255, 255, 255, 0.35);
-    background: rgba(255, 255, 255, 0.08);
+    border-color: var(--line-strong);
+    background: var(--surface-2);
 }
 .winner .header {
-    border-bottom-color: rgba(255, 215, 0, 0.6);
+    border-bottom-color: color-mix(in srgb, var(--accent-primary) 60%, transparent);
 }
 .crown,
 .winner-label {
-    color: gold;
+    color: var(--accent-primary);
 }
 .winner-label {
     text-transform: uppercase;

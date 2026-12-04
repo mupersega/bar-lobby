@@ -55,28 +55,28 @@ function handleEvent(value: any) {
     width: 100%;
     overflow: hidden;
     &-panel {
-        background: #111;
+        background: var(--bg);
         border: 1px solid var(--line-strong);
         transform: translateX(-1px);
         box-sizing: content-box;
         z-index: 15;
         .p-inputtext {
             border: none;
-            border-bottom: 1px solid #333;
-            background: #222;
+            border-bottom: 1px solid var(--line-strong);
+            background: var(--bg-2);
             padding: 5px 10px;
         }
     }
     &-empty-message,
     &-item {
-        color: #eee;
+        color: var(--text-primary);
         padding: 5px 10px;
     }
     &-item:hover,
     &-item.p-highlight,
     &-item.p-focus {
-        color: #000;
-        background: #eee;
+        color: var(--text-inverse);
+        background: var(--surface-inverse);
         text-shadow: none;
     }
     &-filter-icon {

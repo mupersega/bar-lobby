@@ -6,13 +6,53 @@
 
 // Design tokens. Names follow the UI 3.0 style guide's variables (surface/1 is --surface-1).
 :root {
+    // Backgrounds, surfaces and scrims
+    --bg: #111;
+    --bg-2: #222;
+    --bg-3: #333;
     --surface-1: rgba(255, 255, 255, 0.05);
     --surface-2: rgba(255, 255, 255, 0.1);
     --surface-3: rgba(255, 255, 255, 0.15);
     --surface-4: rgba(255, 255, 255, 0.2);
+    --surface-5: rgba(255, 255, 255, 0.5);
+    --surface-inverse: #eee;
+    --scrim-1: rgba(0, 0, 0, 0.2);
+    --scrim-2: rgba(0, 0, 0, 0.3);
+    --scrim-3: rgba(0, 0, 0, 0.5);
+    --scrim-4: rgba(0, 0, 0, 0.8);
+
+    // Lines
     --line-subtle: rgba(255, 255, 255, 0.1);
     --line-strong: rgba(255, 255, 255, 0.2);
+    --line-bright: rgba(255, 255, 255, 0.5);
+
+    // Text
     --text-primary: #fff;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+    --text-muted: rgba(255, 255, 255, 0.5);
+    --text-disabled: rgba(255, 255, 255, 0.3);
+    --text-inverse: #111;
+
+    // Shadows and highlights
+    --shadow-1: rgba(0, 0, 0, 0.3);
+    --shadow-2: rgba(0, 0, 0, 0.5);
+    --shadow-3: rgba(0, 0, 0, 0.8);
+    --highlight-1: rgba(255, 255, 255, 0.05);
+    --highlight-2: rgba(255, 255, 255, 0.15);
+    --highlight-3: rgba(255, 255, 255, 0.6);
+
+    // Accents and states
+    --accent-primary: #ffcc00;
+    --accent-confirm: #22c55e;
+    --accent-confirm-strong: #16a34a;
+    --accent-danger: #d82e2e;
+    --accent-danger-text: #ff6b6b;
+    --accent-info: rgb(14, 109, 199);
+    --state-choice: rgb(135, 69, 176);
+    --state-limited: #ff9500;
+    --data-positive: rgb(121, 226, 0);
+
+    // Fonts
     --font-body: Poppins, sans-serif;
     --font-display: Rajdhani, sans-serif;
 }

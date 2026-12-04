@@ -136,10 +136,10 @@ async function beginDownload() {
     font-size: 1.4rem;
     padding: 10px 40px;
     color: var(--text-primary);
-    background: linear-gradient(90deg, #22c55e, #16a34a);
+    background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
     border-radius: 2px;
-    box-shadow: 0 0 15px rgba(34, 197, 94, 0.4);
+    box-shadow: 0 0 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
     text-align: center;
     cursor: pointer;
     position: relative;
@@ -150,7 +150,7 @@ async function beginDownload() {
 }
 
 .quick-play-button:hover {
-    box-shadow: 0 0 25px rgba(34, 197, 94, 0.6);
+    box-shadow: 0 0 25px color-mix(in srgb, var(--accent-confirm) 60%, transparent);
 }
 
 .quick-play-button::before {
@@ -166,7 +166,7 @@ async function beginDownload() {
 }
 
 .quick-play-button:hover::before {
-    box-shadow: 0 8px 15px rgba(34, 197, 94, 0.4);
+    box-shadow: 0 8px 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
 }
 .anchor {
     anchor-name: --anchor;
