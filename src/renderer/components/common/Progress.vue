@@ -49,6 +49,7 @@ watch(
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .progress {
     --progress: 0%;
     display: flex;
@@ -74,7 +75,7 @@ watch(
         animation: pulse 1s infinite;
     }
     &__text {
-        @extend .fullsize;
+        @include fullsize;
         top: 1px;
         left: 0;
         display: flex;

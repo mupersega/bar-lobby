@@ -28,6 +28,7 @@ defineProps<{
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .panel {
     position: relative;
     max-height: 100%;
@@ -88,7 +89,7 @@ defineProps<{
 }
 
 .panel:after {
-    @extend .fullsize;
+    @include fullsize;
     left: 0;
     top: 0;
     background-image: url("/src/renderer/assets/images/squares.png");

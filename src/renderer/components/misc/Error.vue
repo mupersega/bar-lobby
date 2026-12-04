@@ -88,6 +88,7 @@ async function uploadLogsCommand() {
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .error-modal {
     background: rgba(224, 17, 17, 0.7) !important;
 }
@@ -99,7 +100,7 @@ async function uploadLogsCommand() {
     user-select: all;
 }
 .container {
-    @extend .fullsize;
+    @include fullsize;
     z-index: 2147483645; // max available value, 2147483646 is used by vue inspector.
     justify-content: center;
     align-items: center;

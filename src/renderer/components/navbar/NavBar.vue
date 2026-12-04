@@ -192,6 +192,7 @@ function onLogoClick() {
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .nav {
     position: relative;
     display: flex;
@@ -214,7 +215,7 @@ function onLogoClick() {
         transform: translateY(-100%);
     }
     &:before {
-        @extend .fullsize;
+        @include fullsize;
         left: 0;
         top: 0;
         content: "";

@@ -25,6 +25,7 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .scenario-tile {
     height: 200px;
     display: flex;
@@ -38,7 +39,7 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
     transition: 0.1s all;
     will-change: outline;
     &:before {
-        @extend .fullsize;
+        @include fullsize;
         background-image: v-bind("backgroundImageCss");
         background-position: center;
         background-size: cover;
@@ -49,7 +50,7 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
         will-change: transform, filter;
     }
     &:after {
-        @extend .fullsize;
+        @include fullsize;
         z-index: 1;
         background: linear-gradient(rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.9));
         outline: 1px solid rgba(255, 255, 255, 0.15);

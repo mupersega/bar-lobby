@@ -104,6 +104,7 @@ function onInput(input: number | number[]) {
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .range {
     width: 100%;
     align-self: center;
@@ -115,7 +116,7 @@ function onInput(input: number | number[]) {
     width: 100%;
     margin: 0 15px;
     &:before {
-        @extend .fullsize;
+        @include fullsize;
         left: 0;
         top: 0;
         background: #111;

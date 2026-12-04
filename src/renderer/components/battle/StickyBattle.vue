@@ -72,6 +72,7 @@ import BattleLobbyDrawer from "@renderer/components/battle/BattleLobbyDrawer.vue
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .sticky-battle {
     position: absolute;
     bottom: 20px;
@@ -85,7 +86,7 @@ import BattleLobbyDrawer from "@renderer/components/battle/BattleLobbyDrawer.vue
         left: -400px !important;
     }
     &:before {
-        @extend .fullsize;
+        @include fullsize;
         left: 0;
         top: 0;
         z-index: -1;

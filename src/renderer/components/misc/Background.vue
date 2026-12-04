@@ -17,8 +17,9 @@ defineProps<{
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .background {
-    @extend .fullsize;
+    @include fullsize;
     left: 0;
     top: 0;
     background: var(--background);

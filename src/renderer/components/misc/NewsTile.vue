@@ -38,6 +38,7 @@ const openNews = () => {
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .news-tile {
     height: 250px;
     width: 340px;
@@ -64,7 +65,7 @@ const openNews = () => {
         3px 3px 10px rgba(0, 0, 0, 0.8);
 
     &:before {
-        @extend .fullsize;
+        @include fullsize;
         background-image: v-bind("backgroundImageCss");
         background-position: center;
         background-size: cover;
@@ -75,7 +76,7 @@ const openNews = () => {
         will-change: transform, filter;
     }
     &:after {
-        @extend .fullsize;
+        @include fullsize;
         z-index: 1;
         background: linear-gradient(rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 0.9));
         outline: 1px solid rgba(255, 255, 255, 0.15);

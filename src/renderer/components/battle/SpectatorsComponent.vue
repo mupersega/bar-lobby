@@ -159,6 +159,7 @@ function isBoss(member: Member): boolean {
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .group {
     border: 1px inset rgba(255, 255, 255, 0.1);
     background: radial-gradient(circle, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.8));
@@ -168,7 +169,7 @@ function isBoss(member: Member): boolean {
     position: relative;
     &.highlight {
         &:before {
-            @extend .fullsize;
+            @include fullsize;
             width: calc(100% + 10px);
             height: calc(100%);
             left: -5px;
@@ -178,7 +179,7 @@ function isBoss(member: Member): boolean {
     }
     &.highlight-error {
         &:before {
-            @extend .fullsize;
+            @include fullsize;
             width: calc(100% + 10px);
             height: calc(100%);
             left: -5px;

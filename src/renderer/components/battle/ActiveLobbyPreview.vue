@@ -176,6 +176,7 @@ function openLobby() {
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .active-lobby-preview {
     position: fixed;
     bottom: 0;
@@ -209,7 +210,7 @@ function openLobby() {
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-bottom: none;
     &:before {
-        @extend .fullsize;
+        @include fullsize;
         left: 0;
         top: 0;
         content: "";

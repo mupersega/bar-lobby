@@ -54,13 +54,14 @@ const imageUrl = computed(() =>
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .map {
     will-change: transform, opacity;
     aspect-ratio: 1;
     position: relative;
     overflow: hidden;
     &:after {
-        @extend .fullsize;
+        @include fullsize;
         top: 0;
         left: 0;
         width: 100%;
@@ -106,7 +107,7 @@ const imageUrl = computed(() =>
     will-change: transform;
     z-index: 0;
     &:after {
-        @extend .fullsize;
+        @include fullsize;
         z-index: 1;
         background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0));
         transition: 0.2s opacity ease-in-out;
@@ -140,7 +141,7 @@ const imageUrl = computed(() =>
     padding: 3px;
 }
 .name {
-    @extend .fullsize;
+    @include fullsize;
     top: 0;
     left: 0;
     display: flex;

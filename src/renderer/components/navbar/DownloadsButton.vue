@@ -27,10 +27,11 @@ const isDownloading = computed(() => allDownloads.value.length > 0);
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .download-button {
     position: relative;
     &:before {
-        @extend .fullsize;
+        @include fullsize;
         width: calc(100% - 2px);
         top: 0;
         left: 1px;

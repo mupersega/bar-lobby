@@ -130,9 +130,10 @@ function sound() {
 </script>
 
 <style lang="scss" scoped>
+@use "@renderer/styles/_mixins.scss" as *;
 .container {
-    @extend .fullsize;
-    @extend .blocks-window-drag;
+    @include fullsize;
+    -webkit-app-region: no-drag;
     left: 0;
     top: 0;
     z-index: 5;
