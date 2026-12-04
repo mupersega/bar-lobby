@@ -42,13 +42,13 @@ SPDX-License-Identifier: MIT
                         </div>
                         <div class="host-form">
                             <Textbox v-model="lobbyName" :label="t('lobby.components.battle.hostBattle.name')" />
-                            <div class="flex-row gap-sm margin-sm">
+                            <div class="flex-row gap-sm padding-sm">
                                 <p>
                                     <b>{{ t("lobby.components.battle.hostBattle.allyTeamCount") }}</b>
                                 </p>
                                 <input v-model.number="allyTeamCount" type="number" inputId="maxTeams" class="input-number" min="1" />
                             </div>
-                            <div class="flex-row gap-sm margin-sm">
+                            <div class="flex-row gap-sm padding-sm">
                                 <p>
                                     <b>{{ t("lobby.components.battle.hostBattle.teamsPerAllyTeam") }}</b>
                                 </p>

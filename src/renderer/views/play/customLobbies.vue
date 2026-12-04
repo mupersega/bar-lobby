@@ -63,7 +63,7 @@ SPDX-License-Identifier: MIT
                         @apply="applyQuery"
                     />
                     <Panel class="flex-col fullheight" :no-padding="true">
-                        <div class="list-body flex-col flex-grow margin-md gap-md">
+                        <div class="list-body flex-col flex-grow padding-md gap-md">
                             <HostBattle v-model="createLobbyModalIsOpen" :mode="'create'" />
                             <p v-if="!connectionStore.isConnected" class="disconnected">
                                 {{ t("lobby.multiplayer.custom.disconnected") }}

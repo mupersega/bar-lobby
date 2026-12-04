@@ -11,7 +11,7 @@ SPDX-License-Identifier: MIT
                 <Icon :icon="closeThick" height="23" />
             </div>
             <div class="body">
-                <div class="flex-col gap-lg margin-md">
+                <div class="flex-col gap-lg padding-md">
                     <section class="flex-col gap-sm">
                         <h6>{{ t("lobby.multiplayer.custom.menu.sortBy") }}</h6>
                         <div class="sort flex-row gap-sm">

@@ -43,7 +43,7 @@ SPDX-License-Identifier: MIT
                 </div>
             </OverlayPanel>
         </div>
-        <div class="margin-md">{{ t("lobby.navbar.serverSettings.info") }}</div>
+        <div class="padding-md">{{ t("lobby.navbar.serverSettings.info") }}</div>
     </Modal>
 </template>
 

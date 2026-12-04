@@ -26,7 +26,7 @@ SPDX-License-Identifier: MIT
             <div class="party-notification">
                 <Button class="slim green" @click="openPartyView">
                     <Icon :icon="getPartyIcon()" />
-                    <span class="margin-sm">{{ partyText }}</span>
+                    <span class="padding-sm">{{ partyText }}</span>
                 </Button>
             </div>
         </div>
