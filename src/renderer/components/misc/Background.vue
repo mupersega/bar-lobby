@@ -32,7 +32,7 @@ defineProps<{
         backdrop-filter: blur(0px);
         z-index: -1;
         transition:
-            background-color,
+            background-color 0.4s ease-in-out,
             backdrop-filter 0.4s ease-in-out;
         &.active {
             background-color: var(--scrim-3);

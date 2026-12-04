@@ -108,6 +108,5 @@ async function addFriend() {}
 <style lang="scss" scoped>
 .boss-icon {
     color: var(--accent-primary);
-    size: 24px;
 }
 </style>

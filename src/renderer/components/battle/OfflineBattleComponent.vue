@@ -87,10 +87,10 @@ SPDX-License-Identifier: MIT
                 </div>
                 <div class="flex-row flex-bottom gap-md flex-grow">
                     <div class="fullwidth" v-if="map">
-                        <Button v-if="gameStore.status === GameStatus.LOADING" class="fullwidth grey flex-grow" disabled>{{
+                        <Button v-if="gameStore.status === GameStatus.LOADING" class="fullwidth gray flex-grow" disabled>{{
                             t("lobby.components.battle.offlineBattleComponent.gameIsStarting")
                         }}</Button>
-                        <Button v-else-if="gameStore.status === GameStatus.RUNNING" class="fullwidth grey flex-grow" disabled>{{
+                        <Button v-else-if="gameStore.status === GameStatus.RUNNING" class="fullwidth gray flex-grow" disabled>{{
                             t("lobby.components.battle.offlineBattleComponent.gameIsRunning")
                         }}</Button>
                         <DownloadContentButton

@@ -11,7 +11,7 @@ SPDX-License-Identifier: MIT
         </div>
         <Button
             v-if="isDownloading"
-            class="grey quick-download-button fullwidth"
+            class="gray quick-download-button fullwidth"
             :class="$props.class != undefined ? $props.class : ''"
             @input.stop
             style="min-height: unset"

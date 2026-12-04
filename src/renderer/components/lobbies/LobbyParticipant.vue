@@ -135,6 +135,5 @@ async function addFriend() {
 }
 .boss-icon {
     color: var(--accent-primary);
-    size: 24px;
 }
 </style>

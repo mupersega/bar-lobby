@@ -214,7 +214,6 @@ function onDrop(event: DragEvent, teamId: string) {
     width: 100%;
     text-align: center;
     text-transform: uppercase;
-    text-shadow: inset 0 0 10px var(--shadow-4);
     font-size: 1.2em;
     color: var(--text-disabled);
     cursor: pointer;
@@ -237,7 +236,6 @@ function onDrop(event: DragEvent, teamId: string) {
 
     text-align: center;
     text-transform: uppercase;
-    text-shadow: inset 0 0 10px var(--shadow-4);
     font-size: 1.2em;
 
     color: color-mix(in srgb, var(--accent-danger-text) 70%, transparent);
