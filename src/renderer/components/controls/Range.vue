@@ -145,7 +145,7 @@ function onInput(input: number | number[]) {
     }
     .p-slider-sliding .p-slider-handle,
     .p-slider-handle:hover {
-        background-color: var(--surface-inverse);
+        background-color: var(--text-primary);
     }
 }
 .min :deep(.p-inputtext),
