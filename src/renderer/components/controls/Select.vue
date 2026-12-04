@@ -56,7 +56,7 @@ function handleEvent(value: any) {
     overflow: hidden;
     &-panel {
         background: #111;
-        border: 1px solid rgba(255, 255, 255, 0.2);
+        border: 1px solid var(--line-strong);
         transform: translateX(-1px);
         box-sizing: content-box;
         z-index: 15;

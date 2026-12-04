@@ -58,7 +58,7 @@ watch(
         position: relative;
         width: 100%;
         height: 100%;
-        background: rgba(255, 255, 255, 0.1);
+        background: var(--surface-2);
         box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
     }
     &__current {

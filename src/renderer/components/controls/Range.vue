@@ -166,7 +166,7 @@ function onInput(input: number | number[]) {
         left: 0;
         content: "";
         top: 0;
-        background: rgba(255, 255, 255, 0.1);
+        background: var(--line-subtle);
     }
     &.min:before {
         left: unset;

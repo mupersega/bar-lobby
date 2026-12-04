@@ -142,7 +142,7 @@ $active-color: #ccc;
         font-size: 20px;
         color: $input-color;
         background-color: $input-background;
-        border: 1px solid rgba(255, 255, 255, 0.2);
+        border: 1px solid var(--line-strong);
         transition-property: border-color, padding, max-width;
         transition-duration: 0.25s;
         transition-timing-function: ease-in-out;

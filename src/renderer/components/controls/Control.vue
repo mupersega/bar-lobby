@@ -43,16 +43,16 @@ function onMouseEnter() {
     align-self: stretch;
     align-items: center;
     justify-self: flex-start;
-    background-color: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: var(--surface-2);
+    border: 1px solid var(--line-subtle);
     &:hover {
-        background-color: rgba(255, 255, 255, 0.2);
-        border-color: rgba(255, 255, 255, 0.2);
+        background-color: var(--surface-4);
+        border-color: var(--line-strong);
     }
     .label {
         padding: 5px 10px;
         border-radius: 0px;
-        border-right: 1px solid rgba(255, 255, 255, 0.1);
+        border-right: 1px solid var(--line-subtle);
         align-self: stretch;
         align-items: center;
         justify-content: center;
@@ -65,10 +65,10 @@ function onMouseEnter() {
     }
     &.dark {
         background-color: rgba(0, 0, 0, 0.1);
-        border: 1px solid rgba(255, 255, 255, 0.1);
+        border: 1px solid var(--line-subtle);
         &:hover {
             background-color: rgba(0, 0, 0, 0.3);
-            border-color: rgba(255, 255, 255, 0.1);
+            border-color: var(--line-subtle);
         }
     }
 }

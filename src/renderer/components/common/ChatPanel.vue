@@ -155,8 +155,8 @@ function sendMessage(messageText: string) {
     user-select: text;
     display: flex;
     flex-direction: row;
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: var(--surface-2);
+    border: 1px solid var(--line-subtle);
     border-radius: 3px;
     align-self: flex-start;
     &.fromMe {

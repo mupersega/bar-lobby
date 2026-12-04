@@ -36,7 +36,7 @@ defineProps<{
     flex-direction: column;
     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6));
     backdrop-filter: blur(10px) brightness(1) saturate(2); //doesn't support opacity transition
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid var(--line-strong);
     border-top: 1px solid rgba(255, 255, 255, 0.3);
     border-bottom: 1px solid rgba(124, 124, 124, 0.3);
     box-shadow:
@@ -71,7 +71,7 @@ defineProps<{
         justify-content: space-between;
         width: 100%;
         z-index: 1;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        border-bottom: 1px solid var(--line-subtle);
         :deep(.control.button) {
             align-self: unset;
         }
@@ -81,7 +81,7 @@ defineProps<{
             box-shadow: none;
             &:hover,
             &.active {
-                background: rgba(255, 255, 255, 0.1);
+                background: var(--surface-2);
                 box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.3);
             }
         }

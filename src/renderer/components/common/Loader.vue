@@ -59,7 +59,7 @@ withDefaults(
     box-sizing: border-box;
     display: block;
     font-size: 0;
-    color: #fff;
+    color: var(--text-primary);
     > div {
         position: relative;
         box-sizing: border-box;

@@ -26,8 +26,8 @@ import Control from "@renderer/components/controls/Control.vue";
 .options {
     align-items: unset;
     &:hover {
-        background-color: rgba(255, 255, 255, 0.1);
-        border-color: rgba(255, 255, 255, 0.1);
+        background-color: var(--surface-2);
+        border-color: var(--line-subtle);
     }
 }
 :deep(.p-selectbutton) {
@@ -50,8 +50,8 @@ import Control from "@renderer/components/controls/Control.vue";
     }
     .p-highlight,
     .p-button:hover {
-        background: rgba(255, 255, 255, 0.05);
-        color: #fff;
+        background: var(--surface-1);
+        color: var(--text-primary);
         text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.6);
     }
 }
