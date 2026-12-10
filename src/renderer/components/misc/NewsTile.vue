@@ -101,9 +101,9 @@ const openNews = () => {
 
     // add a dark background to the text
     .title {
-        font-size: 20px;
+        font-size: var(--font-size-20);
         text-align: left;
-        font-weight: 500;
+        font-weight: var(--font-weight-medium);
         z-index: 2;
         padding: var(--space-8);
         padding-bottom: var(--space-4);
@@ -130,7 +130,7 @@ const openNews = () => {
         .cta {
             margin-top: var(--space-20);
             color: var(--accent-primary);
-            font-weight: 600;
+            font-weight: var(--font-weight-semibold);
             cursor: pointer;
         }
     }

@@ -238,12 +238,12 @@ async function removeFriend() {
 .square {
     :deep(.p-button) {
         padding: var(--space-2);
-        font-size: 17px;
+        font-size: var(--font-size-16);
     }
 }
 
 .online-dot {
-    font-size: 12px;
+    font-size: var(--font-size-12);
     color: var(--data-positive);
     &.offline {
         color: var(--accent-danger-text);

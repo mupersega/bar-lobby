@@ -566,7 +566,7 @@ async function submit() {
 }
 .step-title {
     grid-column: 2;
-    font-size: 20px;
+    font-size: var(--font-size-20);
 }
 .cards {
     display: grid;
@@ -574,8 +574,8 @@ async function submit() {
     gap: var(--space-8);
 }
 .card-title {
-    font-weight: 600;
-    font-size: 17px;
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-16);
 }
 .card {
     display: flex;
@@ -609,7 +609,7 @@ async function submit() {
 .match-list-header {
     background: var(--surface-2);
     border-bottom: 1px solid var(--line-strong);
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
 }
 .match-list-message {
     display: flex;
@@ -632,7 +632,7 @@ async function submit() {
     border: 1px solid var(--line-subtle);
 }
 .match-title {
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
 }
 .teams {
     display: flex;
@@ -646,10 +646,10 @@ async function submit() {
 .players {
     display: flex;
     flex-direction: column;
-    font-size: 14px;
+    font-size: var(--font-size-14);
     .reported {
         color: var(--accent-primary);
-        font-weight: 600;
+        font-weight: var(--font-weight-semibold);
     }
 }
 ul {
@@ -657,7 +657,7 @@ ul {
     list-style: disc;
 }
 .note {
-    font-size: 14px;
+    font-size: var(--font-size-14);
     color: var(--text-secondary);
 }
 .evidence {
@@ -717,8 +717,8 @@ ul {
     background: var(--bg-2);
     border-bottom: 1px solid var(--line-strong);
     text-transform: uppercase;
-    font-weight: 600;
-    font-size: 13px;
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-13);
 }
 .collapse-toggle {
     margin-left: auto;
@@ -750,7 +750,7 @@ ul {
     }
 }
 .chat-author {
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
     flex: 0 0 auto;
 }
 .chat-text {

@@ -46,7 +46,7 @@ const processedText = computedAsync(async () => {
     user-select: text;
     .system & {
         color: var(--accent-info);
-        font-weight: 600;
+        font-weight: var(--font-weight-semibold);
     }
 
     :deep(code) {

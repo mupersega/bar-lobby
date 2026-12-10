@@ -59,7 +59,7 @@ if (props.event.timeoutMs) {
 }
 .text {
     text-align: center;
-    font-size: 18px;
+    font-size: var(--font-size-18);
     padding: var(--space-4) var(--space-8);
     padding-right: var(--space-20);
 }

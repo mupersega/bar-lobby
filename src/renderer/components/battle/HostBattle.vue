@@ -506,7 +506,7 @@ function openMapList() {
 }
 
 .conflict-warning {
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
 }
 
 .conflict {

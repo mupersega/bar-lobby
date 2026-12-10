@@ -125,8 +125,8 @@ onMounted(() => {
 .cmd {
     background-color: var(--scrim-2);
     color: var(--text-primary);
-    font-size: 13px;
-    font-weight: bold;
+    font-size: var(--font-size-13);
+    font-weight: var(--font-weight-bold);
     padding: var(--space-8);
     border-radius: 3px;
     margin-right: var(--space-8);
@@ -137,7 +137,7 @@ onMounted(() => {
 .cmdDescription {
     flex-grow: 1;
     margin-left: var(--space-4);
-    font-size: 13px;
+    font-size: var(--font-size-13);
     color: var(--text-primary);
 }
 </style>

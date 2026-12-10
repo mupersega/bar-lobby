@@ -67,7 +67,7 @@ const { t } = useTypedI18n();
 
 .new-lobby-alpha {
     filter: drop-shadow(3px 3px 5px var(--shadow-4));
-    font-size: 32px;
+    font-size: var(--font-size-32);
     margin-top: var(--space-32);
     align-self: center;
     border-bottom: 1px solid var(--line-strong);
@@ -80,7 +80,7 @@ const { t } = useTypedI18n();
     filter: drop-shadow(3px 3px 5px var(--shadow-4));
     max-width: 800px;
     text-align: center;
-    font-size: 20px;
+    font-size: var(--font-size-20);
     align-self: center;
 }
 
@@ -96,8 +96,8 @@ const { t } = useTypedI18n();
     width: 500px;
     text-transform: uppercase;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 2rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
     padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));

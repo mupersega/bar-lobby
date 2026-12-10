@@ -114,8 +114,8 @@ async function beginDownload() {
 .quick-download-button {
     align-self: center;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 1.4rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-24);
     padding: var(--space-8) var(--space-40);
     color: var(--text-primary);
     border: none;
@@ -132,8 +132,8 @@ async function beginDownload() {
 .quick-play-button {
     align-self: center;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 1.4rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-24);
     padding: var(--space-8) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
@@ -186,8 +186,8 @@ async function beginDownload() {
     //width: 500px;
     text-transform: uppercase;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 2rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
     padding: var(--space-20) var(--space-40);
     text-align: center;
 }

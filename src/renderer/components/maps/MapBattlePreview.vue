@@ -213,7 +213,7 @@ const rgbColors = [
     background-color: var(--surface-2);
     pointer-events: none;
     color: var(--text-primary);
-    font-size: 1.5rem;
+    font-size: var(--font-size-24);
 }
 
 .polygon-overlay {
@@ -236,7 +236,7 @@ const rgbColors = [
         position: absolute;
         transform: translate(-50%, -50%);
         color: var(--text-primary);
-        font-size: 1.5rem;
+        font-size: var(--font-size-24);
     }
 }
 
@@ -262,7 +262,7 @@ const rgbColors = [
         transform: translateX(-50%);
         left: 6px;
         bottom: 13px;
-        font-size: 12px;
+        font-size: var(--font-size-12);
         width: max-content;
         color: var(--text-primary);
         box-shadow:

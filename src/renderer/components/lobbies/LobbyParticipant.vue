@@ -132,7 +132,7 @@ async function makeBoss() {
     width: 20px;
 }
 .ready {
-    font-size: 12px;
+    font-size: var(--font-size-12);
     color: var(--accent-danger-text);
     text-shadow: none;
     &.isReady {

@@ -43,7 +43,7 @@ async function cancelInvite() {
 <style lang="scss" scoped>
 .party-invitee {
     padding: var(--space-8);
-    font-size: 24px;
+    font-size: var(--font-size-24);
     outline: solid 1px var(--text-primary);
 }
 </style>

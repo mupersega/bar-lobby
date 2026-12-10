@@ -189,7 +189,7 @@ function isBoss(member: Member): boolean {
     }
 }
 .title {
-    font-size: 20px;
+    font-size: var(--font-size-20);
 }
 .member-count {
     display: inline-block;

@@ -244,7 +244,7 @@ const showPartyPopout = computed(() => {
     position: absolute;
     left: 3px;
     bottom: 1px;
-    font-size: 12px;
+    font-size: var(--font-size-12);
     color: var(--text-disabled);
 }
 

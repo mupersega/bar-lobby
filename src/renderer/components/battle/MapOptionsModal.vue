@@ -322,7 +322,7 @@ function close() {
     span {
         min-width: 50px;
         opacity: 0.7;
-        font-size: 2rem;
+        font-size: var(--font-size-32);
     }
 }
 

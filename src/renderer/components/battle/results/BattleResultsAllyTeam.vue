@@ -74,7 +74,7 @@ function toggle() {
     align-items: center;
     gap: var(--space-8);
     padding: var(--space-4) var(--space-8);
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
     background: var(--surface-1);
     border: 1px solid transparent;
     border-bottom-color: var(--line-subtle);
@@ -98,7 +98,7 @@ function toggle() {
 }
 .winner-label {
     text-transform: uppercase;
-    font-size: 14px;
+    font-size: var(--font-size-14);
 }
 .count {
     margin-left: auto;

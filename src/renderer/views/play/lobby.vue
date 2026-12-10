@@ -273,7 +273,7 @@ function onGameSelected(gameVersion: string) {
     min-height: 0;
 }
 .title {
-    font-size: 28px;
+    font-size: var(--font-size-30);
     line-height: 1.2em;
     white-space: nowrap;
     text-overflow: ellipsis;

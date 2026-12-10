@@ -32,7 +32,7 @@
     text-shadow: 1px 1px 0 var(--shadow-3);
     color: var(--text-primary);
     font-family: var(--font-body);
-    font-size: 16px;
+    font-size: var(--font-size-16);
 }
 html {
     height: 100%;

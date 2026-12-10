@@ -63,7 +63,7 @@ onBeforeUnmount(onHide);
 .p-submenu-list {
     border: 1px solid var(--line-strong);
     box-shadow: 3px 3px 10px var(--shadow-3);
-    font-weight: 500;
+    font-weight: var(--font-weight-medium);
 }
 .p-submenu-list {
     margin-top: -1px !important;
@@ -80,6 +80,6 @@ onBeforeUnmount(onHide);
 .p-menuitem-link {
     display: flex;
     gap: var(--space-4);
-    font-size: 16px;
+    font-size: var(--font-size-16);
 }
 </style>

@@ -499,9 +499,9 @@ async function uploadLogsCommand(event) {
 .section-header {
     grid-column: 1 / -1;
     margin-top: var(--space-8);
-    font-size: 11px;
+    font-size: var(--font-size-11);
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: var(--letter-spacing-wide);
     opacity: 0.5;
     border-bottom: 1px solid var(--line-strong);
     padding-bottom: var(--space-4);
@@ -536,7 +536,7 @@ async function uploadLogsCommand(event) {
 
 .path-error {
     color: var(--accent-danger-text);
-    font-size: 11px;
+    font-size: var(--font-size-11);
 }
 
 .radio-option {
@@ -569,12 +569,12 @@ async function uploadLogsCommand(event) {
     }
 
     span {
-        font-size: 12px;
+        font-size: var(--font-size-12);
     }
 
     small {
         opacity: 0.5;
-        font-size: 10px;
+        font-size: var(--font-size-11);
     }
 }
 
@@ -585,7 +585,7 @@ async function uploadLogsCommand(event) {
 
     small {
         opacity: 0.7;
-        font-size: 11px;
+        font-size: var(--font-size-11);
     }
 }
 

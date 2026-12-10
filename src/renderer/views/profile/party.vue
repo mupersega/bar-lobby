@@ -407,7 +407,7 @@ function getTeamSize(queue: string) {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    font-size: 2rem;
+    font-size: var(--font-size-32);
     text-align: center;
     margin-top: var(--space-20);
     transition: all 0.3s ease;
@@ -415,9 +415,9 @@ function getTeamSize(queue: string) {
     span {
         height: 100px;
         width: 484px;
-        font-size: 2rem;
+        font-size: var(--font-size-32);
         text-transform: uppercase;
-        font-weight: bold;
+        font-weight: var(--font-weight-bold);
         align-content: center;
         filter: drop-shadow(3px 3px 5px var(--shadow-4));
     }
@@ -447,8 +447,8 @@ function getTeamSize(queue: string) {
 }
 .info {
     position: absolute;
-    font-size: 24px;
-    font-weight: 600;
+    font-size: var(--font-size-24);
+    font-weight: var(--font-weight-semibold);
     padding: var(--space-2) var(--space-4);
     transition: 0.2s opacity;
     opacity: 0.6;
@@ -482,8 +482,8 @@ function getTeamSize(queue: string) {
     width: 500px;
     text-transform: uppercase;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 2rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
     padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
@@ -532,8 +532,8 @@ function getTeamSize(queue: string) {
     width: 200px;
     text-transform: uppercase;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 1.5rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-24);
     padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     // background: linear-gradient(90deg, #c52222, #a31616);
@@ -583,7 +583,7 @@ function getTeamSize(queue: string) {
     margin-left: var(--space-8);
 }
 .tab-header {
-    font-size: 1.2rem;
+    font-size: var(--font-size-20);
     display: flex;
     flex-direction: row;
     align-items: center;

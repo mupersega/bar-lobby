@@ -146,7 +146,7 @@ const noPreview = computed(() => !map.value?.imagesBlob?.preview);
         transform: translateX(-50%);
         left: 6px;
         bottom: 13px;
-        font-size: 12px;
+        font-size: var(--font-size-12);
         width: max-content;
         .left &,
         .right & {

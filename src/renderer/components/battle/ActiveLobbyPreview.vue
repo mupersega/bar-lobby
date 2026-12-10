@@ -284,7 +284,7 @@ function openLobby() {
     filter: brightness(0.3);
 }
 .map-name {
-    font-size: 16px;
+    font-size: var(--font-size-16);
     text-align: center;
     opacity: 0.8;
     overflow: hidden;
@@ -297,8 +297,8 @@ function openLobby() {
     flex-grow: 1;
 }
 .full-title {
-    font-size: 21px;
-    font-weight: 600;
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-semibold);
     overflow-wrap: anywhere;
 }
 .info-groups {
@@ -312,7 +312,7 @@ function openLobby() {
     min-width: 0;
 }
 .info-line {
-    font-size: 17px;
+    font-size: var(--font-size-16);
     opacity: 0.9;
 }
 .vote-time-left {
@@ -320,7 +320,7 @@ function openLobby() {
 }
 // Flashes in step with the summary's vote icon, so the prompt reads as the explanation for it.
 .vote-prompt {
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
 }
 
 .summary {
@@ -328,8 +328,8 @@ function openLobby() {
     align-items: center;
     height: 40px;
     padding: 0 var(--space-12);
-    font-size: 18px;
-    font-weight: 600;
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-semibold);
     background: linear-gradient(var(--scrim-5), var(--scrim-6));
     transition:
         box-shadow 0.2s,
@@ -359,8 +359,8 @@ function openLobby() {
 // The lobby name gets priority; the map name gives up space first.
 .summary-map-name {
     flex-shrink: 3;
-    font-size: 15px;
-    font-weight: 500;
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-medium);
     opacity: 0.6;
 }
 .line-icon {

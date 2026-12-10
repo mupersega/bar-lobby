@@ -58,8 +58,8 @@ async function onClick() {
         min-height: unset;
         align-self: center;
         border-radius: 2px;
-        font-size: 14px;
-        font-weight: 300;
+        font-size: var(--font-size-14);
+        font-weight: var(--font-weight-light);
     }
 }
 .p-button {

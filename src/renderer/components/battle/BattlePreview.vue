@@ -76,7 +76,7 @@ const isFFA = computed(() => {
     display: flex;
     flex-direction: row;
     gap: var(--space-8);
-    font-weight: 500;
+    font-weight: var(--font-weight-medium);
     margin-bottom: var(--space-2);
 }
 .contenders {

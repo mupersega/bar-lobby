@@ -119,7 +119,7 @@ const imageUrl = computed(() =>
     top: 6px;
     left: 6px;
     z-index: 6;
-    font-size: 22px;
+    font-size: var(--font-size-24);
     padding: var(--space-2);
     background: var(--scrim-3);
 }
@@ -127,7 +127,7 @@ const imageUrl = computed(() =>
     border-color: var(--text-primary);
 }
 .map.compact .name {
-    font-size: 16px;
+    font-size: var(--font-size-16);
     padding: var(--space-4);
 }
 .favorite {
@@ -137,7 +137,7 @@ const imageUrl = computed(() =>
     transition: 0.2s opacity;
     background: var(--scrim-1);
     border: 1px solid var(--shadow-1);
-    font-size: 25px;
+    font-size: var(--font-size-24);
     padding: var(--space-2);
 }
 .name {
@@ -150,8 +150,8 @@ const imageUrl = computed(() =>
     text-align: center;
     word-break: break-word;
     padding: var(--space-8);
-    font-size: 38px;
-    font-weight: 600;
+    font-size: var(--font-size-36);
+    font-weight: var(--font-weight-semibold);
     text-shadow: 2px 2px 0px var(--shadow-3);
     transition: 0.2s opacity;
 }
@@ -159,8 +159,8 @@ const imageUrl = computed(() =>
     position: absolute;
     border: 1px solid var(--shadow-1);
     background: var(--scrim-1);
-    font-size: 16px;
-    font-weight: 600;
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-semibold);
     padding: var(--space-2) var(--space-4);
     transition: 0.2s opacity;
 

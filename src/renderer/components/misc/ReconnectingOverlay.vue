@@ -70,7 +70,7 @@ async function playOffline() {
 }
 
 .text {
-    font-size: 18px;
+    font-size: var(--font-size-18);
 }
 
 // Loader sizes itself with padding because its spinner is absolutely positioned

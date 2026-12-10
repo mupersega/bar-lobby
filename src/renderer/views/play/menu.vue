@@ -163,8 +163,8 @@ const openTournaments = () => {
         padding: 0; // Override Panel's default padding
 
         h2 {
-            font-size: 1.8rem;
-            font-weight: 600;
+            font-size: var(--font-size-30);
+            font-weight: var(--font-weight-semibold);
             margin: 0 0 0 0;
             color: var(--text-primary);
             font-family: var(--font-display);
@@ -174,11 +174,11 @@ const openTournaments = () => {
         }
 
         p {
-            font-size: 1rem;
+            font-size: var(--font-size-16);
             margin: 0;
             opacity: 0.8;
-            line-height: 1.4;
-            font-weight: 300;
+            line-height: var(--line-height-normal);
+            font-weight: var(--font-weight-light);
         }
     }
 
@@ -190,8 +190,8 @@ const openTournaments = () => {
         color: var(--text-primary);
         padding: var(--space-4) var(--space-12);
         border-radius: 15px;
-        font-size: 0.75rem;
-        font-weight: 600;
+        font-size: var(--font-size-12);
+        font-weight: var(--font-weight-semibold);
         text-transform: uppercase;
         letter-spacing: 0.5px;
         z-index: 2;
@@ -257,7 +257,7 @@ const openTournaments = () => {
     }
 
     .game-mode-card .card-content h2 {
-        font-size: 1.6rem;
+        font-size: var(--font-size-24);
     }
 }
 
@@ -280,11 +280,11 @@ const openTournaments = () => {
         min-height: 150px;
 
         .card-content h2 {
-            font-size: 1.4rem;
+            font-size: var(--font-size-24);
         }
 
         .card-content p {
-            font-size: 0.9rem;
+            font-size: var(--font-size-14);
         }
 
         :deep(.panel .content) {

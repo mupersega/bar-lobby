@@ -55,7 +55,7 @@ function onBack() {
     color: var(--text-muted);
     display: flex;
     align-items: center;
-    font-size: 16px;
+    font-size: var(--font-size-16);
     &:hover,
     &.active {
         color: var(--text-primary);

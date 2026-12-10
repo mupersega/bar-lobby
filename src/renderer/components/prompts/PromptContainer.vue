@@ -83,7 +83,7 @@ export default {
     padding: var(--space-4) var(--space-8);
     flex-grow: 1;
     text-transform: capitalize;
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
 }
 .close {
     display: flex;

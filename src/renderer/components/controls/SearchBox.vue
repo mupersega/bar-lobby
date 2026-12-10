@@ -138,7 +138,7 @@ $active-color: var(--text-primary);
         display: block;
         width: 100%;
         padding: var(--space-4) var(--space-20) var(--space-4) var(--space-40);
-        font-size: 20px;
+        font-size: var(--font-size-20);
         color: $input-color;
         background-color: $input-background;
         border: 1px solid var(--line-strong);

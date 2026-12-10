@@ -57,16 +57,16 @@ async function selectGameMode(gameMode: GameModeID) {
     background-position: center;
     background-repeat: no-repeat;
     color: var(--text-primary);
-    font-size: 2rem;
+    font-size: var(--font-size-32);
     text-align: center;
     transition: all 0.3s ease;
     filter: brightness(0.7);
     transform: skewX(-5deg);
     padding-top: var(--space-32);
     span {
-        font-size: 2rem;
+        font-size: var(--font-size-32);
         text-transform: uppercase;
-        font-weight: bold;
+        font-weight: var(--font-weight-bold);
         filter: drop-shadow(3px 3px 5px var(--shadow-4));
     }
     &.classic {
@@ -102,8 +102,8 @@ async function selectGameMode(gameMode: GameModeID) {
     align-self: center;
     text-transform: uppercase;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 2rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
     padding: var(--space-20) calc(50% - 122px);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));

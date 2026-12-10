@@ -333,7 +333,7 @@ function resetResize() {
     justify-content: center;
     align-items: center;
     color: var(--text-primary);
-    font-size: 1.5rem;
+    font-size: var(--font-size-24);
     position: relative;
 
     cursor:

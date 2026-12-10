@@ -110,7 +110,7 @@ function onOptionsChanged(options: Record<string, boolean | string | number>) {
 }
 .overriden-section {
     color: var(--text-muted);
-    font-weight: bold;
+    font-weight: var(--font-weight-bold);
     padding: var(--space-4);
 }
 .overriden-game-option {

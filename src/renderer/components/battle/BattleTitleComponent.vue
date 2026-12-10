@@ -48,8 +48,8 @@ function handleEnter() {
 }
 .title-textbox {
     width: 100%;
-    font-size: 36px;
-    font-weight: bold;
+    font-size: var(--font-size-36);
+    font-weight: var(--font-weight-bold);
     text-transform: uppercase;
     filter: drop-shadow(0 0 5px var(--shadow-4));
     max-height: unset;

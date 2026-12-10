@@ -85,7 +85,7 @@ watch(
         display: flex;
         justify-content: center;
         align-items: center;
-        font-size: 14px;
+        font-size: var(--font-size-14);
     }
 }
 </style>

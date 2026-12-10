@@ -93,7 +93,7 @@ async function uploadLogsCommand() {
     background: color-mix(in srgb, var(--accent-danger) 70%, transparent) !important;
 }
 .error {
-    font-size: 16px;
+    font-size: var(--font-size-16);
     white-space: pre-line;
     border: 1px solid var(--line-strong);
     padding: var(--space-8);
@@ -111,6 +111,6 @@ async function uploadLogsCommand() {
     padding: var(--space-4) var(--space-8);
     flex-grow: 1;
     text-transform: capitalize;
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
 }
 </style>

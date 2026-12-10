@@ -148,9 +148,9 @@ function updateKeyboardSelectionIndex(newSelectionIndex: null | number) {
     display: inline-block;
 }
 .suggestion {
-    font-size: 15px;
+    font-size: var(--font-size-16);
 }
 .description {
-    font-size: 12px;
+    font-size: var(--font-size-12);
 }
 </style>

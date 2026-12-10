@@ -215,7 +215,7 @@ const position = computed(() => {
     filter: brightness(0.3);
 }
 .map-name {
-    font-size: 16px;
+    font-size: var(--font-size-16);
     text-align: center;
     opacity: 0.8;
     overflow: hidden;
@@ -228,17 +228,17 @@ const position = computed(() => {
     flex-grow: 1;
 }
 .full-title {
-    font-size: 21px;
-    font-weight: 600;
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-semibold);
     overflow-wrap: anywhere;
 }
 .info-line {
-    font-size: 17px;
+    font-size: var(--font-size-16);
     opacity: 0.9;
 }
 .membership {
     color: var(--accent-primary);
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
     opacity: 1;
 }
 .line-icon {
@@ -249,7 +249,7 @@ const position = computed(() => {
 }
 .tags {
     flex-wrap: wrap;
-    font-size: 14px;
+    font-size: var(--font-size-14);
 }
 .tag {
     padding: 0 var(--space-4);
@@ -257,7 +257,7 @@ const position = computed(() => {
     background: var(--surface-3);
 }
 .versions {
-    font-size: 14px;
+    font-size: var(--font-size-14);
     opacity: 0.6;
     overflow-wrap: anywhere;
 }

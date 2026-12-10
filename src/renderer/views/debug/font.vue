@@ -19,10 +19,10 @@ SPDX-License-Identifier: MIT
 <style lang="scss" scoped>
 .a {
     font-family: var(--font-display);
-    font-size: 18px;
+    font-size: var(--font-size-18);
 }
 .b {
     font-family: var(--font-display);
-    font-size: 16px;
+    font-size: var(--font-size-16);
 }
 </style>

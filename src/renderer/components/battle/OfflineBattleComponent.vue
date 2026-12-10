@@ -181,8 +181,8 @@ function onMapSelected(map: MapData) {
 }
 
 .title {
-    font-size: 30px;
-    line-height: 1.2;
+    font-size: var(--font-size-30);
+    line-height: var(--line-height-tight);
 }
 .player-list {
     display: flex;
@@ -219,7 +219,7 @@ function onMapSelected(map: MapData) {
 }
 
 .subtitle {
-    font-size: 16px;
+    font-size: var(--font-size-16);
 }
 
 .checkbox {

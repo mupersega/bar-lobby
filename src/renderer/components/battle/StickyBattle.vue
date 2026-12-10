@@ -107,15 +107,15 @@ import BattleLobbyDrawer from "@renderer/components/battle/BattleLobbyDrawer.vue
 }
 
 .title {
-    font-size: 27px;
+    font-size: var(--font-size-30);
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
 .label {
-    font-size: 12px;
-    font-weight: 500;
+    font-size: var(--font-size-12);
+    font-weight: var(--font-weight-medium);
     text-transform: uppercase;
     opacity: 0.7;
 }

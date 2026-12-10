@@ -104,9 +104,9 @@ onMounted(() => engineSettingsLogic.load());
 
 <style lang="scss" scoped>
 .group-header {
-    font-size: 11px;
+    font-size: var(--font-size-11);
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: var(--letter-spacing-wide);
     opacity: 0.5;
     border-bottom: 1px solid var(--line-strong);
     padding-bottom: var(--space-4);
@@ -119,6 +119,6 @@ onMounted(() => engineSettingsLogic.load());
 
 .error {
     color: var(--accent-danger-text);
-    font-size: 11px;
+    font-size: var(--font-size-11);
 }
 </style>

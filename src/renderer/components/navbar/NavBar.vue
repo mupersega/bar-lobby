@@ -259,8 +259,8 @@ function onLogoClick() {
 .primary,
 .logo {
     .button {
-        font-size: 25px;
-        font-weight: 600;
+        font-size: var(--font-size-24);
+        font-weight: var(--font-weight-semibold);
         background: radial-gradient(transparent, var(--surface-1));
         color: var(--text-secondary);
         box-shadow:
@@ -269,7 +269,7 @@ function onLogoClick() {
         border: none;
         flex-grow: 0;
         height: 100%;
-        font-weight: 600;
+        font-weight: var(--font-weight-semibold);
         text-transform: uppercase;
         max-height: unset;
         :deep(.p-button) {
@@ -336,7 +336,7 @@ function onLogoClick() {
     border-top: 1px solid var(--line-strong);
     display: flex;
     height: 36px;
-    font-size: 18px;
+    font-size: var(--font-size-18);
     .button {
         background: none;
         border: none;

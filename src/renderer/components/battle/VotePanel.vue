@@ -260,11 +260,11 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     margin-bottom: var(--space-4);
 }
 .title {
-    font-size: 20px;
+    font-size: var(--font-size-20);
     filter: drop-shadow(2px 2px 2px var(--shadow-4));
 }
 .action {
-    font-size: 16px;
+    font-size: var(--font-size-16);
 }
 .actions {
     display: flex;
@@ -274,8 +274,8 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     gap: var(--space-8);
 }
 .vote-button {
-    font-size: 20px;
-    font-weight: 600;
+    font-size: var(--font-size-20);
+    font-weight: var(--font-weight-semibold);
     flex-grow: 1;
     &.selected {
         outline: 2px solid var(--text-primary);
@@ -293,7 +293,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 }
 .caller {
     margin-left: auto;
-    font-size: 14px;
+    font-size: var(--font-size-14);
     opacity: 0.5;
 }
 .majority-bar {
@@ -329,7 +329,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 }
 .quorum-text {
     text-align: center;
-    font-size: 14px;
+    font-size: var(--font-size-14);
     opacity: 0.6;
     &.met {
         opacity: 0.9;
@@ -359,7 +359,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     color: var(--text-muted);
 }
 .history-title {
-    font-weight: bold;
+    font-weight: var(--font-weight-bold);
     display: flex;
     flex-direction: row;
     align-items: center;

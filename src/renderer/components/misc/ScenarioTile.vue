@@ -68,9 +68,9 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
     }
 }
 .title {
-    font-size: 24px;
+    font-size: var(--font-size-24);
     text-align: left;
-    font-weight: 500;
+    font-weight: var(--font-weight-medium);
     z-index: 2;
     padding: var(--space-8);
     padding-bottom: var(--space-4);

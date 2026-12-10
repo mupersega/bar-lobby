@@ -56,7 +56,7 @@ const collapsed = ref(true);
     align-items: center;
     gap: var(--space-8);
     padding: var(--space-4) var(--space-8);
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
     cursor: pointer;
     opacity: 0.8;
     background: var(--surface-1);

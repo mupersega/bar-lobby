@@ -180,12 +180,12 @@ async function runAction(action: ServerAction | undefined) {
     // current entry is marked here instead.
     .current {
         background-color: var(--surface-5);
-        font-weight: bold;
+        font-weight: var(--font-weight-bold);
     }
 }
 
 .server-status-dot {
-    font-size: 12px;
+    font-size: var(--font-size-12);
     margin-right: var(--space-4);
 
     &.online {

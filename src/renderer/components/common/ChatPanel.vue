@@ -169,7 +169,7 @@ function sendMessage(messageText: string) {
     padding: var(--space-4) var(--space-8);
     overflow-wrap: normal;
     word-break: normal;
-    font-weight: bold;
+    font-weight: var(--font-weight-bold);
 }
 .reply-container {
     padding: var(--space-8);

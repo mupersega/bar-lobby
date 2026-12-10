@@ -155,7 +155,7 @@ async function commit(committed: Value) {
 .description {
     max-width: 320px;
     opacity: 0.6;
-    font-size: 11px;
+    font-size: var(--font-size-11);
     white-space: pre-line;
 }
 
@@ -180,6 +180,6 @@ async function commit(committed: Value) {
 
 .error {
     color: var(--accent-danger-text);
-    font-size: 11px;
+    font-size: var(--font-size-11);
 }
 </style>

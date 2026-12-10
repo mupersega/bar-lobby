@@ -27,7 +27,7 @@ function onMouseEnter() {
     border-radius: 3px;
     background: var(--scrim-1);
     border: 1px solid var(--line-subtle);
-    font-size: 20px;
+    font-size: var(--font-size-20);
     backdrop-filter: blur(5px);
     filter: drop-shadow(2px 2px 2px var(--shadow-4));
     &.dragging {

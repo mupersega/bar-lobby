@@ -66,7 +66,7 @@ if (props.alert.timeoutMs) {
     gap: var(--space-8);
     align-items: center;
     justify-content: space-between;
-    font-size: 16px;
+    font-size: var(--font-size-16);
     box-shadow: 1px 1px 5px var(--shadow-3);
     height: 30px;
     overflow: hidden;

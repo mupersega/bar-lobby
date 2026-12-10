@@ -226,7 +226,7 @@ function isBoss(member: Member): boolean {
 }
 
 .title {
-    font-size: 20px;
+    font-size: var(--font-size-20);
     filter: drop-shadow(2px 2px 2px var(--shadow-4));
 }
 

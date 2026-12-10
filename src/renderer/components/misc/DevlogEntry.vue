@@ -60,7 +60,7 @@ function openEntry() {
 
 .dev-title {
     font-size: 1.2em;
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
 }
 
 .dev-date {
@@ -82,6 +82,6 @@ function openEntry() {
 .read-more {
     margin-top: var(--space-4);
     color: var(--accent-primary);
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
 }
 </style>

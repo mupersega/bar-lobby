@@ -189,7 +189,7 @@ function getTeamSize(queue: string) {
     width: 100%;
     height: 200px;
     color: var(--text-secondary);
-    font-size: 1.2rem;
+    font-size: var(--font-size-20);
     text-align: center;
 }
 
@@ -207,15 +207,15 @@ function getTeamSize(queue: string) {
     background-position: center;
     background-repeat: no-repeat;
     color: var(--text-primary);
-    font-size: 2rem;
+    font-size: var(--font-size-32);
     text-align: center;
     transition: all 0.3s ease;
     filter: brightness(0.7) saturate(0.1);
     padding-top: var(--space-32);
     span {
-        font-size: 2rem;
+        font-size: var(--font-size-32);
         text-transform: uppercase;
-        font-weight: bold;
+        font-weight: var(--font-weight-bold);
         filter: drop-shadow(3px 3px 5px var(--shadow-4));
     }
     &.classic {
@@ -265,8 +265,8 @@ function getTeamSize(queue: string) {
     width: 500px;
     text-transform: uppercase;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 2rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-32);
     padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
@@ -315,8 +315,8 @@ function getTeamSize(queue: string) {
     width: 200px;
     text-transform: uppercase;
     font-family: var(--font-display);
-    font-weight: bold;
-    font-size: 1.5rem;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-24);
     padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     // background: linear-gradient(90deg, #c52222, #a31616);
@@ -356,8 +356,8 @@ function getTeamSize(queue: string) {
 
 .info {
     position: absolute;
-    font-size: 24px;
-    font-weight: 600;
+    font-size: var(--font-size-24);
+    font-weight: var(--font-weight-semibold);
     padding: var(--space-2) var(--space-4);
     transition: 0.2s opacity;
     opacity: 0.6;
@@ -374,7 +374,7 @@ function getTeamSize(queue: string) {
     }
 }
 .info:hover {
-    font-size: 32px;
+    font-size: var(--font-size-32);
     opacity: 1;
 }
 </style>

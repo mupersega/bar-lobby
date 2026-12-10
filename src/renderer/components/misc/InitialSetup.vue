@@ -570,12 +570,12 @@ async function loadFont(url: string) {
         display: flex;
         align-items: center;
         gap: var(--space-8);
-        font-size: 15px;
+        font-size: var(--font-size-16);
         color: var(--text-secondary);
         margin-top: var(--space-4);
 
         &--text {
-            font-size: 14px;
+            font-size: var(--font-size-14);
         }
     }
 
