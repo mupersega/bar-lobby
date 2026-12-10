@@ -35,9 +35,11 @@ import { navigationService } from "@main/services/navigation.service";
 import { pathsService } from "./services/paths.service";
 import { singleplayerService } from "@main/services/singleplayer.service";
 import { engineSettingsService } from "@main/services/engine-settings.service";
+import { steamService } from "@main/services/steam.service";
 import { configService } from "./services/config.service";
 import { EDITION_FEATURES } from "@main/config/edition";
 import { reconcileCustomServers } from "@shared/lobby-server";
+import { getBrandingPath } from "@main/config/branding";
 
 // Enable happy eyeballs for IPv6/IPv4 dual stack.
 netFromNode.setDefaultAutoSelectFamily(true);
@@ -70,6 +72,8 @@ protocol.registerSchemesAsPrivileged([
         scheme: "bar",
         privileges: {
             bypassCSP: true,
+            // Lets <video> and <audio> stream and seek in the branding pack's intros.
+            stream: true,
         },
     },
 ]);
@@ -81,7 +85,7 @@ function registerBarFileProtocol() {
             const filePath = decodedUrl.slice("bar://".length);
             // Security Check: Ensure the file is within the content folder
             const resolvedFilePath = path.resolve(filePath);
-            const whitelistedPaths = [SCENARIO_IMAGE_PATH, ...getContentRoots().map((root) => root.path)];
+            const whitelistedPaths = [SCENARIO_IMAGE_PATH, getBrandingPath(), ...getContentRoots().map((root) => root.path)];
             if (!whitelistedPaths.some((p) => resolvedFilePath.startsWith(p + path.sep))) {
                 log.error(`Attempt to access file outside whitelisted paths: ${resolvedFilePath}`);
                 return new Response();
@@ -96,6 +100,7 @@ function registerBarFileProtocol() {
 
 app.setName(APP_NAME);
 app.on("window-all-closed", () => app.quit());
+app.on("will-quit", () => steamService.shutdown());
 
 // Security
 app.enableSandbox();
@@ -189,6 +194,7 @@ app.whenReady().then(async () => {
     }
     // After content, which lists the installed engines. Not awaited: launches and the settings view wait for it.
     void engineConfig.init();
+    steamService.init();
     await Promise.all([authService.init(), replaysService.init(), autoUpdaterService.init()]);
 
     const mainWindow = createWindow();
@@ -213,4 +219,5 @@ app.whenReady().then(async () => {
     pathsService.registerIpcHandlers(webContents);
     singleplayerService.registerIpcHandlers(webContents);
     engineSettingsService.registerIpcHandlers(webContents);
+    steamService.registerIpcHandlers();
 });
