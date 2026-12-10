@@ -24,7 +24,7 @@ function onMouseEnter() {
     align-items: center;
     gap: var(--space-4);
     padding: var(--space-2) var(--space-8);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     background: var(--scrim-1);
     border: 1px solid var(--line-subtle);
     font-size: var(--font-size-20);

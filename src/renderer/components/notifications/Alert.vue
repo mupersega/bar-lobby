@@ -59,7 +59,7 @@ if (props.alert.timeoutMs) {
 .alert {
     display: flex;
     align-self: center;
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     pointer-events: auto;
     text-align: center;
     flex-direction: row;

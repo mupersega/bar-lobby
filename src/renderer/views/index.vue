@@ -148,7 +148,7 @@ function playOffline() {
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
-    border-radius: 2px;
+    border-radius: var(--radius-sm);
     box-shadow: 0 0 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
     text-align: center;
     cursor: pointer;
@@ -171,7 +171,7 @@ function playOffline() {
     height: 200%;
     background: var(--surface-4);
     transform: translate(-50%, -50%) scale(0);
-    border-radius: 50%;
+    border-radius: var(--radius-round);
     transition: transform 0.4s ease;
 }
 

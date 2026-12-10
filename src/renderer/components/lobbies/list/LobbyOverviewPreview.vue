@@ -253,7 +253,7 @@ const position = computed(() => {
 }
 .tag {
     padding: 0 var(--space-4);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     background: var(--surface-3);
 }
 .versions {

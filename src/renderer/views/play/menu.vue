@@ -189,7 +189,7 @@ const openTournaments = () => {
         background: var(--state-limited);
         color: var(--text-primary);
         padding: var(--space-4) var(--space-12);
-        border-radius: 15px;
+        border-radius: var(--radius-lg);
         font-size: var(--font-size-12);
         font-weight: var(--font-weight-semibold);
         text-transform: uppercase;

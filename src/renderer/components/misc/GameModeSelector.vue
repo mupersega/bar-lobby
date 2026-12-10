@@ -108,7 +108,7 @@ async function selectGameMode(gameMode: GameModeID) {
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
-    border-radius: 2px;
+    border-radius: var(--radius-sm);
     box-shadow: 0 8px 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
     text-align: center;
     cursor: pointer;

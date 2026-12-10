@@ -120,7 +120,7 @@ function onInput(input: number | number[]) {
         left: 0;
         top: 0;
         background: var(--bg);
-        border-radius: 5px;
+        border-radius: var(--radius-md);
         overflow: hidden;
     }
     &.p-slider-horizontal {
@@ -128,14 +128,14 @@ function onInput(input: number | number[]) {
     }
     .p-slider-range {
         background: var(--surface-inverse);
-        border-radius: 5px;
+        border-radius: var(--radius-md);
     }
     .p-slider-handle {
         top: 50%;
         height: 15px;
         width: 15px;
         background: var(--surface-inverse);
-        border-radius: 50%;
+        border-radius: var(--radius-round);
         transform: translateX(-50%) translateY(-50%);
         transition:
             background-color 0.2s,

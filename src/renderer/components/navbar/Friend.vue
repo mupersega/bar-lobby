@@ -231,7 +231,7 @@ async function removeFriend() {
     gap: var(--space-8);
     background: var(--scrim-2);
     padding: var(--space-4) var(--space-8);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     border: 1px solid var(--line-subtle);
 }
 

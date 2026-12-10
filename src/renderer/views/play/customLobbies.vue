@@ -395,7 +395,7 @@ onActivated(() => {
 .badge {
     margin-left: var(--space-4);
     padding: 0 var(--space-4);
-    border-radius: 8px;
+    border-radius: var(--radius-md);
     font-size: var(--font-size-13);
     background: var(--surface-5);
 }

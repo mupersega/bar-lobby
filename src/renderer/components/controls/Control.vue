@@ -51,7 +51,7 @@ function onMouseEnter() {
     }
     .label {
         padding: var(--space-4) var(--space-8);
-        border-radius: 0px;
+        border-radius: 0;
         border-right: 1px solid var(--line-subtle);
         align-self: stretch;
         align-items: center;

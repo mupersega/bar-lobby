@@ -57,7 +57,7 @@ async function onClick() {
     &.slim {
         min-height: unset;
         align-self: center;
-        border-radius: 2px;
+        border-radius: var(--radius-sm);
         font-size: var(--font-size-14);
         font-weight: var(--font-weight-light);
     }

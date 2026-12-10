@@ -343,7 +343,7 @@ function resetResize() {
 
 .box-tooltip-side,
 .box-tooltip-corner {
-    border-radius: 100%;
+    border-radius: var(--radius-round);
     position: absolute;
 }
 

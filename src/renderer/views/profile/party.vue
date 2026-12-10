@@ -488,7 +488,7 @@ function getTeamSize(queue: string) {
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
-    border-radius: 2px;
+    border-radius: var(--radius-sm);
     box-shadow: 0 0 15px color-mix(in srgb, var(--accent-confirm) 40%, transparent);
     text-align: center;
     cursor: pointer;
@@ -519,7 +519,7 @@ function getTeamSize(queue: string) {
     height: 200%;
     background: var(--surface-4);
     transform: translate(-50%, -50%) scale(0);
-    border-radius: 50%;
+    border-radius: var(--radius-round);
     transition: transform 0.4s ease;
 }
 
@@ -538,7 +538,7 @@ function getTeamSize(queue: string) {
     color: var(--text-primary);
     // background: linear-gradient(90deg, #c52222, #a31616);
     border: none;
-    border-radius: 2px;
+    border-radius: var(--radius-sm);
     // box-shadow: 0 0 15px rgba(197, 34, 34, 0.4);
     text-align: center;
     cursor: pointer;
@@ -562,7 +562,7 @@ function getTeamSize(queue: string) {
     height: 200%;
     background: var(--surface-2);
     transform: translate(-50%, -50%) scale(0);
-    border-radius: 50%;
+    border-radius: var(--radius-round);
     transition: transform 0.4s ease;
 }
 .members-header {
@@ -576,7 +576,7 @@ function getTeamSize(queue: string) {
     // position: absolute;
     width: 10px;
     height: 10px;
-    border-radius: 100%;
+    border-radius: var(--radius-round);
     // right: 17px;
     // bottom: 17px;
     background: var(--accent-danger);

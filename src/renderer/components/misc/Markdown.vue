@@ -50,7 +50,7 @@ const processedText = computedAsync(async () => {
     }
 
     :deep(code) {
-        border-radius: 5px;
+        border-radius: var(--radius-md);
         border: 1px solid var(--text-primary);
         padding: 1px;
         background-color: var(--bg-2);

@@ -73,7 +73,7 @@ withDefaults(
         background: transparent;
         border-style: solid;
         border-width: 2px;
-        border-radius: 100%;
+        border-radius: var(--radius-round);
         animation: ball-clip-rotate-multiple-rotate 1s ease-in-out infinite;
         &:first-child {
             position: absolute;

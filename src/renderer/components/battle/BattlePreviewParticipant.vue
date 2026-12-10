@@ -72,7 +72,7 @@ const color = computed(() => {
     align-items: center;
     gap: var(--space-4);
     padding: var(--space-2) var(--space-4);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     background: var(--scrim-2);
     font-size: var(--font-size-14);
     border: 1px solid var(--line-subtle);

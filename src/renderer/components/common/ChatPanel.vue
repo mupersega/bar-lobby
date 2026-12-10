@@ -157,7 +157,7 @@ function sendMessage(messageText: string) {
     flex-direction: row;
     background: var(--surface-2);
     border: 1px solid var(--line-subtle);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     align-self: flex-start;
     &.fromMe {
         align-self: flex-end;

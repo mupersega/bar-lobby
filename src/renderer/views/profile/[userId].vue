@@ -113,7 +113,7 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
 .avatar {
     width: 184px;
     height: 184px;
-    border-radius: 1%;
+    border-radius: var(--radius-sm);
     margin-right: var(--space-20);
     border: 1px solid var(--line-emphasis);
     backdrop-filter: blur(2px);
@@ -148,7 +148,7 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
     padding: var(--space-4) var(--space-8);
     background: var(--scrim-2);
     border: 1px solid var(--line-subtle);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     cursor: pointer;
     &:hover {
         background: var(--surface-2);

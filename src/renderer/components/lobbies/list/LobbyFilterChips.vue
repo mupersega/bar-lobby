@@ -67,7 +67,7 @@ const chips = computed(() =>
     // A whole number of pixels tall, so the list below doesn't land between pixels while chips show.
     line-height: 20px;
     border: 1px solid var(--line-strong);
-    border-radius: 999px;
+    border-radius: var(--radius-pill);
     background: var(--surface-1);
     &.warning {
         opacity: 0.65;

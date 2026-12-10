@@ -376,7 +376,7 @@ function onLogoClick() {
     position: absolute;
     width: 10px;
     height: 10px;
-    border-radius: 100%;
+    border-radius: var(--radius-round);
     right: 17px;
     bottom: 17px;
     background: var(--accent-danger);

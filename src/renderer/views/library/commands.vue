@@ -128,7 +128,7 @@ onMounted(() => {
     font-size: var(--font-size-13);
     font-weight: var(--font-weight-bold);
     padding: var(--space-8);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     margin-right: var(--space-8);
     min-width: 162px;
     border: 1px solid var(--line-subtle);

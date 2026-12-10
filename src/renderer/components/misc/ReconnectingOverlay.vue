@@ -56,7 +56,7 @@ async function playOffline() {
     align-items: center;
     gap: var(--space-16);
     padding: var(--space-32) var(--space-40);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     background: var(--scrim-6);
     border: 1px solid var(--line-strong);
     box-shadow: 0 4px 16px var(--shadow-3);

@@ -544,7 +544,7 @@ async function uploadLogsCommand(event) {
     align-items: flex-start;
     gap: var(--space-8);
     padding: var(--space-4) var(--space-8);
-    border-radius: 4px;
+    border-radius: var(--radius-sm);
     border: 1px solid var(--line-subtle);
     cursor: pointer;
     transition: border-color 0.15s;
@@ -592,14 +592,14 @@ async function uploadLogsCommand(event) {
 .progress-bar {
     height: 6px;
     background: var(--surface-3);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     overflow: hidden;
 }
 
 .progress-fill {
     height: 100%;
     background: color-mix(in srgb, var(--accent-confirm) 80%, transparent);
-    border-radius: 3px;
+    border-radius: var(--radius-sm);
     transition: width 0.2s ease;
 }
 </style>

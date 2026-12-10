@@ -135,7 +135,7 @@ const noPreview = computed(() => !map.value?.imagesBlob?.preview);
     position: absolute;
     width: 14px;
     height: 14px;
-    border-radius: 14px;
+    border-radius: var(--radius-lg);
     border: 1px solid var(--shadow-3);
     box-shadow: 1px 1px var(--shadow-3);
     transform: translateX(-6px) translateY(-6px);
