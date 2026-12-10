@@ -42,7 +42,7 @@ const processedText = computedAsync(async () => {
 .text {
     width: 100%;
     word-break: break-word;
-    padding: 4px 8px;
+    padding: var(--space-4) var(--space-8);
     user-select: text;
     .system & {
         color: var(--accent-info);

@@ -43,15 +43,15 @@ function onBack() {
     display: flex;
     flex-direction: row;
     align-items: center;
-    padding-right: 10px;
-    padding-bottom: 3px;
+    padding-right: var(--space-8);
+    padding-bottom: var(--space-2);
     transition: 0.4s opacity;
     &.hidden {
         opacity: 0;
     }
 }
 .item {
-    padding: 5px 10px;
+    padding: var(--space-4) var(--space-8);
     color: var(--text-muted);
     display: flex;
     align-items: center;
@@ -62,7 +62,7 @@ function onBack() {
     }
 }
 .back {
-    padding: 5px 5px;
+    padding: var(--space-4) var(--space-4);
 }
 .separator {
     color: var(--text-muted);

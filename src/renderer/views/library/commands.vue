@@ -119,7 +119,7 @@ onMounted(() => {
 .command {
     display: flex;
     align-items: center;
-    margin-bottom: 5px;
+    margin-bottom: var(--space-4);
 }
 
 .cmd {
@@ -127,16 +127,16 @@ onMounted(() => {
     color: var(--text-primary);
     font-size: 13px;
     font-weight: bold;
-    padding: 10px;
+    padding: var(--space-8);
     border-radius: 3px;
-    margin-right: 10px;
+    margin-right: var(--space-8);
     min-width: 162px;
     border: 1px solid var(--line-subtle);
 }
 
 .cmdDescription {
     flex-grow: 1;
-    margin-left: 5px;
+    margin-left: var(--space-4);
     font-size: 13px;
     color: var(--text-primary);
 }

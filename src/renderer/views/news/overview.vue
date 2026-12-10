@@ -55,11 +55,11 @@ const { t } = useTypedI18n();
     align-self: center;
     width: 100%;
     height: 100%;
-    padding: 20px 60px;
+    padding: var(--space-20) 60px;
 }
 
 .logo {
-    margin-top: 30px;
+    margin-top: var(--space-32);
     filter: drop-shadow(3px 3px 5px var(--shadow-4));
     align-self: center;
     width: 500px;
@@ -68,11 +68,11 @@ const { t } = useTypedI18n();
 .new-lobby-alpha {
     filter: drop-shadow(3px 3px 5px var(--shadow-4));
     font-size: 32px;
-    margin-top: 30px;
+    margin-top: var(--space-32);
     align-self: center;
     border-bottom: 1px solid var(--line-strong);
-    padding-bottom: 10px;
-    margin-bottom: 10px;
+    padding-bottom: var(--space-8);
+    margin-bottom: var(--space-8);
 }
 
 .new-lobby-subtext {
@@ -87,7 +87,7 @@ const { t } = useTypedI18n();
 .button-container {
     display: flex;
     justify-content: center;
-    margin-top: 40px;
+    margin-top: var(--space-40);
     flex-grow: 1;
 }
 
@@ -98,7 +98,7 @@ const { t } = useTypedI18n();
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 2rem;
-    padding: 20px 40px;
+    padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
@@ -135,7 +135,7 @@ const { t } = useTypedI18n();
 
 .columns {
     display: flex;
-    gap: 16px;
+    gap: var(--space-16);
     height: 100%;
 }
 

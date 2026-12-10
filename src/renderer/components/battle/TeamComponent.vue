@@ -143,7 +143,7 @@ function onDrop(event: DragEvent, teamId: string) {
     border: 1px inset var(--line-subtle);
     background: var(--scrim-3);
     min-height: 100px;
-    padding: 10px;
+    padding: var(--space-8);
     position: relative;
     display: flex;
     flex-direction: column;
@@ -178,7 +178,7 @@ function onDrop(event: DragEvent, teamId: string) {
 }
 
 .group-header {
-    margin-bottom: 4px;
+    margin-bottom: var(--space-4);
 }
 
 .participant {
@@ -199,9 +199,9 @@ function onDrop(event: DragEvent, teamId: string) {
 .team-members {
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: var(--space-2);
     flex-wrap: wrap;
-    margin-top: 5px;
+    margin-top: var(--space-4);
 }
 
 .join-button {
@@ -210,7 +210,7 @@ function onDrop(event: DragEvent, teamId: string) {
         border-top: none;
     }
     border-top: 1px solid var(--line-subtle);
-    padding: 8px;
+    padding: var(--space-8);
     width: 100%;
     text-align: center;
     text-transform: uppercase;
@@ -231,8 +231,8 @@ function onDrop(event: DragEvent, teamId: string) {
 
     border: 1px solid color-mix(in srgb, var(--accent-danger) 40%, transparent);
 
-    padding: 8px;
-    margin-bottom: 4px;
+    padding: var(--space-8);
+    margin-bottom: var(--space-4);
 
     text-align: center;
     text-transform: uppercase;

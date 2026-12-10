@@ -145,8 +145,8 @@ toggleDownloads.value = async (open?: boolean) => {
     &__heading {
         display: flex;
         align-items: center;
-        gap: 8px;
-        padding: 12px 15px 4px;
+        gap: var(--space-8);
+        padding: var(--space-12) var(--space-16) var(--space-4);
     }
     &__title {
         flex: 1;
@@ -167,10 +167,10 @@ toggleDownloads.value = async (open?: boolean) => {
         width: 100%;
         display: flex;
         flex-direction: column;
-        padding: 12px 15px;
+        padding: var(--space-12) var(--space-16);
         border: 1px solid var(--line-subtle);
         background: var(--surface-1);
-        gap: 5px;
+        gap: var(--space-4);
     }
     &__type {
         text-transform: uppercase;
@@ -189,7 +189,7 @@ toggleDownloads.value = async (open?: boolean) => {
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 6px;
+        gap: var(--space-4);
         font-size: 13px;
     }
     &__complete {
@@ -205,7 +205,7 @@ toggleDownloads.value = async (open?: boolean) => {
     &__extracting {
         display: flex;
         align-items: center;
-        gap: 6px;
+        gap: var(--space-4);
         font-size: 13px;
         color: var(--text-secondary);
         flex: 1;

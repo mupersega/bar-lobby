@@ -169,8 +169,8 @@ function hasUnseenMessage(messages: Message[]) {
     overflow: unset;
 }
 .reply-container {
-    padding: 10px;
-    padding-right: 20px;
+    padding: var(--space-8);
+    padding-right: var(--space-20);
 }
 .reply {
     width: 100%;
@@ -185,7 +185,7 @@ function hasUnseenMessage(messages: Message[]) {
     background: none;
     border: none;
     opacity: 0.5;
-    padding: 10px;
+    padding: var(--space-8);
     &:hover {
         opacity: 1;
     }

@@ -228,16 +228,16 @@ async function removeFriend() {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    gap: 10px;
+    gap: var(--space-8);
     background: var(--scrim-2);
-    padding: 5px 8px;
+    padding: var(--space-4) var(--space-8);
     border-radius: 3px;
     border: 1px solid var(--line-subtle);
 }
 
 .square {
     :deep(.p-button) {
-        padding: 2px;
+        padding: var(--space-2);
         font-size: 17px;
     }
 }

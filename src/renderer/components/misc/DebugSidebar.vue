@@ -165,11 +165,11 @@ function causeError() {
     border-left: 1px solid var(--line-strong);
     transform: translateX(100%);
     transition: transform 0.1s;
-    padding: 10px;
+    padding: var(--space-8);
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    gap: 10px;
+    gap: var(--space-8);
     &.active {
         transform: translateX(0);
         box-shadow: -5px 0 5px var(--shadow-3);

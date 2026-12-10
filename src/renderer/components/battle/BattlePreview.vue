@@ -70,23 +70,23 @@ const isFFA = computed(() => {
 
 <style lang="scss" scoped>
 .teams {
-    gap: 5px;
+    gap: var(--space-4);
 }
 .team-title {
     display: flex;
     flex-direction: row;
-    gap: 10px;
+    gap: var(--space-8);
     font-weight: 500;
-    margin-bottom: 3px;
+    margin-bottom: var(--space-2);
 }
 .contenders {
     display: flex;
     flex-direction: row;
-    gap: 4px;
+    gap: var(--space-4);
     flex-wrap: wrap;
 }
 .inline-icon {
-    margin-top: 2px;
+    margin-top: var(--space-2);
 }
 .trophy {
     color: var(--accent-primary);

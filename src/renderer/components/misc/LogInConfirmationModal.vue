@@ -81,7 +81,7 @@ function onCancel() {
 <style lang="scss" scoped>
 .container {
     width: 352px;
-    gap: 20px;
+    gap: var(--space-20);
 }
 
 .quick-download-button {
@@ -89,7 +89,7 @@ function onCancel() {
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 1.4rem;
-    padding: 10px 40px;
+    padding: var(--space-8) var(--space-40);
     color: var(--text-primary);
     border: none;
     border-radius: 2px;
@@ -107,7 +107,7 @@ function onCancel() {
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 1.4rem;
-    padding: 10px 40px;
+    padding: var(--space-8) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;

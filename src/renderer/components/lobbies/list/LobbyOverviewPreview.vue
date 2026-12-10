@@ -189,7 +189,7 @@ const position = computed(() => {
 }
 .content {
     position: relative;
-    padding: 10px 12px;
+    padding: var(--space-8) var(--space-12);
 }
 
 .map-column {
@@ -252,7 +252,7 @@ const position = computed(() => {
     font-size: 14px;
 }
 .tag {
-    padding: 0 6px;
+    padding: 0 var(--space-4);
     border-radius: 3px;
     background: var(--surface-3);
 }

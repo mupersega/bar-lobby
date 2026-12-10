@@ -70,7 +70,7 @@ onBeforeUnmount(onHide);
 }
 .p-menuitem-link {
     background: var(--bg);
-    padding: 10px !important;
+    padding: var(--space-8) !important;
     &:hover {
         background: var(--surface-inverse);
         color: var(--text-inverse);
@@ -79,7 +79,7 @@ onBeforeUnmount(onHide);
 }
 .p-menuitem-link {
     display: flex;
-    gap: 5px;
+    gap: var(--space-4);
     font-size: 16px;
 }
 </style>

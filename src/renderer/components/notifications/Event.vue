@@ -60,15 +60,15 @@ if (props.event.timeoutMs) {
 .text {
     text-align: center;
     font-size: 18px;
-    padding: 6px 10px;
-    padding-right: 20px;
+    padding: var(--space-4) var(--space-8);
+    padding-right: var(--space-20);
 }
 .close {
     display: flex;
     position: absolute;
     top: 0;
     right: 0;
-    padding: 5px;
+    padding: var(--space-4);
     color: var(--text-disabled);
     margin-left: auto;
     &:hover {

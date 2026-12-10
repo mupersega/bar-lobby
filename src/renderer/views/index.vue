@@ -118,7 +118,7 @@ function playOffline() {
 .play-offline {
     display: flex;
     align-self: center;
-    margin-top: 20px;
+    margin-top: var(--space-20);
     font-size: 32px;
     opacity: 0.3;
     &:hover {
@@ -129,7 +129,7 @@ function playOffline() {
 .go-back-button {
     display: flex;
     align-self: center;
-    margin-top: 42px;
+    margin-top: var(--space-40);
     font-size: 32px;
     opacity: 0.3;
     &:hover {
@@ -144,7 +144,7 @@ function playOffline() {
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 2rem;
-    padding: 20px 40px;
+    padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
@@ -181,7 +181,7 @@ function playOffline() {
 
 .buttons-container {
     display: flex;
-    gap: 20px;
+    gap: var(--space-20);
     flex-direction: column;
     align-items: center;
 }

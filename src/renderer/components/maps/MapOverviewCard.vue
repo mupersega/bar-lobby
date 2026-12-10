@@ -120,7 +120,7 @@ const imageUrl = computed(() =>
     left: 6px;
     z-index: 6;
     font-size: 22px;
-    padding: 2px;
+    padding: var(--space-2);
     background: var(--scrim-3);
 }
 .map.selected:after {
@@ -128,7 +128,7 @@ const imageUrl = computed(() =>
 }
 .map.compact .name {
     font-size: 16px;
-    padding: 6px;
+    padding: var(--space-4);
 }
 .favorite {
     position: absolute;
@@ -138,7 +138,7 @@ const imageUrl = computed(() =>
     background: var(--scrim-1);
     border: 1px solid var(--shadow-1);
     font-size: 25px;
-    padding: 3px;
+    padding: var(--space-2);
 }
 .name {
     @include fullsize;
@@ -149,7 +149,7 @@ const imageUrl = computed(() =>
     justify-content: center;
     text-align: center;
     word-break: break-word;
-    padding: 10px;
+    padding: var(--space-8);
     font-size: 38px;
     font-weight: 600;
     text-shadow: 2px 2px 0px var(--shadow-3);
@@ -161,7 +161,7 @@ const imageUrl = computed(() =>
     background: var(--scrim-1);
     font-size: 16px;
     font-weight: 600;
-    padding: 2px 5px;
+    padding: var(--space-2) var(--space-4);
     transition: 0.2s opacity;
 
     &.bl {

@@ -56,7 +56,7 @@ const title = computed(() => (view.value ? t(battleResultTitleKey(view.value)) :
 .title {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: var(--space-8);
     &.victory {
         color: var(--accent-primary);
     }

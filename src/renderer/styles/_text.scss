@@ -22,7 +22,7 @@ ol {
     flex-direction: column;
     list-style: disc;
     padding-left: 1em;
-    margin: 10px 20px;
+    margin: var(--space-8) var(--space-20);
 }
 li {
     display: list-item;

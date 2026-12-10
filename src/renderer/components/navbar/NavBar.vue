@@ -273,11 +273,11 @@ function onLogoClick() {
         text-transform: uppercase;
         max-height: unset;
         :deep(.p-button) {
-            padding: 0 22px;
+            padding: 0 var(--space-20);
         }
         &.icon {
             :deep(.p-button) {
-                padding: 0 14px;
+                padding: 0 var(--space-16);
             }
         }
         &:hover,
@@ -343,7 +343,7 @@ function onLogoClick() {
         color: var(--text-muted);
         flex-grow: 0;
         :deep(> button) {
-            padding: 0 20px;
+            padding: 0 var(--space-20);
         }
         &:hover,
         &.active {

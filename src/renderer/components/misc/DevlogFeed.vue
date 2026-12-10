@@ -25,8 +25,8 @@ const devlogRssFeed = await miscApi.getDevlogRssFeed(20);
 
 <style lang="scss" scoped>
 .devlog-title {
-    margin-top: 30px;
-    margin-bottom: 15px;
+    margin-top: var(--space-32);
+    margin-bottom: var(--space-16);
     align-self: center;
     filter: drop-shadow(3px 3px 5px var(--shadow-4));
     text-transform: uppercase;

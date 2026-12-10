@@ -548,9 +548,9 @@ async function submit() {
 .container {
     width: min(860px, 78vw);
     max-height: min(720px, 78vh);
-    gap: 20px;
+    gap: var(--space-20);
     overflow-y: auto;
-    padding: 10px;
+    padding: var(--space-8);
 }
 // Matching side tracks keep the title centred whether or not the back button is there, and a fixed
 // height stops the wizard shifting what sits below it.
@@ -571,7 +571,7 @@ async function submit() {
 .cards {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    gap: var(--space-8);
 }
 .card-title {
     font-weight: 600;
@@ -582,9 +582,9 @@ async function submit() {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 5px;
+    gap: var(--space-4);
     min-height: 160px;
-    padding: 20px 15px;
+    padding: var(--space-20) var(--space-16);
     text-align: center;
     background: var(--surface-2);
     border: 1px solid var(--line-subtle);
@@ -603,8 +603,8 @@ async function submit() {
 .match-row {
     display: grid;
     grid-template-columns: 80px 1fr 110px 70px;
-    gap: 10px;
-    padding: 5px 10px;
+    gap: var(--space-8);
+    padding: var(--space-4) var(--space-8);
 }
 .match-list-header {
     background: var(--surface-2);
@@ -617,8 +617,8 @@ async function submit() {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 5px;
-    padding: 20px;
+    gap: var(--space-4);
+    padding: var(--space-20);
     text-align: center;
 }
 .match {
@@ -627,7 +627,7 @@ async function submit() {
     }
 }
 .match-details {
-    padding: 10px;
+    padding: var(--space-8);
     background: var(--surface-1);
     border: 1px solid var(--line-subtle);
 }
@@ -637,8 +637,8 @@ async function submit() {
 .teams {
     display: flex;
     flex-direction: row;
-    gap: 15px;
-    margin-top: 10px;
+    gap: var(--space-16);
+    margin-top: var(--space-8);
 }
 .team {
     flex: 1;
@@ -653,7 +653,7 @@ async function submit() {
     }
 }
 ul {
-    padding-left: 20px;
+    padding-left: var(--space-20);
     list-style: disc;
 }
 .note {
@@ -663,18 +663,18 @@ ul {
 .evidence {
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: var(--space-4);
 }
 .evidence > .evidence-picker {
     align-self: flex-start;
     :deep(.p-button) {
-        padding: 7px 14px;
+        padding: var(--space-4) var(--space-16);
     }
 }
 .evidence-file {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: var(--space-4);
 }
 .evidence-name {
     overflow: hidden;
@@ -694,7 +694,7 @@ ul {
     flex: 1;
     align-items: center;
     justify-content: center;
-    padding: 20px;
+    padding: var(--space-20);
     text-align: center;
 }
 // One grid per conversation so the time column settles at the same width for every row in it,
@@ -712,8 +712,8 @@ ul {
     align-items: center;
     cursor: pointer;
     user-select: none;
-    gap: 8px;
-    padding: 5px 10px;
+    gap: var(--space-8);
+    padding: var(--space-4) var(--space-8);
     background: var(--bg-2);
     border-bottom: 1px solid var(--line-strong);
     text-transform: uppercase;
@@ -735,8 +735,8 @@ ul {
     display: grid;
     grid-template-columns: subgrid;
     align-items: center;
-    gap: 10px;
-    padding: 3px 10px;
+    gap: var(--space-8);
+    padding: var(--space-2) var(--space-8);
     cursor: pointer;
     user-select: none;
     &:hover {
@@ -764,14 +764,14 @@ ul {
     position: sticky;
     bottom: 0;
     margin-top: auto;
-    padding-top: 10px;
+    padding-top: var(--space-8);
     background: var(--bg);
 }
 .success {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
+    gap: var(--space-8);
     margin: auto 0;
     text-align: center;
 }

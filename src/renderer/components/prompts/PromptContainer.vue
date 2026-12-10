@@ -80,7 +80,7 @@ export default {
     background: var(--scrim-3);
 }
 .title {
-    padding: 5px 10px;
+    padding: var(--space-4) var(--space-8);
     flex-grow: 1;
     text-transform: capitalize;
     font-weight: 600;
@@ -88,7 +88,7 @@ export default {
 .close {
     display: flex;
     margin-left: auto;
-    padding: 5px 10px;
+    padding: var(--space-4) var(--space-8);
     &:hover {
         background: color-mix(in srgb, var(--accent-danger) 60%, transparent);
     }

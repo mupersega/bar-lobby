@@ -51,7 +51,7 @@ function handleEvent(value: any) {
     display: inline-flex;
     flex-direction: row;
     align-items: center;
-    padding: 5px 10px;
+    padding: var(--space-4) var(--space-8);
     width: 100%;
     overflow: hidden;
     &-panel {
@@ -64,13 +64,13 @@ function handleEvent(value: any) {
             border: none;
             border-bottom: 1px solid var(--line-strong);
             background: var(--bg-2);
-            padding: 5px 10px;
+            padding: var(--space-4) var(--space-8);
         }
     }
     &-empty-message,
     &-item {
         color: var(--text-primary);
-        padding: 5px 10px;
+        padding: var(--space-4) var(--space-8);
     }
     &-item:hover,
     &-item.p-highlight,
@@ -83,7 +83,7 @@ function handleEvent(value: any) {
         right: 10px;
     }
     &.p-inputwrapper {
-        gap: 10px;
+        gap: var(--space-8);
     }
 }
 </style>

@@ -139,7 +139,7 @@ function sendMessage(messageText: string) {
     display: flex;
     flex-direction: column-reverse;
     overflow-y: scroll;
-    padding: 10px;
+    padding: var(--space-8);
     flex: 1 1 auto;
     min-height: 0;
 }
@@ -147,11 +147,11 @@ function sendMessage(messageText: string) {
     align-self: center;
     opacity: 0.5;
     font-style: italic;
-    padding: 4px 8px;
+    padding: var(--space-4) var(--space-8);
 }
 .message {
     word-break: break-word;
-    padding: 4px 8px;
+    padding: var(--space-4) var(--space-8);
     user-select: text;
     display: flex;
     flex-direction: row;
@@ -165,15 +165,15 @@ function sendMessage(messageText: string) {
     }
 }
 .user-name {
-    margin-right: 10px;
-    padding: 4px 8px;
+    margin-right: var(--space-8);
+    padding: var(--space-4) var(--space-8);
     overflow-wrap: normal;
     word-break: normal;
     font-weight: bold;
 }
 .reply-container {
-    padding: 10px;
-    padding-right: 20px;
+    padding: var(--space-8);
+    padding-right: var(--space-20);
 }
 .reply {
     width: 100%;

@@ -114,7 +114,7 @@ function onInput(input: number | number[]) {
 }
 :deep(.p-slider) {
     width: 100%;
-    margin: 0 15px;
+    margin: 0 var(--space-16);
     &:before {
         @include fullsize;
         left: 0;
@@ -156,7 +156,7 @@ function onInput(input: number | number[]) {
 .p-inputwrapper {
     position: relative;
     height: 100%;
-    padding: 5px;
+    padding: var(--space-4);
     // Sized by its input, so the slider gets the rest of the row rather than sharing it.
     flex: 0 0 auto;
     &:before {

@@ -139,13 +139,13 @@ async function commit(committed: Value) {
 
 <style lang="scss" scoped>
 .label-cell {
-    gap: 2px;
+    gap: var(--space-2);
 }
 
 .label-row {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: var(--space-4);
 }
 
 .device-only {
@@ -162,7 +162,7 @@ async function commit(committed: Value) {
 .control-row {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: var(--space-4);
 
     .text,
     .select {

@@ -68,7 +68,7 @@ function remove(tag: string) {
 
 <style lang="scss" scoped>
 .suggestion {
-    padding: 2px 8px;
+    padding: var(--space-2) var(--space-8);
     cursor: pointer;
     background: var(--surface-2);
     border: 1px solid var(--line-strong);

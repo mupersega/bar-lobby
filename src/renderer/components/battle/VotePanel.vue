@@ -221,7 +221,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 .group {
     border: 1px inset var(--line-subtle);
     background: var(--scrim-3);
-    padding: 10px;
+    padding: var(--space-8);
     position: relative;
     display: flex;
     flex-direction: column;
@@ -254,10 +254,10 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 .active-vote {
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: var(--space-4);
 }
 .group-header {
-    margin-bottom: 4px;
+    margin-bottom: var(--space-4);
 }
 .title {
     font-size: 20px;
@@ -271,7 +271,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     flex-direction: row;
     width: 100%;
     justify-content: center;
-    gap: 10px;
+    gap: var(--space-8);
 }
 .vote-button {
     font-size: 20px;
@@ -300,7 +300,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     position: relative;
     width: 100%;
     height: 10px;
-    margin-top: 4px;
+    margin-top: var(--space-4);
     background: var(--surface-2);
     border-top: 1px solid var(--line-strong);
 }
@@ -346,7 +346,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     border: 1px inset var(--line-subtle);
     box-shadow: 0 4px 8px var(--shadow-3);
     z-index: 10;
-    padding: 15px;
+    padding: var(--space-16);
 }
 .history-icon-passed {
     color: var(--data-positive);
@@ -364,11 +364,11 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     flex-direction: row;
     align-items: center;
     // Cancel out .group's padding so the hover gradient reaches the box edges; padding restores the text position.
-    margin: -10px;
-    padding: 10px;
+    margin: calc(-1 * var(--space-8));
+    padding: var(--space-8);
     &.separated {
-        margin-top: 8px;
-        padding-top: 6px;
+        margin-top: var(--space-8);
+        padding-top: var(--space-4);
         border-top: 1px solid var(--line-subtle);
     }
     &:hover {

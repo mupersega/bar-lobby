@@ -161,7 +161,7 @@ function getTeamSize(queue: string) {
     display: flex;
     flex-direction: column;
     align-self: center;
-    gap: 20px;
+    gap: var(--space-20);
     height: 100%;
     width: 100%;
     max-width: 1000px;
@@ -171,14 +171,14 @@ function getTeamSize(queue: string) {
 .join-queue {
     margin: 0 auto;
     display: block;
-    margin-top: 20px;
+    margin-top: var(--space-20);
 }
 
 .mode-select {
     display: flex;
     height: 100%;
     overflow: visible;
-    gap: 50px;
+    gap: var(--space-48);
 }
 
 .loading-queues,
@@ -211,7 +211,7 @@ function getTeamSize(queue: string) {
     text-align: center;
     transition: all 0.3s ease;
     filter: brightness(0.7) saturate(0.1);
-    padding-top: 30px;
+    padding-top: var(--space-32);
     span {
         font-size: 2rem;
         text-transform: uppercase;
@@ -255,8 +255,8 @@ function getTeamSize(queue: string) {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    margin-top: 40px;
-    margin-bottom: 40px;
+    margin-top: var(--space-40);
+    margin-bottom: var(--space-40);
     flex-grow: 1;
 }
 
@@ -267,7 +267,7 @@ function getTeamSize(queue: string) {
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 2rem;
-    padding: 20px 40px;
+    padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
@@ -317,7 +317,7 @@ function getTeamSize(queue: string) {
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 1.5rem;
-    padding: 20px 40px;
+    padding: var(--space-20) var(--space-40);
     color: var(--text-primary);
     // background: linear-gradient(90deg, #c52222, #a31616);
     border: none;
@@ -358,7 +358,7 @@ function getTeamSize(queue: string) {
     position: absolute;
     font-size: 24px;
     font-weight: 600;
-    padding: 2px 5px;
+    padding: var(--space-2) var(--space-4);
     transition: 0.2s opacity;
     opacity: 0.6;
     &.bl {

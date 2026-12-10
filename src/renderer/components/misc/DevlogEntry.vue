@@ -43,8 +43,8 @@ function openEntry() {
 </script>
 <style lang="scss" scoped>
 .dev-entry {
-    padding: 10px 12px;
-    margin-bottom: 10px;
+    padding: var(--space-8) var(--space-12);
+    margin-bottom: var(--space-8);
     background: var(--scrim-4);
     border: 1px solid var(--line-strong);
     transition: 0.1s all;
@@ -65,7 +65,7 @@ function openEntry() {
 
 .dev-date {
     font-size: 0.8em;
-    margin-bottom: 5px;
+    margin-bottom: var(--space-4);
     color: var(--text-secondary);
 }
 
@@ -80,7 +80,7 @@ function openEntry() {
 }
 
 .read-more {
-    margin-top: 5px;
+    margin-top: var(--space-4);
     color: var(--accent-primary);
     font-weight: 600;
 }

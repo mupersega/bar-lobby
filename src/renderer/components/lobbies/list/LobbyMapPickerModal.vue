@@ -84,13 +84,13 @@ function done() {
 .layout {
     display: flex;
     flex-direction: row;
-    gap: 20px;
+    gap: var(--space-20);
     height: 100%;
 }
 .map-filters {
     width: 300px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: var(--space-20);
 }
 </style>

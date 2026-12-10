@@ -144,7 +144,7 @@ onMounted(() => {
 
 .cards {
     display: grid;
-    gap: 15px;
+    gap: var(--space-16);
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
 }
 </style>

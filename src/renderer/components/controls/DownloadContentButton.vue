@@ -116,7 +116,7 @@ async function beginDownload() {
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 1.4rem;
-    padding: 10px 40px;
+    padding: var(--space-8) var(--space-40);
     color: var(--text-primary);
     border: none;
     border-radius: 2px;
@@ -134,7 +134,7 @@ async function beginDownload() {
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 1.4rem;
-    padding: 10px 40px;
+    padding: var(--space-8) var(--space-40);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
@@ -188,7 +188,7 @@ async function beginDownload() {
     font-family: var(--font-display);
     font-weight: bold;
     font-size: 2rem;
-    padding: 20px 40px;
+    padding: var(--space-20) var(--space-40);
     text-align: center;
 }
 </style>

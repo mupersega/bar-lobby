@@ -103,8 +103,8 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
 .profile-header {
     display: flex;
     align-items: center;
-    margin-bottom: 15px;
-    margin-top: 25px;
+    margin-bottom: var(--space-16);
+    margin-top: var(--space-24);
     div {
         margin-right: auto;
     }
@@ -114,7 +114,7 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
     width: 184px;
     height: 184px;
     border-radius: 1%;
-    margin-right: 20px;
+    margin-right: var(--space-20);
     border: 1px solid var(--line-emphasis);
     backdrop-filter: blur(2px);
 }
@@ -125,7 +125,7 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
 }
 
 .battle-history-panel {
-    margin-top: 15px;
+    margin-top: var(--space-16);
     flex: 0 1 auto;
     min-height: 0;
 }
@@ -133,19 +133,19 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
 .battle-history {
     display: flex;
     flex-direction: column;
-    gap: 5px;
-    margin-top: 10px;
+    gap: var(--space-4);
+    margin-top: var(--space-8);
     min-height: 0;
     overflow-y: auto;
-    padding-right: 5px;
+    padding-right: var(--space-4);
 }
 
 .battle-history-entry {
     flex-shrink: 0;
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 5px 8px;
+    gap: var(--space-8);
+    padding: var(--space-4) var(--space-8);
     background: var(--scrim-2);
     border: 1px solid var(--line-subtle);
     border-radius: 3px;
@@ -173,6 +173,6 @@ const user = useDexieLiveQueryWithDeps([() => props.userId], () => {
 .profile-user-info {
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: var(--space-2);
 }
 </style>

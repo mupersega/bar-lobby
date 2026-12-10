@@ -160,16 +160,16 @@ function routerBack() {
 .container {
     display: flex;
     flex-direction: row;
-    gap: 15px;
+    gap: var(--space-16);
     height: 100%;
 }
 .details {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: var(--space-4);
     width: 512px;
     font-size: 1.2em;
-    margin-bottom: 15px;
+    margin-bottom: var(--space-16);
 }
 
 .item-title {

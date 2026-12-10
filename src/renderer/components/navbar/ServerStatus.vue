@@ -186,7 +186,7 @@ async function runAction(action: ServerAction | undefined) {
 
 .server-status-dot {
     font-size: 12px;
-    margin-right: 4px;
+    margin-right: var(--space-4);
 
     &.online {
         color: var(--data-positive);

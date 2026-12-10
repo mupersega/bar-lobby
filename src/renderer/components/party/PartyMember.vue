@@ -63,7 +63,7 @@ const showKickButton = computed(() => me.userId !== props.userId);
 
 <style lang="scss" scoped>
 .party-member {
-    padding: 10px;
+    padding: var(--space-8);
     font-size: 24px;
     outline: solid 1px var(--text-primary);
 }

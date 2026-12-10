@@ -66,14 +66,14 @@ function toggle() {
 .ally-team {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: var(--space-4);
     min-width: 0;
 }
 .header {
     display: flex;
     align-items: center;
-    gap: 8px;
-    padding: 5px 8px;
+    gap: var(--space-8);
+    padding: var(--space-4) var(--space-8);
     font-weight: 600;
     background: var(--surface-1);
     border: 1px solid transparent;
@@ -107,6 +107,6 @@ function toggle() {
 .members {
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    gap: var(--space-2);
 }
 </style>
