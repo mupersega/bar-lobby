@@ -34,7 +34,7 @@ defineProps<{
         padding: 0;
     }
     :deep(.p-tabview-panel) {
-        padding: var(--space-16);
+        padding: var(--space-lg);
     }
 }
 </style>

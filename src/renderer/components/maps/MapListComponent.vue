@@ -131,11 +131,11 @@ function mapSelected(map: MapData) {
 <style lang="scss" scoped>
 .maps {
     display: grid;
-    grid-gap: var(--space-16);
+    grid-gap: var(--space-lg);
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-    padding-right: var(--space-8);
+    padding-right: var(--space-md);
     &.compact {
-        grid-gap: var(--space-8);
+        grid-gap: var(--space-md);
         grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
     }
 }

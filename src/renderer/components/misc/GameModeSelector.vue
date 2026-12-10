@@ -62,7 +62,7 @@ async function selectGameMode(gameMode: GameModeID) {
     transition: all 0.3s ease;
     filter: brightness(0.7);
     transform: skewX(-5deg);
-    padding-top: var(--space-32);
+    padding-top: var(--space-3xl);
     span {
         font-size: var(--font-size-32);
         text-transform: uppercase;
@@ -104,7 +104,7 @@ async function selectGameMode(gameMode: GameModeID) {
     font-family: var(--font-display);
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-32);
-    padding: var(--space-20) calc(50% - 122px);
+    padding: var(--space-xl) calc(50% - 122px);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;

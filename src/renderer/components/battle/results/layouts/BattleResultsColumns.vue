@@ -34,12 +34,12 @@ defineProps<{
 .layout {
     display: flex;
     flex-direction: column;
-    gap: var(--space-20);
+    gap: var(--space-xl);
 }
 .columns {
     display: grid;
     grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
-    gap: var(--space-16);
+    gap: var(--space-lg);
     align-items: start;
 }
 </style>

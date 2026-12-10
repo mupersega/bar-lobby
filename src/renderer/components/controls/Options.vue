@@ -33,10 +33,10 @@ import Control from "@renderer/components/controls/Control.vue";
 :deep(.p-selectbutton) {
     display: flex;
     flex-direction: row;
-    gap: 1px;
+    gap: var(--space-xxs);
     .p-button {
         height: 100%;
-        padding: 0 var(--space-4);
+        padding: 0 var(--space-sm);
         position: relative;
         flex-grow: 1;
         &:not(:last-child) {

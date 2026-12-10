@@ -42,7 +42,7 @@ const processedText = computedAsync(async () => {
 .text {
     width: 100%;
     word-break: break-word;
-    padding: var(--space-4) var(--space-8);
+    padding: var(--space-sm) var(--space-md);
     user-select: text;
     .system & {
         color: var(--accent-info);
@@ -52,7 +52,7 @@ const processedText = computedAsync(async () => {
     :deep(code) {
         border-radius: var(--radius-md);
         border: 1px solid var(--text-primary);
-        padding: 1px;
+        padding: var(--space-xxs);
         background-color: var(--bg-2);
         font-family: monospace;
     }

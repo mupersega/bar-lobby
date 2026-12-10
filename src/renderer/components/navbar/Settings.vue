@@ -498,19 +498,19 @@ async function uploadLogsCommand(event) {
 
 .section-header {
     grid-column: 1 / -1;
-    margin-top: var(--space-8);
+    margin-top: var(--space-md);
     font-size: var(--font-size-11);
     text-transform: uppercase;
     letter-spacing: var(--letter-spacing-wide);
     opacity: 0.5;
     border-bottom: 1px solid var(--line-strong);
-    padding-bottom: var(--space-4);
+    padding-bottom: var(--space-sm);
 }
 
 .path-row {
     display: flex;
     align-items: center;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 
     .path-input {
         flex: 1;
@@ -521,7 +521,7 @@ async function uploadLogsCommand(event) {
 .pending-section {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 
     .path-input {
         width: 100%;
@@ -531,7 +531,7 @@ async function uploadLogsCommand(event) {
 .change-mode-section {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 }
 
 .path-error {
@@ -542,8 +542,8 @@ async function uploadLogsCommand(event) {
 .radio-option {
     display: flex;
     align-items: flex-start;
-    gap: var(--space-8);
-    padding: var(--space-4) var(--space-8);
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
     border-radius: var(--radius-sm);
     border: 1px solid var(--line-subtle);
     cursor: pointer;
@@ -558,14 +558,14 @@ async function uploadLogsCommand(event) {
     }
 
     input[type="radio"] {
-        margin-top: var(--space-2);
+        margin-top: var(--space-xs);
         accent-color: color-mix(in srgb, var(--accent-confirm) 80%, transparent);
     }
 
     div {
         display: flex;
         flex-direction: column;
-        gap: 1px;
+        gap: var(--space-xxs);
     }
 
     span {
@@ -581,7 +581,7 @@ async function uploadLogsCommand(event) {
 .copy-progress {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 
     small {
         opacity: 0.7;

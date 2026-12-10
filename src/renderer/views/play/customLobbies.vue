@@ -393,8 +393,8 @@ onActivated(() => {
     overflow-y: auto;
 }
 .badge {
-    margin-left: var(--space-4);
-    padding: 0 var(--space-4);
+    margin-left: var(--space-sm);
+    padding: 0 var(--space-sm);
     border-radius: var(--radius-md);
     font-size: var(--font-size-13);
     background: var(--surface-5);
@@ -403,7 +403,7 @@ onActivated(() => {
     display: flex;
 }
 .disconnected {
-    margin-bottom: var(--space-8);
+    margin-bottom: var(--space-md);
     opacity: 0.8;
     font-style: italic;
 }

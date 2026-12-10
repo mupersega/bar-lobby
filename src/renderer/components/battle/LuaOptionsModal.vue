@@ -148,13 +148,13 @@ function reset() {
 .actions {
     display: flex;
     flex-direction: row;
-    padding: var(--space-8);
-    gap: var(--space-8);
+    padding: var(--space-md);
+    gap: var(--space-md);
     border-top: 1px solid var(--line-subtle);
 }
 
 .gridform {
-    padding-bottom: var(--space-24);
+    padding-bottom: var(--space-xxl);
 }
 
 .overridden {

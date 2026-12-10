@@ -394,7 +394,7 @@ function openMapList() {
 .host-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
-    gap: var(--space-20);
+    gap: var(--space-xl);
     width: 100%;
     height: min(70vh, 700px);
     min-width: 0;
@@ -410,7 +410,7 @@ function openMapList() {
 .host-footer {
     display: flex;
     flex-direction: column;
-    gap: var(--space-12);
+    gap: var(--space-md);
     min-width: 0;
     grid-column: 1;
 }
@@ -425,13 +425,13 @@ function openMapList() {
 .host-options {
     min-height: 0;
     overflow-y: auto;
-    padding-right: var(--space-4);
+    padding-right: var(--space-sm);
 }
 
 .ally-team-list {
     max-height: 260px;
     overflow-y: auto;
-    padding-right: var(--space-4);
+    padding-right: var(--space-sm);
 }
 
 .host-form {
@@ -451,12 +451,12 @@ function openMapList() {
     grid-row: 1 / span 3;
     display: flex;
     flex-direction: column;
-    gap: var(--space-8);
+    gap: var(--space-md);
     height: 100%;
     width: 100%;
     min-height: 0;
     overflow: hidden;
-    padding-left: var(--space-16);
+    padding-left: var(--space-lg);
     border-left: 1px solid var(--line-subtle);
 }
 
@@ -478,7 +478,7 @@ function openMapList() {
 .box-buttons {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 }
 
 .box-buttons img {
@@ -499,8 +499,8 @@ function openMapList() {
 .conflicts {
     display: flex;
     flex-direction: column;
-    gap: var(--space-8);
-    padding: var(--space-8);
+    gap: var(--space-md);
+    padding: var(--space-md);
     border: 1px solid color-mix(in srgb, var(--state-limited) 70%, transparent);
     background-color: color-mix(in srgb, var(--state-limited) 12%, transparent);
 }
@@ -513,7 +513,7 @@ function openMapList() {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--space-8);
+    gap: var(--space-md);
 }
 
 @media (max-width: 760px) {

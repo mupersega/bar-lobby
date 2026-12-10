@@ -118,7 +118,7 @@ function playOffline() {
 .play-offline {
     display: flex;
     align-self: center;
-    margin-top: var(--space-20);
+    margin-top: var(--space-xl);
     font-size: var(--font-size-32);
     opacity: 0.3;
     &:hover {
@@ -129,7 +129,7 @@ function playOffline() {
 .go-back-button {
     display: flex;
     align-self: center;
-    margin-top: var(--space-40);
+    margin-top: var(--space-4xl);
     font-size: var(--font-size-32);
     opacity: 0.3;
     &:hover {
@@ -144,7 +144,7 @@ function playOffline() {
     font-family: var(--font-display);
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-32);
-    padding: var(--space-20) var(--space-40);
+    padding: var(--space-xl) var(--space-4xl);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
@@ -181,7 +181,7 @@ function playOffline() {
 
 .buttons-container {
     display: flex;
-    gap: var(--space-20);
+    gap: var(--space-xl);
     flex-direction: column;
     align-items: center;
 }

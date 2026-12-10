@@ -54,8 +54,8 @@ async function playOffline() {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: var(--space-16);
-    padding: var(--space-32) var(--space-40);
+    gap: var(--space-lg);
+    padding: var(--space-3xl) var(--space-4xl);
     border-radius: var(--radius-sm);
     background: var(--scrim-6);
     border: 1px solid var(--line-strong);
@@ -66,7 +66,7 @@ async function playOffline() {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: var(--space-12);
+    gap: var(--space-md);
 }
 
 .text {
@@ -77,6 +77,6 @@ async function playOffline() {
 // off a zero-height box, so this has to stay large enough to contain the 32px
 // ball rather than being zeroed out.
 :deep(.loader) {
-    padding: var(--space-16);
+    padding: var(--space-lg);
 }
 </style>

@@ -70,29 +70,29 @@ const isFFA = computed(() => {
 
 <style lang="scss" scoped>
 .teams {
-    gap: var(--space-4);
+    gap: var(--space-sm);
 }
 .team-title {
     display: flex;
     flex-direction: row;
-    gap: var(--space-8);
+    gap: var(--space-md);
     font-weight: var(--font-weight-medium);
-    margin-bottom: var(--space-2);
+    margin-bottom: var(--space-xs);
 }
 .contenders {
     display: flex;
     flex-direction: row;
-    gap: var(--space-4);
+    gap: var(--space-sm);
     flex-wrap: wrap;
 }
 .inline-icon {
-    margin-top: var(--space-2);
+    margin-top: var(--space-xs);
 }
 .trophy {
     color: var(--accent-primary);
     display: flex;
     align-self: center;
-    margin-bottom: 1px;
+    margin-bottom: var(--space-xxs);
 }
 .check {
     color: var(--data-positive);

@@ -78,8 +78,8 @@ import BattleLobbyDrawer from "@renderer/components/battle/BattleLobbyDrawer.vue
     bottom: 20px;
     left: -30px;
     z-index: 4;
-    padding: var(--space-8) var(--space-24) var(--space-4) var(--space-48);
-    gap: var(--space-8);
+    padding: var(--space-md) var(--space-xxl) var(--space-sm) var(--space-5xl);
+    gap: var(--space-md);
     transition: all 0.1s ease-in-out;
     will-change: left;
     &.hidden {
@@ -135,7 +135,7 @@ import BattleLobbyDrawer from "@renderer/components/battle/BattleLobbyDrawer.vue
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 0 var(--space-4);
+    padding: 0 var(--space-sm);
     &:hover {
         filter: brightness(1.2);
     }

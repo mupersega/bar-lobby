@@ -139,7 +139,7 @@ function sendMessage(messageText: string) {
     display: flex;
     flex-direction: column-reverse;
     overflow-y: scroll;
-    padding: var(--space-8);
+    padding: var(--space-md);
     flex: 1 1 auto;
     min-height: 0;
 }
@@ -147,11 +147,11 @@ function sendMessage(messageText: string) {
     align-self: center;
     opacity: 0.5;
     font-style: italic;
-    padding: var(--space-4) var(--space-8);
+    padding: var(--space-sm) var(--space-md);
 }
 .message {
     word-break: break-word;
-    padding: var(--space-4) var(--space-8);
+    padding: var(--space-sm) var(--space-md);
     user-select: text;
     display: flex;
     flex-direction: row;
@@ -165,15 +165,15 @@ function sendMessage(messageText: string) {
     }
 }
 .user-name {
-    margin-right: var(--space-8);
-    padding: var(--space-4) var(--space-8);
+    margin-right: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
     overflow-wrap: normal;
     word-break: normal;
     font-weight: var(--font-weight-bold);
 }
 .reply-container {
-    padding: var(--space-8);
-    padding-right: var(--space-20);
+    padding: var(--space-md);
+    padding-right: var(--space-xl);
 }
 .reply {
     width: 100%;

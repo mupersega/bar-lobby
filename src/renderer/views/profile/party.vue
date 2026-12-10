@@ -409,7 +409,7 @@ function getTeamSize(queue: string) {
     background-repeat: no-repeat;
     font-size: var(--font-size-32);
     text-align: center;
-    margin-top: var(--space-20);
+    margin-top: var(--space-xl);
     transition: all 0.3s ease;
     filter: brightness(0.7) saturate(0.1);
     span {
@@ -449,7 +449,7 @@ function getTeamSize(queue: string) {
     position: absolute;
     font-size: var(--font-size-24);
     font-weight: var(--font-weight-semibold);
-    padding: var(--space-2) var(--space-4);
+    padding: var(--space-xs) var(--space-sm);
     transition: 0.2s opacity;
     opacity: 0.6;
     &.bl {
@@ -472,8 +472,8 @@ function getTeamSize(queue: string) {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    margin-top: var(--space-40);
-    margin-bottom: var(--space-40);
+    margin-top: var(--space-4xl);
+    margin-bottom: var(--space-4xl);
     flex-grow: 1;
 }
 
@@ -484,7 +484,7 @@ function getTeamSize(queue: string) {
     font-family: var(--font-display);
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-32);
-    padding: var(--space-20) var(--space-40);
+    padding: var(--space-xl) var(--space-4xl);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
@@ -534,7 +534,7 @@ function getTeamSize(queue: string) {
     font-family: var(--font-display);
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-24);
-    padding: var(--space-20) var(--space-40);
+    padding: var(--space-xl) var(--space-4xl);
     color: var(--text-primary);
     // background: linear-gradient(90deg, #c52222, #a31616);
     border: none;
@@ -580,7 +580,7 @@ function getTeamSize(queue: string) {
     // right: 17px;
     // bottom: 17px;
     background: var(--accent-danger);
-    margin-left: var(--space-8);
+    margin-left: var(--space-md);
 }
 .tab-header {
     font-size: var(--font-size-20);

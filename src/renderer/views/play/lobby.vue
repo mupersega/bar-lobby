@@ -263,7 +263,7 @@ function onGameSelected(gameVersion: string) {
 .options {
     display: flex;
     flex-direction: column;
-    gap: var(--space-8);
+    gap: var(--space-md);
     height: 100%;
 }
 .lobby-body {

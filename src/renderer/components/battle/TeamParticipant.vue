@@ -22,8 +22,8 @@ function onMouseEnter() {
 .participant {
     display: flex;
     align-items: center;
-    gap: var(--space-4);
-    padding: var(--space-2) var(--space-8);
+    gap: var(--space-sm);
+    padding: var(--space-xs) var(--space-md);
     border-radius: var(--radius-sm);
     background: var(--scrim-1);
     border: 1px solid var(--line-subtle);

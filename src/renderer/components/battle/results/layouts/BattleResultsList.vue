@@ -32,6 +32,6 @@ defineProps<{
 .layout {
     display: flex;
     flex-direction: column;
-    gap: var(--space-8);
+    gap: var(--space-md);
 }
 </style>

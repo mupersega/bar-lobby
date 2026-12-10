@@ -116,7 +116,7 @@ async function beginDownload() {
     font-family: var(--font-display);
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-24);
-    padding: var(--space-8) var(--space-40);
+    padding: var(--space-md) var(--space-4xl);
     color: var(--text-primary);
     border: none;
     border-radius: var(--radius-sm);
@@ -134,7 +134,7 @@ async function beginDownload() {
     font-family: var(--font-display);
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-24);
-    padding: var(--space-8) var(--space-40);
+    padding: var(--space-md) var(--space-4xl);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
@@ -188,7 +188,7 @@ async function beginDownload() {
     font-family: var(--font-display);
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-32);
-    padding: var(--space-20) var(--space-40);
+    padding: var(--space-xl) var(--space-4xl);
     text-align: center;
 }
 </style>

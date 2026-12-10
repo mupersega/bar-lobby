@@ -165,7 +165,7 @@ function sound() {
     right: 0;
     z-index: 1;
     display: flex;
-    padding: var(--space-4) var(--space-8);
+    padding: var(--space-sm) var(--space-md);
     &:hover {
         background: var(--accent-danger);
     }
@@ -183,7 +183,7 @@ function sound() {
     display: flex;
     align-items: center;
     height: 100%;
-    padding: 0 var(--space-4);
+    padding: 0 var(--space-sm);
 }
 
 .inline > :deep(.control) {

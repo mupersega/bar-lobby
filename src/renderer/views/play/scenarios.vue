@@ -208,27 +208,27 @@ async function launch() {
 }
 
 .scenarios-main-panel {
-    padding: var(--space-32);
+    padding: var(--space-3xl);
     padding-left: 0;
     padding-bottom: 0;
     height: 100%;
 }
 
 .scenarios {
-    padding-left: var(--space-32);
-    padding-bottom: var(--space-32);
-    margin-bottom: var(--space-32);
+    padding-left: var(--space-3xl);
+    padding-bottom: var(--space-3xl);
+    margin-bottom: var(--space-3xl);
     width: 100%;
     display: grid;
-    grid-gap: var(--space-16);
+    grid-gap: var(--space-lg);
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    padding-right: var(--space-8);
+    padding-right: var(--space-md);
 }
 
 .scenario-preview {
     width: 600px;
     height: 100%;
-    padding-bottom: var(--space-32);
+    padding-bottom: var(--space-3xl);
 }
 
 .launch-button {

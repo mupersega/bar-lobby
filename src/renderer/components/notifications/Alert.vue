@@ -63,14 +63,14 @@ if (props.alert.timeoutMs) {
     pointer-events: auto;
     text-align: center;
     flex-direction: row;
-    gap: var(--space-8);
+    gap: var(--space-md);
     align-items: center;
     justify-content: space-between;
     font-size: var(--font-size-16);
     box-shadow: 1px 1px 5px var(--shadow-3);
     height: 30px;
     overflow: hidden;
-    margin-bottom: var(--space-4);
+    margin-bottom: var(--space-sm);
     border-top: 1px solid var(--line-emphasis);
     background: linear-gradient(
         to bottom,
@@ -93,14 +93,14 @@ if (props.alert.timeoutMs) {
 }
 .icon {
     display: flex;
-    padding-left: var(--space-8);
+    padding-left: var(--space-md);
 }
 .text {
     white-space: nowrap;
 }
 .close {
     color: var(--text-secondary);
-    padding-right: var(--space-8);
+    padding-right: var(--space-md);
     height: 100%;
     display: flex;
     align-items: center;

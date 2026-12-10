@@ -257,7 +257,7 @@ function openLobby() {
     position: relative;
     // Own stacking context keeps the background's z-index: -1 behind the content but above the preview's backdrop.
     isolation: isolate;
-    padding: var(--space-8) var(--space-12) var(--space-4);
+    padding: var(--space-md) var(--space-md) var(--space-sm);
 }
 
 .map-column {
@@ -304,7 +304,7 @@ function openLobby() {
 .info-groups {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--space-4) var(--space-20);
+    gap: var(--space-sm) var(--space-xl);
 }
 // The basis decides when the second group wraps below the first instead of sitting beside it.
 .info-group {
@@ -327,7 +327,7 @@ function openLobby() {
     @extend %preview-surface;
     align-items: center;
     height: 40px;
-    padding: 0 var(--space-12);
+    padding: 0 var(--space-md);
     font-size: var(--font-size-18);
     font-weight: var(--font-weight-semibold);
     background: linear-gradient(var(--scrim-5), var(--scrim-6));

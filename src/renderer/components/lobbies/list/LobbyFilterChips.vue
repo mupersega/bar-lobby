@@ -62,8 +62,8 @@ const chips = computed(() =>
 
 <style lang="scss" scoped>
 .filter-chip {
-    gap: var(--space-4);
-    padding: var(--space-2) var(--space-8);
+    gap: var(--space-sm);
+    padding: var(--space-xs) var(--space-md);
     // A whole number of pixels tall, so the list below doesn't land between pixels while chips show.
     line-height: 20px;
     border: 1px solid var(--line-strong);

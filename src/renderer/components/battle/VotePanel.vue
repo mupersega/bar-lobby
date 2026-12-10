@@ -221,7 +221,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 .group {
     border: 1px inset var(--line-subtle);
     background: var(--scrim-3);
-    padding: var(--space-8);
+    padding: var(--space-md);
     position: relative;
     display: flex;
     flex-direction: column;
@@ -254,10 +254,10 @@ const voteString = computed(() => getVoteString(vote.value?.action));
 .active-vote {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 }
 .group-header {
-    margin-bottom: var(--space-4);
+    margin-bottom: var(--space-sm);
 }
 .title {
     font-size: var(--font-size-20);
@@ -271,7 +271,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     flex-direction: row;
     width: 100%;
     justify-content: center;
-    gap: var(--space-8);
+    gap: var(--space-md);
 }
 .vote-button {
     font-size: var(--font-size-20);
@@ -300,7 +300,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     position: relative;
     width: 100%;
     height: 10px;
-    margin-top: var(--space-4);
+    margin-top: var(--space-sm);
     background: var(--surface-2);
     border-top: 1px solid var(--line-strong);
 }
@@ -346,7 +346,7 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     border: 1px inset var(--line-subtle);
     box-shadow: 0 4px 8px var(--shadow-3);
     z-index: 10;
-    padding: var(--space-16);
+    padding: var(--space-lg);
 }
 .history-icon-passed {
     color: var(--data-positive);
@@ -364,11 +364,11 @@ const voteString = computed(() => getVoteString(vote.value?.action));
     flex-direction: row;
     align-items: center;
     // Cancel out .group's padding so the hover gradient reaches the box edges; padding restores the text position.
-    margin: calc(-1 * var(--space-8));
-    padding: var(--space-8);
+    margin: calc(-1 * var(--space-md));
+    padding: var(--space-md);
     &.separated {
-        margin-top: var(--space-8);
-        padding-top: var(--space-4);
+        margin-top: var(--space-md);
+        padding-top: var(--space-sm);
         border-top: 1px solid var(--line-subtle);
     }
     &:hover {

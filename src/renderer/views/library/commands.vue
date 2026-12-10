@@ -119,7 +119,7 @@ onMounted(() => {
 .command {
     display: flex;
     align-items: center;
-    margin-bottom: var(--space-4);
+    margin-bottom: var(--space-sm);
 }
 
 .cmd {
@@ -127,16 +127,16 @@ onMounted(() => {
     color: var(--text-primary);
     font-size: var(--font-size-13);
     font-weight: var(--font-weight-bold);
-    padding: var(--space-8);
+    padding: var(--space-md);
     border-radius: var(--radius-sm);
-    margin-right: var(--space-8);
+    margin-right: var(--space-md);
     min-width: 162px;
     border: 1px solid var(--line-subtle);
 }
 
 .cmdDescription {
     flex-grow: 1;
-    margin-left: var(--space-4);
+    margin-left: var(--space-sm);
     font-size: var(--font-size-13);
     color: var(--text-primary);
 }

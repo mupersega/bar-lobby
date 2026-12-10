@@ -109,11 +109,11 @@ onMounted(() => engineSettingsLogic.load());
     letter-spacing: var(--letter-spacing-wide);
     opacity: 0.5;
     border-bottom: 1px solid var(--line-strong);
-    padding-bottom: var(--space-4);
+    padding-bottom: var(--space-sm);
 }
 
 .loading {
-    padding: var(--space-40) 0;
+    padding: var(--space-4xl) 0;
     opacity: 0.8;
 }
 

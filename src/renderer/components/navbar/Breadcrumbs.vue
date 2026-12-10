@@ -43,15 +43,15 @@ function onBack() {
     display: flex;
     flex-direction: row;
     align-items: center;
-    padding-right: var(--space-8);
-    padding-bottom: var(--space-2);
+    padding-right: var(--space-md);
+    padding-bottom: var(--space-xs);
     transition: 0.4s opacity;
     &.hidden {
         opacity: 0;
     }
 }
 .item {
-    padding: var(--space-4) var(--space-8);
+    padding: var(--space-sm) var(--space-md);
     color: var(--text-muted);
     display: flex;
     align-items: center;
@@ -62,7 +62,7 @@ function onBack() {
     }
 }
 .back {
-    padding: var(--space-4) var(--space-4);
+    padding: var(--space-sm) var(--space-sm);
 }
 .separator {
     color: var(--text-muted);

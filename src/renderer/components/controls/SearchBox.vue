@@ -137,7 +137,7 @@ $active-color: var(--text-primary);
     input[data-search-input="true"] {
         display: block;
         width: 100%;
-        padding: var(--space-4) var(--space-20) var(--space-4) var(--space-40);
+        padding: var(--space-sm) var(--space-xl) var(--space-sm) var(--space-4xl);
         font-size: var(--font-size-20);
         color: $input-color;
         background-color: $input-background;
@@ -164,8 +164,8 @@ $active-color: var(--text-primary);
             height: 16px;
             border: 2px solid;
             border-radius: var(--radius-round);
-            margin-left: calc(-1 * var(--space-4));
-            margin-top: calc(-1 * var(--space-4));
+            margin-left: calc(-1 * var(--space-sm));
+            margin-top: calc(-1 * var(--space-sm));
         }
         &.search::after {
             color: var(--text-muted);

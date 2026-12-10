@@ -23,7 +23,7 @@ import Control from "@renderer/components/controls/Control.vue";
     textarea {
         width: 100%;
         max-width: 100%;
-        padding: var(--space-4);
+        padding: var(--space-sm);
     }
 }
 </style>

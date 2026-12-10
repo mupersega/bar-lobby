@@ -49,13 +49,13 @@ const collapsed = ref(true);
 .spectators {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 }
 .header {
     display: flex;
     align-items: center;
-    gap: var(--space-8);
-    padding: var(--space-4) var(--space-8);
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
     font-weight: var(--font-weight-semibold);
     cursor: pointer;
     opacity: 0.8;
@@ -78,6 +78,6 @@ const collapsed = ref(true);
 .members {
     display: flex;
     flex-direction: column;
-    gap: var(--space-2);
+    gap: var(--space-xs);
 }
 </style>

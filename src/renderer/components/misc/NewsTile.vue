@@ -105,8 +105,8 @@ const openNews = () => {
         text-align: left;
         font-weight: var(--font-weight-medium);
         z-index: 2;
-        padding: var(--space-8);
-        padding-bottom: var(--space-4);
+        padding: var(--space-md);
+        padding-bottom: var(--space-sm);
         width: 100%;
         transition: 0.1s all;
         background: var(--scrim-5);
@@ -122,13 +122,13 @@ const openNews = () => {
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        padding: var(--space-20);
+        padding: var(--space-xl);
         background: var(--scrim-6);
         color: var(--text-primary);
         opacity: 0;
         transition: 0.2s opacity;
         .cta {
-            margin-top: var(--space-20);
+            margin-top: var(--space-xl);
             color: var(--accent-primary);
             font-weight: var(--font-weight-semibold);
             cursor: pointer;

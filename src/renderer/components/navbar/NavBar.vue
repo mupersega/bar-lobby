@@ -212,7 +212,7 @@ function onLogoClick() {
         0 1px 0 var(--shadow-3),
         0 3px 5px var(--shadow-3);
     border-bottom: 1px solid var(--line-subtle);
-    gap: 1px;
+    gap: var(--space-xxs);
     transition:
         transform 0.3s,
         opacity 0.3s;
@@ -273,11 +273,11 @@ function onLogoClick() {
         text-transform: uppercase;
         max-height: unset;
         :deep(.p-button) {
-            padding: 0 var(--space-20);
+            padding: 0 var(--space-xl);
         }
         &.icon {
             :deep(.p-button) {
-                padding: 0 var(--space-16);
+                padding: 0 var(--space-lg);
             }
         }
         &:hover,
@@ -304,7 +304,7 @@ function onLogoClick() {
 .primary-right {
     display: flex;
     flex-direction: row;
-    gap: 1px;
+    gap: var(--space-xxs);
 }
 .primary-left {
     box-shadow: 5px 0 20px var(--shadow-3);
@@ -343,7 +343,7 @@ function onLogoClick() {
         color: var(--text-muted);
         flex-grow: 0;
         :deep(> button) {
-            padding: 0 var(--space-20);
+            padding: 0 var(--space-xl);
         }
         &:hover,
         &.active {

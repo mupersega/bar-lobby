@@ -40,7 +40,7 @@ const internalActiveIndex = computed({
         justify-content: space-between;
     }
     .p-tabview-nav-link {
-        padding: var(--space-8);
+        padding: var(--space-md);
         color: var(--text-muted);
         &:hover {
             color: var(--text-primary);
@@ -73,7 +73,7 @@ const internalActiveIndex = computed({
     }
     .p-tabview-panel {
         position: relative;
-        padding: var(--space-24);
+        padding: var(--space-xxl);
         flex-grow: 1;
         display: flex;
         flex-direction: column;

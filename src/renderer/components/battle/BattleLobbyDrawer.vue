@@ -74,7 +74,7 @@ onKeyDown(
 
 .panel {
     height: 100%;
-    padding: var(--space-20);
+    padding: var(--space-xl);
     background: linear-gradient(var(--bg-3), var(--bg-2), var(--bg));
     border: none;
     border-right: 2px solid var(--line-subtle);

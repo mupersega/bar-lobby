@@ -177,7 +177,7 @@ function onMapSelected(map: MapData) {
     height: 100%;
     display: flex;
     flex-direction: column;
-    gap: var(--space-8);
+    gap: var(--space-md);
 }
 
 .title {
@@ -188,30 +188,30 @@ function onMapSelected(map: MapData) {
     display: flex;
     flex-direction: column;
     flex-grow: 1;
-    gap: var(--space-8);
+    gap: var(--space-md);
     height: 100%;
 }
 .options {
     display: flex;
     flex-direction: column;
-    gap: var(--space-8);
+    gap: var(--space-md);
     height: 100%;
     width: 400px;
 }
 .main-content {
     display: flex;
     flex-direction: row;
-    gap: var(--space-8);
+    gap: var(--space-md);
     height: 100%;
 }
 .footer {
     display: flex;
     flex-direction: row;
-    gap: var(--space-8);
+    gap: var(--space-md);
 }
 
 .edit-title {
-    padding: var(--space-4);
+    padding: var(--space-sm);
     color: var(--text-muted);
     &:hover {
         color: var(--text-primary);
@@ -223,6 +223,6 @@ function onMapSelected(map: MapData) {
 }
 
 .checkbox {
-    margin-right: var(--space-8);
+    margin-right: var(--space-md);
 }
 </style>

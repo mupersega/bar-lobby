@@ -55,11 +55,11 @@ const { t } = useTypedI18n();
     align-self: center;
     width: 100%;
     height: 100%;
-    padding: var(--space-20) 60px;
+    padding: var(--space-xl) 60px;
 }
 
 .logo {
-    margin-top: var(--space-32);
+    margin-top: var(--space-3xl);
     filter: drop-shadow(3px 3px 5px var(--shadow-4));
     align-self: center;
     width: 500px;
@@ -68,11 +68,11 @@ const { t } = useTypedI18n();
 .new-lobby-alpha {
     filter: drop-shadow(3px 3px 5px var(--shadow-4));
     font-size: var(--font-size-32);
-    margin-top: var(--space-32);
+    margin-top: var(--space-3xl);
     align-self: center;
     border-bottom: 1px solid var(--line-strong);
-    padding-bottom: var(--space-8);
-    margin-bottom: var(--space-8);
+    padding-bottom: var(--space-md);
+    margin-bottom: var(--space-md);
 }
 
 .new-lobby-subtext {
@@ -87,7 +87,7 @@ const { t } = useTypedI18n();
 .button-container {
     display: flex;
     justify-content: center;
-    margin-top: var(--space-40);
+    margin-top: var(--space-4xl);
     flex-grow: 1;
 }
 
@@ -98,7 +98,7 @@ const { t } = useTypedI18n();
     font-family: var(--font-display);
     font-weight: var(--font-weight-bold);
     font-size: var(--font-size-32);
-    padding: var(--space-20) var(--space-40);
+    padding: var(--space-xl) var(--space-4xl);
     color: var(--text-primary);
     background: linear-gradient(90deg, var(--accent-confirm), var(--accent-confirm-strong));
     border: none;
@@ -135,7 +135,7 @@ const { t } = useTypedI18n();
 
 .columns {
     display: flex;
-    gap: var(--space-16);
+    gap: var(--space-lg);
     height: 100%;
 }
 

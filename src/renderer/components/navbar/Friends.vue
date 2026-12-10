@@ -215,7 +215,7 @@ async function addFriend() {
     display: flex;
     flex-direction: column;
     flex-grow: 1;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 }
 :deep(.FriendId) {
     flex-grow: 1;

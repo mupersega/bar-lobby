@@ -56,7 +56,7 @@ async function onMapSelected(map: MapData) {
 .layout {
     display: flex;
     flex-direction: row;
-    gap: var(--space-20);
+    gap: var(--space-xl);
     height: 100%;
 }
 

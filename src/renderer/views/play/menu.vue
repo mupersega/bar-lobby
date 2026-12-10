@@ -114,7 +114,7 @@ const openTournaments = () => {
     font-size: 60%;
 }
 .view-adjust-bottom {
-    padding-bottom: var(--space-32);
+    padding-bottom: var(--space-3xl);
     display: flex;
     flex-direction: column-reverse;
 }
@@ -127,13 +127,13 @@ const openTournaments = () => {
     flex-direction: column;
     width: 28%;
     height: 100%;
-    padding: var(--space-40) var(--space-40);
+    padding: var(--space-4xl) var(--space-4xl);
 }
 
 .game-modes-grid {
     display: grid;
     grid-template-columns: repeat(1, 1fr);
-    gap: var(--space-20);
+    gap: var(--space-xl);
     margin: 0 0;
     flex: 1;
 }
@@ -170,7 +170,7 @@ const openTournaments = () => {
             font-family: var(--font-display);
             text-transform: uppercase;
             letter-spacing: 1px;
-            margin: var(--space-16) var(--space-32);
+            margin: var(--space-lg) var(--space-3xl);
         }
 
         p {
@@ -188,7 +188,7 @@ const openTournaments = () => {
         right: 15px;
         background: var(--state-limited);
         color: var(--text-primary);
-        padding: var(--space-4) var(--space-12);
+        padding: var(--space-sm) var(--space-md);
         border-radius: var(--radius-lg);
         font-size: var(--font-size-12);
         font-weight: var(--font-weight-semibold);
@@ -263,13 +263,13 @@ const openTournaments = () => {
 
 @media (max-width: 768px) {
     .game-menu-container {
-        padding: var(--space-20);
+        padding: var(--space-xl);
     }
 
     .game-modes-grid {
         grid-template-columns: 1fr;
         grid-template-rows: repeat(6, minmax(150px, auto));
-        gap: var(--space-16);
+        gap: var(--space-lg);
 
         .game-mode-card.wide {
             grid-column: span 1;
@@ -288,7 +288,7 @@ const openTournaments = () => {
         }
 
         :deep(.panel .content) {
-            padding: var(--space-20);
+            padding: var(--space-xl);
         }
     }
 }

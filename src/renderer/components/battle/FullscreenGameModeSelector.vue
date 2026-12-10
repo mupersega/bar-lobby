@@ -56,7 +56,7 @@ function completeSelection() {
     display: flex;
     flex-direction: column;
     align-self: center;
-    gap: var(--space-20);
+    gap: var(--space-xl);
     height: 720px;
     width: 1300px;
     overflow: visible;

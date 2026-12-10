@@ -245,7 +245,7 @@ function onDropSpectators(event: DragEvent) {
     display: grid;
     grid-template-columns: 1fr;
     grid-auto-rows: max-content;
-    gap: var(--space-8);
+    gap: var(--space-md);
     &.dragging .group > * {
         pointer-events: none;
     }

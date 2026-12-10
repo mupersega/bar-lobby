@@ -563,16 +563,16 @@ async function loadFont(url: string) {
 <style lang="scss" scoped>
 .initial-setup {
     flex-direction: column;
-    gap: var(--space-8);
+    gap: var(--space-md);
     text-shadow: 0 0 6px var(--highlight-3);
 
     &__detail {
         display: flex;
         align-items: center;
-        gap: var(--space-8);
+        gap: var(--space-md);
         font-size: var(--font-size-16);
         color: var(--text-secondary);
-        margin-top: var(--space-4);
+        margin-top: var(--space-sm);
 
         &--text {
             font-size: var(--font-size-14);
@@ -607,23 +607,23 @@ async function loadFont(url: string) {
 
 .action-slot {
     display: flex;
-    gap: var(--space-12);
+    gap: var(--space-md);
     min-height: 32px;
     align-items: center;
     justify-content: center;
 }
 
 .play-offline-action {
-    margin-top: var(--space-16);
+    margin-top: var(--space-lg);
 }
 
 .path-selector {
     display: flex;
     flex-direction: row;
-    gap: var(--space-8);
+    gap: var(--space-md);
     align-items: center;
     width: 500px;
-    margin-bottom: var(--space-16);
+    margin-bottom: var(--space-lg);
 
     .textbox {
         flex: 1;

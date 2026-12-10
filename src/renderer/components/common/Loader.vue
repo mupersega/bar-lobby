@@ -28,7 +28,7 @@ withDefaults(
 <style lang="scss" scoped>
 .loader {
     //background: radial-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0) 50%);
-    padding: var(--space-32);
+    padding: var(--space-3xl);
     display: flex;
     align-items: center;
     justify-content: center;

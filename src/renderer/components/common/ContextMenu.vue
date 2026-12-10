@@ -66,11 +66,11 @@ onBeforeUnmount(onHide);
     font-weight: var(--font-weight-medium);
 }
 .p-submenu-list {
-    margin-top: -1px !important;
+    margin-top: calc(-1 * var(--space-xxs)) !important;
 }
 .p-menuitem-link {
     background: var(--bg);
-    padding: var(--space-8) !important;
+    padding: var(--space-md) !important;
     &:hover {
         background: var(--surface-inverse);
         color: var(--text-inverse);
@@ -79,7 +79,7 @@ onBeforeUnmount(onHide);
 }
 .p-menuitem-link {
     display: flex;
-    gap: var(--space-4);
+    gap: var(--space-sm);
     font-size: var(--font-size-16);
 }
 </style>

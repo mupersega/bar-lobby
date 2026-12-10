@@ -548,9 +548,9 @@ async function submit() {
 .container {
     width: min(860px, 78vw);
     max-height: min(720px, 78vh);
-    gap: var(--space-20);
+    gap: var(--space-xl);
     overflow-y: auto;
-    padding: var(--space-8);
+    padding: var(--space-md);
 }
 // Matching side tracks keep the title centred whether or not the back button is there, and a fixed
 // height stops the wizard shifting what sits below it.
@@ -571,7 +571,7 @@ async function submit() {
 .cards {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: var(--space-8);
+    gap: var(--space-md);
 }
 .card-title {
     font-weight: var(--font-weight-semibold);
@@ -582,9 +582,9 @@ async function submit() {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: var(--space-4);
+    gap: var(--space-sm);
     min-height: 160px;
-    padding: var(--space-20) var(--space-16);
+    padding: var(--space-xl) var(--space-lg);
     text-align: center;
     background: var(--surface-2);
     border: 1px solid var(--line-subtle);
@@ -603,8 +603,8 @@ async function submit() {
 .match-row {
     display: grid;
     grid-template-columns: 80px 1fr 110px 70px;
-    gap: var(--space-8);
-    padding: var(--space-4) var(--space-8);
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
 }
 .match-list-header {
     background: var(--surface-2);
@@ -617,8 +617,8 @@ async function submit() {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: var(--space-4);
-    padding: var(--space-20);
+    gap: var(--space-sm);
+    padding: var(--space-xl);
     text-align: center;
 }
 .match {
@@ -627,7 +627,7 @@ async function submit() {
     }
 }
 .match-details {
-    padding: var(--space-8);
+    padding: var(--space-md);
     background: var(--surface-1);
     border: 1px solid var(--line-subtle);
 }
@@ -637,8 +637,8 @@ async function submit() {
 .teams {
     display: flex;
     flex-direction: row;
-    gap: var(--space-16);
-    margin-top: var(--space-8);
+    gap: var(--space-lg);
+    margin-top: var(--space-md);
 }
 .team {
     flex: 1;
@@ -653,7 +653,7 @@ async function submit() {
     }
 }
 ul {
-    padding-left: var(--space-20);
+    padding-left: var(--space-xl);
     list-style: disc;
 }
 .note {
@@ -663,18 +663,18 @@ ul {
 .evidence {
     display: flex;
     flex-direction: column;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 }
 .evidence > .evidence-picker {
     align-self: flex-start;
     :deep(.p-button) {
-        padding: var(--space-4) var(--space-16);
+        padding: var(--space-sm) var(--space-lg);
     }
 }
 .evidence-file {
     display: flex;
     align-items: center;
-    gap: var(--space-4);
+    gap: var(--space-sm);
 }
 .evidence-name {
     overflow: hidden;
@@ -694,7 +694,7 @@ ul {
     flex: 1;
     align-items: center;
     justify-content: center;
-    padding: var(--space-20);
+    padding: var(--space-xl);
     text-align: center;
 }
 // One grid per conversation so the time column settles at the same width for every row in it,
@@ -712,8 +712,8 @@ ul {
     align-items: center;
     cursor: pointer;
     user-select: none;
-    gap: var(--space-8);
-    padding: var(--space-4) var(--space-8);
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
     background: var(--bg-2);
     border-bottom: 1px solid var(--line-strong);
     text-transform: uppercase;
@@ -735,8 +735,8 @@ ul {
     display: grid;
     grid-template-columns: subgrid;
     align-items: center;
-    gap: var(--space-8);
-    padding: var(--space-2) var(--space-8);
+    gap: var(--space-md);
+    padding: var(--space-xs) var(--space-md);
     cursor: pointer;
     user-select: none;
     &:hover {
@@ -764,14 +764,14 @@ ul {
     position: sticky;
     bottom: 0;
     margin-top: auto;
-    padding-top: var(--space-8);
+    padding-top: var(--space-md);
     background: var(--bg);
 }
 .success {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: var(--space-8);
+    gap: var(--space-md);
     margin: auto 0;
     text-align: center;
 }

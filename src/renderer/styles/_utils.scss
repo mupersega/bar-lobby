@@ -26,8 +26,8 @@
 .gridform {
     display: grid;
     grid-template-columns: auto minmax(300px, 2fr);
-    row-gap: var(--space-8);
-    column-gap: var(--space-20);
+    row-gap: var(--space-md);
+    column-gap: var(--space-xl);
     > :nth-child(2n + 1) {
         display: flex;
         flex-direction: column;

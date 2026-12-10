@@ -133,7 +133,7 @@ function updateKeyboardSelectionIndex(newSelectionIndex: null | number) {
     right: 0;
 }
 .optionsContainer div {
-    padding: var(--space-8);
+    padding: var(--space-md);
     cursor: pointer;
     background-color: var(--bg);
     border-bottom: 1px solid var(--text-primary);

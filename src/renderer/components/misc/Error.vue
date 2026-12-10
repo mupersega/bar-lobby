@@ -96,7 +96,7 @@ async function uploadLogsCommand() {
     font-size: var(--font-size-16);
     white-space: pre-line;
     border: 1px solid var(--line-strong);
-    padding: var(--space-8);
+    padding: var(--space-md);
     user-select: all;
 }
 .container {
@@ -108,7 +108,7 @@ async function uploadLogsCommand() {
     backdrop-filter: blur(5px);
 }
 .title {
-    padding: var(--space-4) var(--space-8);
+    padding: var(--space-sm) var(--space-md);
     flex-grow: 1;
     text-transform: capitalize;
     font-weight: var(--font-weight-semibold);

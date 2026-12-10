@@ -70,8 +70,8 @@ const color = computed(() => {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: var(--space-4);
-    padding: var(--space-2) var(--space-4);
+    gap: var(--space-sm);
+    padding: var(--space-xs) var(--space-sm);
     border-radius: var(--radius-sm);
     background: var(--scrim-2);
     font-size: var(--font-size-14);

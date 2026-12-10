@@ -61,7 +61,7 @@ function addBot(ai: EngineAI | GameAI) {
 
 <style lang="scss" scoped>
 .ai-button {
-    padding: var(--space-16);
+    padding: var(--space-lg);
 }
 .container {
     width: 500px;

@@ -72,8 +72,8 @@ const backgroundImageCss = ref(`url('${toBarUrl(props.scenario.imagepath)}')`);
     text-align: left;
     font-weight: var(--font-weight-medium);
     z-index: 2;
-    padding: var(--space-8);
-    padding-bottom: var(--space-4);
+    padding: var(--space-md);
+    padding-bottom: var(--space-sm);
     width: 100%;
     transition: 0.1s all;
 }

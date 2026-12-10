@@ -252,10 +252,10 @@ const showPartyPopout = computed(() => {
     position: fixed;
     display: flex;
     flex-direction: row;
-    gap: var(--space-4);
+    gap: var(--space-sm);
     right: 0;
     top: 0;
-    padding: var(--space-8);
+    padding: var(--space-md);
     z-index: 5;
     .option {
         opacity: 0.8;

@@ -165,7 +165,7 @@ function isBoss(member: Member): boolean {
     background: radial-gradient(circle, var(--scrim-3), var(--scrim-5));
     box-shadow: inset 0 0 10px var(--shadow-4);
     // min-height: 100px;
-    padding: var(--space-8);
+    padding: var(--space-md);
     position: relative;
     &.highlight {
         &:before {
@@ -199,9 +199,9 @@ function isBoss(member: Member): boolean {
 .participants {
     display: flex;
     flex-direction: column;
-    gap: var(--space-2);
+    gap: var(--space-xs);
     flex-wrap: wrap;
-    margin-top: var(--space-4);
+    margin-top: var(--space-sm);
 }
 .collapse-team {
     display: flex;
